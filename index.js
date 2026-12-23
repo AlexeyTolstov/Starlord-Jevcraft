@@ -6,7 +6,7 @@ const { Starlord } = require('./src/typesafe');
 const { createSession } = require('./src/session');
 const { reconnect } = require('./src/reconnect');
 
-const config = {host:'127.0.0.1', port:Number(process.env.MC_PORT || 25565), version:'1.20.1', username:'Starlord', auth:'offline'};
+const config = {host:'127.0.0.1', port:Number(process.env.MC_PORT || 25565), version:'26.1', username:'Starlord', auth:'offline'};
 const world = process.argv[2] || 'default', mode = process.argv[3] || 'stone';
 const limit = Number(process.argv[4] || 50);
 if (!/^[a-zA-Z0-9_-]{1,48}$/.test(world) || !['stone','full'].includes(mode) || !Number.isSafeInteger(limit) || limit < 1)
@@ -48,7 +48,7 @@ const mission = {mode,finish,step(g,bot){
 }};
 for (const signal of ['SIGINT','SIGTERM','SIGBREAK']) process.once(signal,()=>finish('interrupted'));
 async function main(){
-  console.log('Starlord • Minecraft 1.20.1 •',mode,'•',dir);
+  console.log('Starlord • Minecraft 26.1 •',mode,'•',dir);
   try {
     await reconnect(()=> {
       session = createSession(config,client,{stateDirectory,mission});

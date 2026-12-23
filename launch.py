@@ -58,7 +58,7 @@ def install_node():
     marker = ROOT / "node_modules/.starlord"
     key = hashlib.sha256(lock + (ROOT / "package.json").read_bytes()).hexdigest()
     if not marker.exists() or marker.read_text() != key:
-        run(*npm, "ci", "--ignore-scripts", "--no-audit", "--no-fund")
+        run(*npm, "install", "--ignore-scripts", "--no-audit", "--no-fund")
         marker.write_text(key)
     return node
 

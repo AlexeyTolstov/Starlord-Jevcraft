@@ -1,6 +1,6 @@
 @echo off
 setlocal
-title Starlord - TLauncher - Minecraft 1.20.1 - LAN 25565
+title Starlord - TLauncher - Minecraft 26.1 - LAN 25565
 cd /d "%~dp0"
 chcp 65001 >nul
 set "PYTHONUTF8=1"

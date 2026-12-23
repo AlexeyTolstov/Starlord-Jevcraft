@@ -1,0 +1,84 @@
+{
+  "stop": "interrupted",
+  "mode": "full",
+  "world": "default",
+  "calls": 2,
+  "limit": 100000,
+  "items": [
+    {
+      "name": "spruce_log",
+      "count": 7
+    },
+    {
+      "name": "stick",
+      "count": 1
+    },
+    {
+      "name": "crafting_table",
+      "count": 1
+    },
+    {
+      "name": "bone",
+      "count": 2
+    },
+    {
+      "name": "furnace",
+      "count": 1
+    },
+    {
+      "name": "stone_pickaxe",
+      "count": 1
+    },
+    {
+      "name": "cobblestone",
+      "count": 29
+    },
+    {
+      "name": "stone_sword",
+      "count": 1
+    },
+    {
+      "name": "dirt",
+      "count": 17
+    },
+    {
+      "name": "spruce_sapling",
+      "count": 1
+    },
+    {
+      "name": "gravel",
+      "count": 10
+    },
+    {
+      "name": "stone_pickaxe",
+      "count": 1
+    },
+    {
+      "name": "coal",
+      "count": 11
+    },
+    {
+      "name": "flint",
+      "count": 1
+    },
+    {
+      "name": "diorite",
+      "count": 2
+    }
+  ],
+  "lastStep": {
+    "action": "tunnel",
+    "target": {
+      "x": -643,
+      "y": 31,
+      "z": -113
+    },
+    "destination": {
+      "x": -641,
+      "y": 46,
+      "z": -117
+    },
+    "steps": 499
+  },
+  "at": "2026-12-23T08:41:48.228Z"
+}

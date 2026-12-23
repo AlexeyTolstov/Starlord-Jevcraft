@@ -5,8 +5,8 @@ import socket
 
 HOST = "127.0.0.1"
 PORT = 25565
-VERSION = "1.20.1"
-PROTOCOL = 763
+VERSION = "26.1"
+PROTOCOL = 775
 
 
 def varint(number):

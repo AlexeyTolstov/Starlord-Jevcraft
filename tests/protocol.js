@@ -8,7 +8,7 @@ const protocol = require('minecraft-protocol');
 const { createSession } = require('../src/session');
 const { Starlord } = require('../src/typesafe');
 const { Vec3 } = require('vec3');
-const version = '1.20.1', host = '127.0.0.1';
+const version = '26.1', host = '127.0.0.1';
 const data = require('minecraft-data')(version);
 const Chunk = require('prismarine-chunk')(version);
 const ready = process.argv[2] === 'ready';

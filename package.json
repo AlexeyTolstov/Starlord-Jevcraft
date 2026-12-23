@@ -2,7 +2,7 @@
   "name": "jevcraft",
   "version": "0.1.0",
   "private": true,
-  "description": "Jevcraft for Minecraft Java 1.20.1 with local Starlord decisions",
+  "description": "Jevcraft for Minecraft Java 26.1 with local Starlord decisions",
   "license": "MIT",
   "author": "Matt Rubens",
   "type": "commonjs",
