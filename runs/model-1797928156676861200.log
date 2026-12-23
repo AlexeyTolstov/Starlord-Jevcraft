@@ -1,0 +1,579 @@
+Verified Starlord files at D:\Starlord-Jevcraft-1.20.1\model\weights
+The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:   0%|          | 1/320 [00:00<00:40,  7.83it/s]Loading weights:  33%|███▎      | 106/320 [00:00<00:00, 556.53it/s]Loading weights:  64%|██████▍   | 205/320 [00:00<00:00, 739.06it/s]Loading weights: 100%|█████████▉| 319/320 [00:00<00:00, 888.81it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 730.33it/s]
+Ready at http://127.0.0.1:8000  {'status': 'ready', 'model': 'xsdfasfgsa/Starlord-0.8B-v2.1-preview', 'revision': 'e6d9577f1e20d3260a983df4b535c0fdf9daee35', 'device': 'cuda', 'dtype': 'torch.bfloat16', 'max_tokens': 8192}
+127.0.0.1 - - [22/Dec/2026 11:29:45] "GET /health HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50374)
+Traceback (most recent call last):
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 317, in _handle_request_noblock
+    self.process_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 348, in process_request
+    self.finish_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 755, in __init__
+    self.handle()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 431, in handle
+    self.handle_one_request()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 419, in handle_one_request
+    method()
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 166, in do_GET
+    self.send_json(200, self.server.engine.status)
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 160, in send_json
+    self.wfile.write(raw)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+----------------------------------------
+127.0.0.1 - - [22/Dec/2026 11:29:45] "GET /health HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50375)
+Traceback (most recent call last):
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 317, in _handle_request_noblock
+    self.process_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 348, in process_request
+    self.finish_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 755, in __init__
+    self.handle()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 431, in handle
+    self.handle_one_request()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 419, in handle_one_request
+    method()
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 166, in do_GET
+    self.send_json(200, self.server.engine.status)
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 160, in send_json
+    self.wfile.write(raw)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+----------------------------------------
+127.0.0.1 - - [22/Dec/2026 11:29:45] "GET /health HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50377)
+Traceback (most recent call last):
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 317, in _handle_request_noblock
+    self.process_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 348, in process_request
+    self.finish_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 755, in __init__
+    self.handle()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 431, in handle
+    self.handle_one_request()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 419, in handle_one_request
+    method()
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 166, in do_GET
+    self.send_json(200, self.server.engine.status)
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 160, in send_json
+    self.wfile.write(raw)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+----------------------------------------
+127.0.0.1 - - [22/Dec/2026 11:29:45] "GET /health HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50378)
+Traceback (most recent call last):
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 317, in _handle_request_noblock
+    self.process_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 348, in process_request
+    self.finish_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 755, in __init__
+    self.handle()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 431, in handle
+    self.handle_one_request()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 419, in handle_one_request
+    method()
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 166, in do_GET
+    self.send_json(200, self.server.engine.status)
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 160, in send_json
+    self.wfile.write(raw)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+----------------------------------------
+127.0.0.1 - - [22/Dec/2026 11:29:45] "GET /health HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50383)
+Traceback (most recent call last):
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 317, in _handle_request_noblock
+    self.process_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 348, in process_request
+    self.finish_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 755, in __init__
+    self.handle()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 431, in handle
+    self.handle_one_request()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 419, in handle_one_request
+    method()
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 166, in do_GET
+    self.send_json(200, self.server.engine.status)
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 160, in send_json
+    self.wfile.write(raw)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+----------------------------------------
+127.0.0.1 - - [22/Dec/2026 11:29:46] "GET /health HTTP/1.1" 200 -
+Starlord: 539 tokens, 0.84s
+127.0.0.1 - - [22/Dec/2026 11:29:53] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 322 tokens, 0.28s
+127.0.0.1 - - [22/Dec/2026 11:29:54] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:30:15] "GET /health HTTP/1.1" 200 -
+Starlord: 1298 tokens, 1.09s
+127.0.0.1 - - [22/Dec/2026 11:30:39] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 4477 tokens, 2.86s
+127.0.0.1 - - [22/Dec/2026 11:30:43] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 4470 tokens, 2.12s
+127.0.0.1 - - [22/Dec/2026 11:30:45] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 968 tokens, 0.61s
+127.0.0.1 - - [22/Dec/2026 11:31:03] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1990 tokens, 1.11s
+127.0.0.1 - - [22/Dec/2026 11:31:50] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2307 tokens, 1.19s
+127.0.0.1 - - [22/Dec/2026 11:31:59] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1094 tokens, 0.53s
+127.0.0.1 - - [22/Dec/2026 11:32:00] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 4257 tokens, 1.92s
+127.0.0.1 - - [22/Dec/2026 11:32:03] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1828 tokens, 1.03s
+127.0.0.1 - - [22/Dec/2026 11:32:12] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1832 tokens, 0.83s
+127.0.0.1 - - [22/Dec/2026 11:32:14] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 5622 tokens, 2.73s
+127.0.0.1 - - [22/Dec/2026 11:32:17] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1697 tokens, 0.77s
+127.0.0.1 - - [22/Dec/2026 11:32:18] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 4658 tokens, 2.05s
+127.0.0.1 - - [22/Dec/2026 11:32:20] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2343 tokens, 2.03s
+127.0.0.1 - - [22/Dec/2026 11:32:36] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1360 tokens, 0.97s
+127.0.0.1 - - [22/Dec/2026 11:32:37] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 5418 tokens, 3.66s
+127.0.0.1 - - [22/Dec/2026 11:32:43] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1548 tokens, 1.56s
+127.0.0.1 - - [22/Dec/2026 11:32:45] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2448 tokens, 1.80s
+127.0.0.1 - - [22/Dec/2026 11:32:46] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2289 tokens, 1.47s
+127.0.0.1 - - [22/Dec/2026 11:32:48] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1639 tokens, 0.89s
+127.0.0.1 - - [22/Dec/2026 11:32:54] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 4272 tokens, 2.06s
+127.0.0.1 - - [22/Dec/2026 11:33:38] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 5039 tokens, 2.33s
+127.0.0.1 - - [22/Dec/2026 11:33:56] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2520 tokens, 1.17s
+127.0.0.1 - - [22/Dec/2026 11:35:09] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1450 tokens, 0.77s
+127.0.0.1 - - [22/Dec/2026 11:37:41] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 5248 tokens, 2.39s
+127.0.0.1 - - [22/Dec/2026 11:38:17] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2503 tokens, 1.16s
+127.0.0.1 - - [22/Dec/2026 11:38:32] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 4925 tokens, 2.06s
+127.0.0.1 - - [22/Dec/2026 11:38:34] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2485 tokens, 1.19s
+127.0.0.1 - - [22/Dec/2026 11:38:41] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 5501 tokens, 2.30s
+127.0.0.1 - - [22/Dec/2026 11:38:44] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2871 tokens, 1.28s
+127.0.0.1 - - [22/Dec/2026 11:39:11] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 4990 tokens, 2.08s
+127.0.0.1 - - [22/Dec/2026 11:39:14] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1993 tokens, 0.84s
+127.0.0.1 - - [22/Dec/2026 11:39:16] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2771 tokens, 1.14s
+127.0.0.1 - - [22/Dec/2026 11:39:17] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:40:05] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:40:05] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:40:06] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 2651 tokens, 1.17s
+127.0.0.1 - - [22/Dec/2026 11:40:07] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:40:10] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:40:10] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:40:11] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 3113 tokens, 1.44s
+127.0.0.1 - - [22/Dec/2026 11:40:12] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:40:29] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:40:30] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:40:30] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 2779 tokens, 1.22s
+127.0.0.1 - - [22/Dec/2026 11:40:32] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1366 tokens, 0.70s
+127.0.0.1 - - [22/Dec/2026 11:40:36] "POST /v1/systemone HTTP/1.1" 200 -
+Inference failed: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+127.0.0.1 - - [22/Dec/2026 11:40:36] "POST /v1/systemone HTTP/1.1" 500 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 63470)
+Traceback (most recent call last):
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 183, in do_POST
+    self.send_json(200, result)
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 160, in send_json
+    self.wfile.write(raw)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 317, in _handle_request_noblock
+    self.process_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 348, in process_request
+    self.finish_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 755, in __init__
+    self.handle()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 431, in handle
+    self.handle_one_request()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 419, in handle_one_request
+    method()
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 188, in do_POST
+    self.send_json(500, {"error": "inference failed, see model console"})
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 159, in send_json
+    self.end_headers()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 533, in end_headers
+    self.flush_headers()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 537, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+----------------------------------------
+Starlord: 1496 tokens, 0.62s
+127.0.0.1 - - [22/Dec/2026 11:40:36] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:40:36] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:40:37] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:40:37] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:40:38] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 3248 tokens, 1.28s
+127.0.0.1 - - [22/Dec/2026 11:40:39] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:40:51] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:40:51] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:40:52] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 3320 tokens, 1.47s
+127.0.0.1 - - [22/Dec/2026 11:40:53] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:41:09] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:41:09] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:41:10] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 3430 tokens, 1.45s
+127.0.0.1 - - [22/Dec/2026 11:41:11] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:41:21] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:41:21] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:41:22] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 3368 tokens, 1.59s
+127.0.0.1 - - [22/Dec/2026 11:41:23] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:41:41] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:41:41] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:41:42] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 3299 tokens, 1.44s
+127.0.0.1 - - [22/Dec/2026 11:41:43] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1531 tokens, 0.75s
+127.0.0.1 - - [22/Dec/2026 11:41:57] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 7685 tokens, 19.22s
+127.0.0.1 - - [22/Dec/2026 11:42:17] "POST /v1/systemone HTTP/1.1" 200 -
+Inference failed: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+127.0.0.1 - - [22/Dec/2026 11:42:17] "POST /v1/systemone HTTP/1.1" 500 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 61921)
+Traceback (most recent call last):
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 183, in do_POST
+    self.send_json(200, result)
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 160, in send_json
+    self.wfile.write(raw)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 317, in _handle_request_noblock
+    self.process_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 348, in process_request
+    self.finish_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 755, in __init__
+    self.handle()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 431, in handle
+    self.handle_one_request()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 419, in handle_one_request
+    method()
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 188, in do_POST
+    self.send_json(500, {"error": "inference failed, see model console"})
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 159, in send_json
+    self.end_headers()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 533, in end_headers
+    self.flush_headers()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 537, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+----------------------------------------
+Starlord: 7340 tokens, 18.64s
+127.0.0.1 - - [22/Dec/2026 11:42:35] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1596 tokens, 0.72s
+127.0.0.1 - - [22/Dec/2026 11:42:36] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:42:36] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:37] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:37] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:37] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:38] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:38] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:38] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:39] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:39] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:40] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:40] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:40] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:41] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:41] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:42] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:42] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:42] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:43] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:43] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:43] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:44] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:44] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:44] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:45] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:45] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:45] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:46] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:46] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:47] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:47] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:47] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:48] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:48] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:48] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:49] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 2587 tokens, 1.20s
+127.0.0.1 - - [22/Dec/2026 11:42:50] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:42:58] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:58] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:42:59] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 3039 tokens, 1.42s
+127.0.0.1 - - [22/Dec/2026 11:43:02] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:43:11] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:43:12] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:43:12] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 3056 tokens, 1.45s
+127.0.0.1 - - [22/Dec/2026 11:43:14] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:43:18] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:43:19] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:43:19] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 3030 tokens, 1.44s
+127.0.0.1 - - [22/Dec/2026 11:43:21] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:43:28] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:43:28] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:43:29] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:43:29] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 3467 tokens, 1.74s
+127.0.0.1 - - [22/Dec/2026 11:43:31] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1593 tokens, 0.88s
+127.0.0.1 - - [22/Dec/2026 11:43:38] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1789 tokens, 0.77s
+127.0.0.1 - - [22/Dec/2026 11:43:40] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1959 tokens, 0.86s
+127.0.0.1 - - [22/Dec/2026 11:43:41] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:43:46] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:43:46] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:43:47] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 3673 tokens, 1.83s
+127.0.0.1 - - [22/Dec/2026 11:43:51] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:43:51] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:43:51] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:43:52] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 4109 tokens, 1.84s
+127.0.0.1 - - [22/Dec/2026 11:43:55] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:43:55] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 1657 tokens, 0.67s
+127.0.0.1 - - [22/Dec/2026 11:43:56] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:43:56] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:43:57] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 4086 tokens, 1.67s
+127.0.0.1 - - [22/Dec/2026 11:43:59] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:44:04] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:44:04] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:44:05] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 3761 tokens, 1.75s
+127.0.0.1 - - [22/Dec/2026 11:44:07] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:44:08] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:44:08] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:44:09] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 3508 tokens, 1.56s
+127.0.0.1 - - [22/Dec/2026 11:44:11] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:44:12] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:44:12] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:44:13] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 3955 tokens, 1.77s
+127.0.0.1 - - [22/Dec/2026 11:44:16] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1965 tokens, 0.81s
+127.0.0.1 - - [22/Dec/2026 11:44:16] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2211 tokens, 0.88s
+127.0.0.1 - - [22/Dec/2026 11:44:19] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2535 tokens, 1.05s
+127.0.0.1 - - [22/Dec/2026 11:44:20] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2560 tokens, 1.08s
+127.0.0.1 - - [22/Dec/2026 11:44:22] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2917 tokens, 1.23s
+127.0.0.1 - - [22/Dec/2026 11:44:23] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 3958 tokens, 1.66s
+127.0.0.1 - - [22/Dec/2026 11:44:25] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:44:35] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:44:35] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:44:36] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:44:36] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 3856 tokens, 2.00s
+127.0.0.1 - - [22/Dec/2026 11:44:38] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:44:46] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:44:46] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:44:47] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:44:47] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 4092 tokens, 1.91s
+127.0.0.1 - - [22/Dec/2026 11:44:49] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:44:59] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:45:00] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:45:00] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 4186 tokens, 1.94s
+127.0.0.1 - - [22/Dec/2026 11:45:03] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:45:20] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:45:20] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:45:21] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 4015 tokens, 1.92s
+127.0.0.1 - - [22/Dec/2026 11:45:23] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:45:27] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:45:28] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:45:28] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 4077 tokens, 1.83s
+127.0.0.1 - - [22/Dec/2026 11:45:30] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:45:37] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:45:37] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:45:38] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:45:38] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 4418 tokens, 2.11s
+127.0.0.1 - - [22/Dec/2026 11:45:41] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:45:47] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:45:48] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:45:48] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 3864 tokens, 2.02s
+127.0.0.1 - - [22/Dec/2026 11:45:50] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:45:52] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:45:53] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:45:53] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 3799 tokens, 2.34s
+127.0.0.1 - - [22/Dec/2026 11:45:56] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:45:56] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:45:57] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:45:57] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 4217 tokens, 2.50s
+127.0.0.1 - - [22/Dec/2026 11:46:00] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2482 tokens, 1.39s
+127.0.0.1 - - [22/Dec/2026 11:46:01] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2514 tokens, 1.59s
+127.0.0.1 - - [22/Dec/2026 11:46:05] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 4402 tokens, 2.64s
+127.0.0.1 - - [22/Dec/2026 11:46:08] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 4304 tokens, 2.45s
+127.0.0.1 - - [22/Dec/2026 11:46:10] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:46:17] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:46:17] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:46:18] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:46:18] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 4243 tokens, 2.66s
+127.0.0.1 - - [22/Dec/2026 11:46:21] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:46:25] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:46:26] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:46:26] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:46:27] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 4098 tokens, 2.61s
+127.0.0.1 - - [22/Dec/2026 11:46:30] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:46:39] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:46:39] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:46:40] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 3712 tokens, 2.14s
+127.0.0.1 - - [22/Dec/2026 11:46:42] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:46:45] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:46:45] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:46:46] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 3825 tokens, 2.55s
+127.0.0.1 - - [22/Dec/2026 11:46:49] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:46:50] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:46:50] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:46:51] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 3967 tokens, 2.09s
+127.0.0.1 - - [22/Dec/2026 11:46:53] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1958 tokens, 1.03s
+127.0.0.1 - - [22/Dec/2026 11:46:56] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:46:56] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:46:57] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:46:57] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 4133 tokens, 1.88s
+127.0.0.1 - - [22/Dec/2026 11:47:00] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:47:03] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:47:03] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:47:04] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 4078 tokens, 1.86s
+127.0.0.1 - - [22/Dec/2026 11:47:06] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:47:07] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:47:07] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:47:08] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 4228 tokens, 2.02s
+127.0.0.1 - - [22/Dec/2026 11:47:10] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:47:10] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:47:11] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:47:12] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 4139 tokens, 2.34s
+127.0.0.1 - - [22/Dec/2026 11:47:15] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:47:15] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:47:16] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:47:16] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 4409 tokens, 2.00s
+127.0.0.1 - - [22/Dec/2026 11:47:18] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:47:19] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:47:19] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:47:20] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:47:23] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:47:24] "POST /v1/systemone HTTP/1.1" 422 -
+127.0.0.1 - - [22/Dec/2026 11:47:24] "POST /v1/systemone HTTP/1.1" 422 -
+Starlord: 4070 tokens, 2.69s
+127.0.0.1 - - [22/Dec/2026 11:47:27] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 3130 tokens, 1.95s
+127.0.0.1 - - [22/Dec/2026 11:47:29] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 3158 tokens, 1.95s
+127.0.0.1 - - [22/Dec/2026 11:47:37] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2397 tokens, 1.45s
+127.0.0.1 - - [22/Dec/2026 11:47:44] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2880 tokens, 1.44s
+127.0.0.1 - - [22/Dec/2026 11:47:46] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1920 tokens, 1.22s
+127.0.0.1 - - [22/Dec/2026 11:49:07] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 274 tokens, 0.48s
+127.0.0.1 - - [22/Dec/2026 11:49:24] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 275 tokens, 0.55s
+127.0.0.1 - - [22/Dec/2026 11:49:40] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2011 tokens, 1.17s
+127.0.0.1 - - [22/Dec/2026 11:49:57] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2356 tokens, 1.30s
+127.0.0.1 - - [22/Dec/2026 11:50:08] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 3642 tokens, 1.92s
+127.0.0.1 - - [22/Dec/2026 11:51:13] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 3579 tokens, 1.94s
+127.0.0.1 - - [22/Dec/2026 11:51:25] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 3836 tokens, 2.55s
+127.0.0.1 - - [22/Dec/2026 11:51:39] "POST /v1/systemone HTTP/1.1" 200 -

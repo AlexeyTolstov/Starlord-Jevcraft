@@ -1,0 +1,436 @@
+Verified Starlord files at D:\Starlord-Jevcraft-1.20.1\model\weights
+The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:   0%|          | 1/320 [00:00<00:53,  5.92it/s]Loading weights:  78%|███████▊  | 248/320 [00:00<00:00, 1131.76it/s]Loading weights: 100%|██████████| 320/320 [00:01<00:00, 213.66it/s] 
+Ready at http://127.0.0.1:8000  {'status': 'ready', 'model': 'xsdfasfgsa/Starlord-0.8B-v2.1-preview', 'revision': 'e6d9577f1e20d3260a983df4b535c0fdf9daee35', 'device': 'cpu', 'dtype': 'torch.float32', 'max_tokens': 8192}
+127.0.0.1 - - [22/Dec/2026 10:58:59] "GET /health HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 49855)
+Traceback (most recent call last):
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 317, in _handle_request_noblock
+    self.process_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 348, in process_request
+    self.finish_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 755, in __init__
+    self.handle()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 431, in handle
+    self.handle_one_request()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 419, in handle_one_request
+    method()
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 166, in do_GET
+    self.send_json(200, self.server.engine.status)
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 160, in send_json
+    self.wfile.write(raw)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+----------------------------------------
+127.0.0.1 - - [22/Dec/2026 10:58:59] "GET /health HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 49857)
+Traceback (most recent call last):
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 317, in _handle_request_noblock
+    self.process_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 348, in process_request
+    self.finish_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 755, in __init__
+    self.handle()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 431, in handle
+    self.handle_one_request()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 419, in handle_one_request
+    method()
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 166, in do_GET
+    self.send_json(200, self.server.engine.status)
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 160, in send_json
+    self.wfile.write(raw)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+----------------------------------------
+127.0.0.1 - - [22/Dec/2026 10:59:00] "GET /health HTTP/1.1" 200 -
+Starlord: 539 tokens, 3.20s
+127.0.0.1 - - [22/Dec/2026 10:59:03] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 322 tokens, 1.80s
+127.0.0.1 - - [22/Dec/2026 10:59:05] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 10:59:07] "GET /health HTTP/1.1" 200 -
+Starlord: 1190 tokens, 6.53s
+127.0.0.1 - - [22/Dec/2026 10:59:17] "POST /v1/systemone HTTP/1.1" 200 -
+Inference failed: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+127.0.0.1 - - [22/Dec/2026 10:59:17] "POST /v1/systemone HTTP/1.1" 500 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 49870)
+Traceback (most recent call last):
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 183, in do_POST
+    self.send_json(200, result)
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 160, in send_json
+    self.wfile.write(raw)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 317, in _handle_request_noblock
+    self.process_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 348, in process_request
+    self.finish_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 755, in __init__
+    self.handle()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 431, in handle
+    self.handle_one_request()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 419, in handle_one_request
+    method()
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 188, in do_POST
+    self.send_json(500, {"error": "inference failed, see model console"})
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 159, in send_json
+    self.end_headers()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 533, in end_headers
+    self.flush_headers()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 537, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+----------------------------------------
+Starlord: 1196 tokens, 7.17s
+127.0.0.1 - - [22/Dec/2026 10:59:24] "POST /v1/systemone HTTP/1.1" 200 -
+Inference failed: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+127.0.0.1 - - [22/Dec/2026 10:59:24] "POST /v1/systemone HTTP/1.1" 500 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 49872)
+Traceback (most recent call last):
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 183, in do_POST
+    self.send_json(200, result)
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 160, in send_json
+    self.wfile.write(raw)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 317, in _handle_request_noblock
+    self.process_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 348, in process_request
+    self.finish_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 755, in __init__
+    self.handle()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 431, in handle
+    self.handle_one_request()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 419, in handle_one_request
+    method()
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 188, in do_POST
+    self.send_json(500, {"error": "inference failed, see model console"})
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 159, in send_json
+    self.end_headers()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 533, in end_headers
+    self.flush_headers()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 537, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+----------------------------------------
+Starlord: 1196 tokens, 6.59s
+127.0.0.1 - - [22/Dec/2026 10:59:30] "POST /v1/systemone HTTP/1.1" 200 -
+Inference failed: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+127.0.0.1 - - [22/Dec/2026 10:59:30] "POST /v1/systemone HTTP/1.1" 500 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 49874)
+Traceback (most recent call last):
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 183, in do_POST
+    self.send_json(200, result)
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 160, in send_json
+    self.wfile.write(raw)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 317, in _handle_request_noblock
+    self.process_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 348, in process_request
+    self.finish_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 755, in __init__
+    self.handle()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 431, in handle
+    self.handle_one_request()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 419, in handle_one_request
+    method()
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 188, in do_POST
+    self.send_json(500, {"error": "inference failed, see model console"})
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 159, in send_json
+    self.end_headers()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 533, in end_headers
+    self.flush_headers()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 537, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+----------------------------------------
+Starlord: 1196 tokens, 6.72s
+127.0.0.1 - - [22/Dec/2026 10:59:37] "POST /v1/systemone HTTP/1.1" 200 -
+Inference failed: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+127.0.0.1 - - [22/Dec/2026 10:59:37] "POST /v1/systemone HTTP/1.1" 500 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 49876)
+Traceback (most recent call last):
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 183, in do_POST
+    self.send_json(200, result)
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 160, in send_json
+    self.wfile.write(raw)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 317, in _handle_request_noblock
+    self.process_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 348, in process_request
+    self.finish_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 755, in __init__
+    self.handle()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 431, in handle
+    self.handle_one_request()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 419, in handle_one_request
+    method()
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 188, in do_POST
+    self.send_json(500, {"error": "inference failed, see model console"})
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 159, in send_json
+    self.end_headers()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 533, in end_headers
+    self.flush_headers()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 537, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+----------------------------------------
+Starlord: 1196 tokens, 6.83s
+127.0.0.1 - - [22/Dec/2026 10:59:44] "POST /v1/systemone HTTP/1.1" 200 -
+Inference failed: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+127.0.0.1 - - [22/Dec/2026 10:59:44] "POST /v1/systemone HTTP/1.1" 500 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 49880)
+Traceback (most recent call last):
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 183, in do_POST
+    self.send_json(200, result)
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 160, in send_json
+    self.wfile.write(raw)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 317, in _handle_request_noblock
+    self.process_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 348, in process_request
+    self.finish_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 755, in __init__
+    self.handle()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 431, in handle
+    self.handle_one_request()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 419, in handle_one_request
+    method()
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 188, in do_POST
+    self.send_json(500, {"error": "inference failed, see model console"})
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 159, in send_json
+    self.end_headers()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 533, in end_headers
+    self.flush_headers()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 537, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+----------------------------------------
+Starlord: 1196 tokens, 7.19s
+127.0.0.1 - - [22/Dec/2026 10:59:51] "POST /v1/systemone HTTP/1.1" 200 -
+Inference failed: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+127.0.0.1 - - [22/Dec/2026 10:59:51] "POST /v1/systemone HTTP/1.1" 500 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 49882)
+Traceback (most recent call last):
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 183, in do_POST
+    self.send_json(200, result)
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 160, in send_json
+    self.wfile.write(raw)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 317, in _handle_request_noblock
+    self.process_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 348, in process_request
+    self.finish_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 755, in __init__
+    self.handle()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 431, in handle
+    self.handle_one_request()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 419, in handle_one_request
+    method()
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 188, in do_POST
+    self.send_json(500, {"error": "inference failed, see model console"})
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 159, in send_json
+    self.end_headers()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 533, in end_headers
+    self.flush_headers()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 537, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+----------------------------------------
+Starlord: 1196 tokens, 7.05s
+127.0.0.1 - - [22/Dec/2026 10:59:58] "POST /v1/systemone HTTP/1.1" 200 -
+Inference failed: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+127.0.0.1 - - [22/Dec/2026 10:59:58] "POST /v1/systemone HTTP/1.1" 500 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 49884)
+Traceback (most recent call last):
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 183, in do_POST
+    self.send_json(200, result)
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 160, in send_json
+    self.wfile.write(raw)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 317, in _handle_request_noblock
+    self.process_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 348, in process_request
+    self.finish_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 755, in __init__
+    self.handle()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 431, in handle
+    self.handle_one_request()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 419, in handle_one_request
+    method()
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 188, in do_POST
+    self.send_json(500, {"error": "inference failed, see model console"})
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 159, in send_json
+    self.end_headers()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 533, in end_headers
+    self.flush_headers()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 537, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+----------------------------------------
+Starlord: 1196 tokens, 7.20s
+127.0.0.1 - - [22/Dec/2026 11:00:05] "POST /v1/systemone HTTP/1.1" 200 -
+Inference failed: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+127.0.0.1 - - [22/Dec/2026 11:00:05] "POST /v1/systemone HTTP/1.1" 500 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 49886)
+Traceback (most recent call last):
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 183, in do_POST
+    self.send_json(200, result)
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 160, in send_json
+    self.wfile.write(raw)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 317, in _handle_request_noblock
+    self.process_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 348, in process_request
+    self.finish_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 755, in __init__
+    self.handle()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 431, in handle
+    self.handle_one_request()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 419, in handle_one_request
+    method()
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 188, in do_POST
+    self.send_json(500, {"error": "inference failed, see model console"})
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 159, in send_json
+    self.end_headers()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 533, in end_headers
+    self.flush_headers()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 537, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+----------------------------------------
+Starlord: 1196 tokens, 6.78s
+127.0.0.1 - - [22/Dec/2026 11:00:12] "POST /v1/systemone HTTP/1.1" 200 -
+Inference failed: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+127.0.0.1 - - [22/Dec/2026 11:00:12] "POST /v1/systemone HTTP/1.1" 500 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 49888)
+Traceback (most recent call last):
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 183, in do_POST
+    self.send_json(200, result)
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 160, in send_json
+    self.wfile.write(raw)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 317, in _handle_request_noblock
+    self.process_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 348, in process_request
+    self.finish_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 755, in __init__
+    self.handle()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 431, in handle
+    self.handle_one_request()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 419, in handle_one_request
+    method()
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 188, in do_POST
+    self.send_json(500, {"error": "inference failed, see model console"})
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 159, in send_json
+    self.end_headers()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 533, in end_headers
+    self.flush_headers()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 537, in flush_headers
+    self.wfile.write(b"".join(self._headers_buffer))
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+----------------------------------------

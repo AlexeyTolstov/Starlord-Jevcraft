@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "runs": {
+    "request-mxyg1upc-ozp6": {
+      "id": "request-mxyg1upc-ozp6",
+      "kind": "request",
+      "name": "Beat the game",
+      "status": "open",
+      "startedAt": "2026-12-22T08:30:37.480Z",
+      "endedAt": null,
+      "restarts": 2,
+      "processId": "20184-mxymxfau",
+      "calls": 779,
+      "failed": 221,
+      "inputTokens": 1701040,
+      "outputTokens": 0,
+      "latencyMs": 1915450,
+      "costUsd": 0,
+      "byKind": {
+        "survival": {
+          "calls": 157,
+          "failed": 8,
+          "inputTokens": 324019,
+          "outputTokens": 0,
+          "latencyMs": 331974,
+          "costUsd": 0
+        },
+        "source": {
+          "calls": 7,
+          "failed": 0,
+          "inputTokens": 8183,
+          "outputTokens": 0,
+          "latencyMs": 15781,
+          "costUsd": 0
+        },
+        "upkeep": {
+          "calls": 97,
+          "failed": 0,
+          "inputTokens": 255772,
+          "outputTokens": 0,
+          "latencyMs": 227014,
+          "costUsd": 0
+        },
+        "combat": {
+          "calls": 46,
+          "failed": 0,
+          "inputTokens": 222882,
+          "outputTokens": 0,
+          "latencyMs": 341022,
+          "costUsd": 0
+        },
+        "strategy": {
+          "calls": 293,
+          "failed": 191,
+          "inputTokens": 519474,
+          "outputTokens": 0,
+          "latencyMs": 649799,
+          "costUsd": 0
+        },
+        "smelting": {
+          "calls": 15,
+          "failed": 0,
+          "inputTokens": 30220,
+          "outputTokens": 0,
+          "latencyMs": 30429,
+          "costUsd": 0
+        },
+        "idle": {
+          "calls": 97,
+          "failed": 22,
+          "inputTokens": 267643,
+          "outputTokens": 0,
+          "latencyMs": 246988,
+          "costUsd": 0
+        },
+        "mining": {
+          "calls": 54,
+          "failed": 0,
+          "inputTokens": 57216,
+          "outputTokens": 0,
+          "latencyMs": 57868,
+          "costUsd": 0
+        },
+        "explore": {
+          "calls": 7,
+          "failed": 0,
+          "inputTokens": 13034,
+          "outputTokens": 0,
+          "latencyMs": 11200,
+          "costUsd": 0
+        },
+        "pickup": {
+          "calls": 6,
+          "failed": 0,
+          "inputTokens": 2597,
+          "outputTokens": 0,
+          "latencyMs": 3375,
+          "costUsd": 0
+        }
+      },
+      "byDay": {
+        "0": {
+          "calls": 62,
+          "failed": 2,
+          "inputTokens": 131684,
+          "outputTokens": 0,
+          "latencyMs": 146913,
+          "costUsd": 0
+        },
+        "1": {
+          "calls": 146,
+          "failed": 52,
+          "inputTokens": 259242,
+          "outputTokens": 0,
+          "latencyMs": 341476,
+          "costUsd": 0
+        },
+        "2": {
+          "calls": 288,
+          "failed": 164,
+          "inputTokens": 374503,
+          "outputTokens": 0,
+          "latencyMs": 310678,
+          "costUsd": 0
+        },
+        "3": {
+          "calls": 23,
+          "failed": 0,
+          "inputTokens": 57999,
+          "outputTokens": 0,
+          "latencyMs": 56443,
+          "costUsd": 0
+        },
+        "4": {
+          "calls": 62,
+          "failed": 3,
+          "inputTokens": 215539,
+          "outputTokens": 0,
+          "latencyMs": 221022,
+          "costUsd": 0
+        },
+        "5": {
+          "calls": 77,
+          "failed": 0,
+          "inputTokens": 264915,
+          "outputTokens": 0,
+          "latencyMs": 269214,
+          "costUsd": 0
+        },
+        "6": {
+          "calls": 50,
+          "failed": 0,
+          "inputTokens": 159517,
+          "outputTokens": 0,
+          "latencyMs": 211560,
+          "costUsd": 0
+        },
+        "7": {
+          "calls": 55,
+          "failed": 0,
+          "inputTokens": 177875,
+          "outputTokens": 0,
+          "latencyMs": 314836,
+          "costUsd": 0
+        },
+        "8": {
+          "calls": 16,
+          "failed": 0,
+          "inputTokens": 59766,
+          "outputTokens": 0,
+          "latencyMs": 43308,
+          "costUsd": 0
+        }
+      }
+    }
+  },
+  "closed": [],
+  "idle": {
+    "id": "idle",
+    "kind": "idle",
+    "name": "Between requests",
+    "status": "open",
+    "startedAt": "2026-12-22T08:30:31.237Z",
+    "endedAt": null,
+    "restarts": 0,
+    "processId": null,
+    "calls": 0,
+    "failed": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "latencyMs": 0,
+    "costUsd": 0,
+    "byKind": {},
+    "byDay": {}
+  },
+  "updatedAt": "2026-12-22T12:24:03.133Z"
+}

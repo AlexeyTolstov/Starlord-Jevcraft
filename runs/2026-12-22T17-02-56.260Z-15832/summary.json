@@ -1,0 +1,39 @@
+{
+  "stop": "interrupted",
+  "mode": "full",
+  "world": "default",
+  "calls": 2848,
+  "limit": 100000,
+  "items": [],
+  "lastStep": {
+    "action": "mine",
+    "block": "stone",
+    "sources": [
+      "stone",
+      "cobblestone"
+    ],
+    "drops": "cobblestone",
+    "count": 3,
+    "depth": null,
+    "tier": 1,
+    "tool": "wooden_pickaxe",
+    "requires": {
+      "wooden_pickaxe": 1
+    },
+    "consumes": {},
+    "produces": {
+      "cobblestone": 3
+    },
+    "target": {
+      "x": 21,
+      "y": 51,
+      "z": -377
+    },
+    "from": {
+      "x": 19,
+      "y": 73,
+      "z": -392
+    }
+  },
+  "at": "2026-12-23T05:08:33.773Z"
+}

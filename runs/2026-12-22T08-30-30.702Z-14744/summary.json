@@ -1,0 +1,107 @@
+{
+  "stop": "interrupted",
+  "mode": "full",
+  "world": "default",
+  "calls": 103,
+  "limit": 100000,
+  "items": [
+    {
+      "name": "spruce_log",
+      "count": 7
+    },
+    {
+      "name": "iron_ingot",
+      "count": 1
+    },
+    {
+      "name": "spruce_planks",
+      "count": 3
+    },
+    {
+      "name": "stick",
+      "count": 1
+    },
+    {
+      "name": "spruce_sapling",
+      "count": 1
+    },
+    {
+      "name": "cobblestone",
+      "count": 64
+    },
+    {
+      "name": "coal",
+      "count": 10
+    },
+    {
+      "name": "clay_ball",
+      "count": 24
+    },
+    {
+      "name": "andesite",
+      "count": 21
+    },
+    {
+      "name": "diorite",
+      "count": 44
+    },
+    {
+      "name": "raw_iron",
+      "count": 18
+    },
+    {
+      "name": "cobblestone",
+      "count": 34
+    },
+    {
+      "name": "cobblestone",
+      "count": 64
+    },
+    {
+      "name": "raw_gold",
+      "count": 4
+    },
+    {
+      "name": "furnace",
+      "count": 1
+    },
+    {
+      "name": "stone_sword",
+      "count": 1
+    },
+    {
+      "name": "cobblestone",
+      "count": 64
+    },
+    {
+      "name": "iron_pickaxe",
+      "count": 1
+    },
+    {
+      "name": "stone_pickaxe",
+      "count": 1
+    },
+    {
+      "name": "crafting_table",
+      "count": 1
+    },
+    {
+      "name": "raw_copper",
+      "count": 19
+    },
+    {
+      "name": "dirt",
+      "count": 11
+    },
+    {
+      "name": "cobblestone",
+      "count": 64
+    }
+  ],
+  "lastStep": {
+    "action": "detour",
+    "choice": "until_rest_ends",
+    "from": "step:persist"
+  },
+  "at": "2026-12-22T08:52:01.239Z"
+}

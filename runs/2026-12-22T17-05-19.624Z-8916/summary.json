@@ -1,0 +1,123 @@
+{
+  "stop": "interrupted",
+  "mode": "full",
+  "world": "default",
+  "calls": 2270,
+  "limit": 100000,
+  "items": [
+    {
+      "name": "cobblestone",
+      "count": 64
+    },
+    {
+      "name": "dark_oak_planks",
+      "count": 1
+    },
+    {
+      "name": "stone_pickaxe",
+      "count": 1
+    },
+    {
+      "name": "oak_log",
+      "count": 4
+    },
+    {
+      "name": "coal",
+      "count": 17
+    },
+    {
+      "name": "oak_planks",
+      "count": 2
+    },
+    {
+      "name": "iron_ingot",
+      "count": 2
+    },
+    {
+      "name": "iron_sword",
+      "count": 1
+    },
+    {
+      "name": "bucket",
+      "count": 1
+    },
+    {
+      "name": "cobblestone",
+      "count": 33
+    },
+    {
+      "name": "crafting_table",
+      "count": 1
+    },
+    {
+      "name": "furnace",
+      "count": 2
+    },
+    {
+      "name": "iron_pickaxe",
+      "count": 1
+    },
+    {
+      "name": "cobblestone",
+      "count": 64
+    },
+    {
+      "name": "dirt",
+      "count": 28
+    },
+    {
+      "name": "gravel",
+      "count": 14
+    },
+    {
+      "name": "andesite",
+      "count": 16
+    },
+    {
+      "name": "water_bucket",
+      "count": 1
+    },
+    {
+      "name": "flint",
+      "count": 2
+    }
+  ],
+  "lastStep": {
+    "action": "craft",
+    "item": "stone_pickaxe",
+    "count": 1,
+    "needs_table": true,
+    "recipe": {
+      "shape": [
+        [
+          "cobblestone",
+          "cobblestone",
+          "cobblestone"
+        ],
+        [
+          null,
+          "stick",
+          null
+        ],
+        [
+          null,
+          "stick",
+          null
+        ]
+      ],
+      "count": 1,
+      "id": "stone_pickaxe"
+    },
+    "requires": {
+      "crafting_table": 1
+    },
+    "consumes": {
+      "cobblestone": 3,
+      "stick": 2
+    },
+    "produces": {
+      "stone_pickaxe": 1
+    }
+  },
+  "at": "2026-12-23T05:08:31.464Z"
+}

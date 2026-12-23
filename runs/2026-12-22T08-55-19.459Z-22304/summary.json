@@ -1,0 +1,33 @@
+{
+  "stop": "connection",
+  "error": "Три попытки входа не удались. Проверь мир и режим авторизации.",
+  "mode": "full",
+  "world": "default",
+  "calls": 387,
+  "limit": 100000,
+  "items": [],
+  "lastStep": {
+    "action": "fill_bucket",
+    "item": "lava_bucket",
+    "count": 1,
+    "consumes": {
+      "bucket": 1
+    },
+    "produces": {
+      "lava_bucket": 1
+    },
+    "phase": "tunnel",
+    "target": {
+      "x": 329,
+      "y": 99,
+      "z": -151
+    },
+    "destination": {
+      "x": 300,
+      "y": 88,
+      "z": -122
+    },
+    "steps": 41
+  },
+  "at": "2026-12-22T11:39:22.384Z"
+}

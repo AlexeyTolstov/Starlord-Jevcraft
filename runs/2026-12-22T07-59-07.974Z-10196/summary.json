@@ -1,0 +1,14 @@
+{
+  "stop": "interrupted",
+  "mode": "full",
+  "world": "trial01",
+  "calls": 0,
+  "limit": 500,
+  "items": [],
+  "lastStep": {
+    "action": "detour",
+    "choice": "travel_old_growth_spruce_taiga",
+    "from": "step:none"
+  },
+  "at": "2026-12-22T08:00:13.315Z"
+}

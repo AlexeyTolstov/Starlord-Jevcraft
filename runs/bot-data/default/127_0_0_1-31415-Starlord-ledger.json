@@ -1,0 +1,421 @@
+{
+  "version": 1,
+  "runs": {
+    "request-mxyyfso4-twdu": {
+      "id": "request-mxyyfso4-twdu",
+      "kind": "request",
+      "name": "Beat the game",
+      "status": "open",
+      "startedAt": "2026-12-22T17:05:21.122Z",
+      "endedAt": null,
+      "restarts": 0,
+      "processId": "8916-mxyyfrif",
+      "calls": 2509,
+      "failed": 239,
+      "inputTokens": 8799731,
+      "outputTokens": 0,
+      "latencyMs": 6209682,
+      "costUsd": 0,
+      "byKind": {
+        "survival": {
+          "calls": 1171,
+          "failed": 133,
+          "inputTokens": 3108885,
+          "outputTokens": 0,
+          "latencyMs": 2511536,
+          "costUsd": 0
+        },
+        "upkeep": {
+          "calls": 317,
+          "failed": 57,
+          "inputTokens": 800411,
+          "outputTokens": 0,
+          "latencyMs": 492303,
+          "costUsd": 0
+        },
+        "source": {
+          "calls": 19,
+          "failed": 0,
+          "inputTokens": 30039,
+          "outputTokens": 0,
+          "latencyMs": 18366,
+          "costUsd": 0
+        },
+        "combat": {
+          "calls": 282,
+          "failed": 3,
+          "inputTokens": 1805109,
+          "outputTokens": 0,
+          "latencyMs": 1205122,
+          "costUsd": 0
+        },
+        "strategy": {
+          "calls": 336,
+          "failed": 39,
+          "inputTokens": 1758083,
+          "outputTokens": 0,
+          "latencyMs": 1056764,
+          "costUsd": 0
+        },
+        "mining": {
+          "calls": 79,
+          "failed": 0,
+          "inputTokens": 117634,
+          "outputTokens": 0,
+          "latencyMs": 95896,
+          "costUsd": 0
+        },
+        "smelting": {
+          "calls": 57,
+          "failed": 0,
+          "inputTokens": 144258,
+          "outputTokens": 0,
+          "latencyMs": 85102,
+          "costUsd": 0
+        },
+        "idle": {
+          "calls": 226,
+          "failed": 7,
+          "inputTokens": 982209,
+          "outputTokens": 0,
+          "latencyMs": 712358,
+          "costUsd": 0
+        },
+        "explore": {
+          "calls": 21,
+          "failed": 0,
+          "inputTokens": 52691,
+          "outputTokens": 0,
+          "latencyMs": 31311,
+          "costUsd": 0
+        },
+        "pickup": {
+          "calls": 1,
+          "failed": 0,
+          "inputTokens": 412,
+          "outputTokens": 0,
+          "latencyMs": 924,
+          "costUsd": 0
+        }
+      },
+      "byDay": {
+        "0": {
+          "calls": 83,
+          "failed": 0,
+          "inputTokens": 257334,
+          "outputTokens": 0,
+          "latencyMs": 162963,
+          "costUsd": 0
+        },
+        "1": {
+          "calls": 181,
+          "failed": 1,
+          "inputTokens": 815949,
+          "outputTokens": 0,
+          "latencyMs": 537763,
+          "costUsd": 0
+        },
+        "2": {
+          "calls": 315,
+          "failed": 185,
+          "inputTokens": 604137,
+          "outputTokens": 0,
+          "latencyMs": 740913,
+          "costUsd": 0
+        },
+        "3": {
+          "calls": 135,
+          "failed": 43,
+          "inputTokens": 395756,
+          "outputTokens": 0,
+          "latencyMs": 345239,
+          "costUsd": 0
+        },
+        "4": {
+          "calls": 22,
+          "failed": 0,
+          "inputTokens": 66737,
+          "outputTokens": 0,
+          "latencyMs": 43257,
+          "costUsd": 0
+        },
+        "5": {
+          "calls": 52,
+          "failed": 0,
+          "inputTokens": 186962,
+          "outputTokens": 0,
+          "latencyMs": 115966,
+          "costUsd": 0
+        },
+        "6": {
+          "calls": 107,
+          "failed": 0,
+          "inputTokens": 520837,
+          "outputTokens": 0,
+          "latencyMs": 348175,
+          "costUsd": 0
+        },
+        "7": {
+          "calls": 70,
+          "failed": 0,
+          "inputTokens": 263581,
+          "outputTokens": 0,
+          "latencyMs": 168236,
+          "costUsd": 0
+        },
+        "8": {
+          "calls": 90,
+          "failed": 0,
+          "inputTokens": 430812,
+          "outputTokens": 0,
+          "latencyMs": 289157,
+          "costUsd": 0
+        },
+        "9": {
+          "calls": 4,
+          "failed": 0,
+          "inputTokens": 16182,
+          "outputTokens": 0,
+          "latencyMs": 8700,
+          "costUsd": 0
+        },
+        "10": {
+          "calls": 2,
+          "failed": 0,
+          "inputTokens": 5199,
+          "outputTokens": 0,
+          "latencyMs": 2764,
+          "costUsd": 0
+        },
+        "11": {
+          "calls": 27,
+          "failed": 0,
+          "inputTokens": 89197,
+          "outputTokens": 0,
+          "latencyMs": 53741,
+          "costUsd": 0
+        },
+        "12": {
+          "calls": 86,
+          "failed": 2,
+          "inputTokens": 317337,
+          "outputTokens": 0,
+          "latencyMs": 203228,
+          "costUsd": 0
+        },
+        "13": {
+          "calls": 18,
+          "failed": 0,
+          "inputTokens": 74896,
+          "outputTokens": 0,
+          "latencyMs": 53017,
+          "costUsd": 0
+        },
+        "14": {
+          "calls": 66,
+          "failed": 0,
+          "inputTokens": 249899,
+          "outputTokens": 0,
+          "latencyMs": 153121,
+          "costUsd": 0
+        },
+        "15": {
+          "calls": 38,
+          "failed": 0,
+          "inputTokens": 106189,
+          "outputTokens": 0,
+          "latencyMs": 70762,
+          "costUsd": 0
+        },
+        "16": {
+          "calls": 47,
+          "failed": 0,
+          "inputTokens": 152961,
+          "outputTokens": 0,
+          "latencyMs": 113893,
+          "costUsd": 0
+        },
+        "17": {
+          "calls": 33,
+          "failed": 7,
+          "inputTokens": 92866,
+          "outputTokens": 0,
+          "latencyMs": 228907,
+          "costUsd": 0
+        },
+        "18": {
+          "calls": 65,
+          "failed": 0,
+          "inputTokens": 240345,
+          "outputTokens": 0,
+          "latencyMs": 148483,
+          "costUsd": 0
+        },
+        "19": {
+          "calls": 78,
+          "failed": 0,
+          "inputTokens": 263383,
+          "outputTokens": 0,
+          "latencyMs": 160702,
+          "costUsd": 0
+        },
+        "20": {
+          "calls": 48,
+          "failed": 0,
+          "inputTokens": 189037,
+          "outputTokens": 0,
+          "latencyMs": 112192,
+          "costUsd": 0
+        },
+        "21": {
+          "calls": 41,
+          "failed": 0,
+          "inputTokens": 148935,
+          "outputTokens": 0,
+          "latencyMs": 95835,
+          "costUsd": 0
+        },
+        "22": {
+          "calls": 32,
+          "failed": 0,
+          "inputTokens": 114373,
+          "outputTokens": 0,
+          "latencyMs": 68028,
+          "costUsd": 0
+        },
+        "23": {
+          "calls": 108,
+          "failed": 0,
+          "inputTokens": 389201,
+          "outputTokens": 0,
+          "latencyMs": 254845,
+          "costUsd": 0
+        },
+        "24": {
+          "calls": 65,
+          "failed": 0,
+          "inputTokens": 253185,
+          "outputTokens": 0,
+          "latencyMs": 167668,
+          "costUsd": 0
+        },
+        "25": {
+          "calls": 65,
+          "failed": 0,
+          "inputTokens": 242885,
+          "outputTokens": 0,
+          "latencyMs": 135517,
+          "costUsd": 0
+        },
+        "26": {
+          "calls": 48,
+          "failed": 0,
+          "inputTokens": 223066,
+          "outputTokens": 0,
+          "latencyMs": 146169,
+          "costUsd": 0
+        },
+        "27": {
+          "calls": 55,
+          "failed": 0,
+          "inputTokens": 194153,
+          "outputTokens": 0,
+          "latencyMs": 114924,
+          "costUsd": 0
+        },
+        "28": {
+          "calls": 70,
+          "failed": 0,
+          "inputTokens": 240927,
+          "outputTokens": 0,
+          "latencyMs": 149826,
+          "costUsd": 0
+        },
+        "29": {
+          "calls": 90,
+          "failed": 1,
+          "inputTokens": 328355,
+          "outputTokens": 0,
+          "latencyMs": 203436,
+          "costUsd": 0
+        },
+        "30": {
+          "calls": 66,
+          "failed": 0,
+          "inputTokens": 272342,
+          "outputTokens": 0,
+          "latencyMs": 179290,
+          "costUsd": 0
+        },
+        "31": {
+          "calls": 65,
+          "failed": 0,
+          "inputTokens": 236282,
+          "outputTokens": 0,
+          "latencyMs": 135128,
+          "costUsd": 0
+        },
+        "32": {
+          "calls": 64,
+          "failed": 0,
+          "inputTokens": 226746,
+          "outputTokens": 0,
+          "latencyMs": 140224,
+          "costUsd": 0
+        },
+        "33": {
+          "calls": 35,
+          "failed": 0,
+          "inputTokens": 97694,
+          "outputTokens": 0,
+          "latencyMs": 58796,
+          "costUsd": 0
+        },
+        "34": {
+          "calls": 71,
+          "failed": 0,
+          "inputTokens": 268126,
+          "outputTokens": 0,
+          "latencyMs": 173696,
+          "costUsd": 0
+        },
+        "35": {
+          "calls": 60,
+          "failed": 0,
+          "inputTokens": 208232,
+          "outputTokens": 0,
+          "latencyMs": 113947,
+          "costUsd": 0
+        },
+        "36": {
+          "calls": 6,
+          "failed": 0,
+          "inputTokens": 13352,
+          "outputTokens": 0,
+          "latencyMs": 9025,
+          "costUsd": 0
+        }
+      }
+    }
+  },
+  "closed": [],
+  "idle": {
+    "id": "idle",
+    "kind": "idle",
+    "name": "Between requests",
+    "status": "open",
+    "startedAt": "2026-12-22T17:05:19.654Z",
+    "endedAt": null,
+    "restarts": 0,
+    "processId": null,
+    "calls": 0,
+    "failed": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "latencyMs": 0,
+    "costUsd": 0,
+    "byKind": {},
+    "byDay": {}
+  },
+  "updatedAt": "2026-12-23T05:08:05.068Z"
+}

@@ -1,0 +1,331 @@
+(venv) kashpareg@imladris:~/sirius/minecraft_project/model_serve$ CUDA_VISIBLE_DEVICES=3 python serve.py --device cuda
+Downloading chat_template.jinja ...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Downloading config.json ...
+Downloading inference/bidir_prefix.py ...
+Downloading inference/vendor/direct_logit_engine.py ...
+Downloading inference/vendor/dynamic_candidate_codec.py ...
+Downloading inference/vendor/joint_request_codec.py ...
+Downloading inference/vendor/joint_request_codec_v2.py ...
+Downloading inference/vendor/masked_logit_readout.py ...
+Downloading inference/vendor/prompt_compiler.py ...
+Downloading inference/vendor/systemone_schema.py ...
+Downloading model.safetensors ...
+Downloading tokenizer.json ...
+Downloading tokenizer_config.json ...
+Verified Starlord files at /home/kashpareg/sirius/minecraft_project/model_serve/weights
+Traceback (most recent call last):
+  File "/home/kashpareg/sirius/minecraft_project/model_serve/serve.py", line 223, in <module>
+    main()
+    ~~~~^^
+  File "/home/kashpareg/sirius/minecraft_project/model_serve/serve.py", line 213, in main
+    with HTTPServer(("127.0.0.1", args.port), Handler) as server:
+         ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/socketserver.py", line 457, in __init__
+    self.server_bind()
+    ~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/http/server.py", line 148, in server_bind
+    socketserver.TCPServer.server_bind(self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.14/socketserver.py", line 478, in server_bind
+    self.socket.bind(self.server_address)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 98] Address already in use
+(venv) kashpareg@imladris:~/sirius/minecraft_project/model_serve$ CUDA_VISIBLE_DEVICES=3 python serve.py --device cuda --port 8001
+Verified Starlord files at /home/kashpareg/sirius/minecraft_project/model_serve/weights
+The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+Loading weights: 100%|██████████████████████████████████████████████████████████████| 320/320 [00:00<00:00, 478.15it/s]
+Ready at http://127.0.0.1:8001  {'status': 'ready', 'model': 'xsdfasfgsa/Starlord-0.8B-v2.1-preview', 'revision': 'e6d9577f1e20d3260a983df4b535c0fdf9daee35', 'device': 'cuda', 'dtype': 'torch.bfloat16', 'max_tokens': 16384}
+127.0.0.1 - - [22/Dec/2026 11:41:32] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:42:14] "GET /health HTTP/1.1" 200 -
+Starlord: 539 tokens, 2.05s
+127.0.0.1 - - [22/Dec/2026 11:42:17] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 322 tokens, 0.61s
+127.0.0.1 - - [22/Dec/2026 11:42:17] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:43:09] "GET /health HTTP/1.1" 200 -
+Starlord: 2101 tokens, 1.64s
+127.0.0.1 - - [22/Dec/2026 11:43:12] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 3151 tokens, 1.80s
+127.0.0.1 - - [22/Dec/2026 11:43:15] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1245 tokens, 0.79s
+127.0.0.1 - - [22/Dec/2026 11:43:24] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2275 tokens, 1.34s
+127.0.0.1 - - [22/Dec/2026 11:43:47] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2443 tokens, 1.35s
+127.0.0.1 - - [22/Dec/2026 11:43:50] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 919 tokens, 1.09s
+127.0.0.1 - - [22/Dec/2026 11:46:16] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 3233 tokens, 1.86s
+127.0.0.1 - - [22/Dec/2026 11:48:39] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 4026 tokens, 2.17s
+127.0.0.1 - - [22/Dec/2026 11:48:48] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 696 tokens, 0.53s
+127.0.0.1 - - [22/Dec/2026 11:49:08] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2173 tokens, 1.15s
+127.0.0.1 - - [22/Dec/2026 11:49:24] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 454 tokens, 0.44s
+127.0.0.1 - - [22/Dec/2026 11:49:48] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2026 tokens, 1.07s
+127.0.0.1 - - [22/Dec/2026 11:50:14] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 390 tokens, 0.39s
+127.0.0.1 - - [22/Dec/2026 11:50:22] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 390 tokens, 0.41s
+127.0.0.1 - - [22/Dec/2026 11:50:43] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1264 tokens, 0.75s
+127.0.0.1 - - [22/Dec/2026 11:51:00] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2471 tokens, 1.26s
+127.0.0.1 - - [22/Dec/2026 11:51:01] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2720 tokens, 1.86s
+127.0.0.1 - - [22/Dec/2026 11:51:57] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2681 tokens, 1.60s
+127.0.0.1 - - [22/Dec/2026 11:53:03] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 267 tokens, 0.36s
+127.0.0.1 - - [22/Dec/2026 11:54:15] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 616 tokens, 0.44s
+127.0.0.1 - - [22/Dec/2026 11:54:19] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2993 tokens, 1.60s
+127.0.0.1 - - [22/Dec/2026 11:55:28] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1804 tokens, 0.97s
+127.0.0.1 - - [22/Dec/2026 11:55:39] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 445 tokens, 0.39s
+127.0.0.1 - - [22/Dec/2026 11:57:25] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1931 tokens, 1.09s
+127.0.0.1 - - [22/Dec/2026 11:58:52] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:59:43] "GET /health HTTP/1.1" 200 -
+Starlord: 539 tokens, 0.43s
+127.0.0.1 - - [22/Dec/2026 11:59:44] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 322 tokens, 0.26s
+127.0.0.1 - - [22/Dec/2026 11:59:44] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [22/Dec/2026 11:59:53] "GET /health HTTP/1.1" 200 -
+Starlord: 1044 tokens, 0.61s
+127.0.0.1 - - [22/Dec/2026 11:59:58] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1683 tokens, 0.80s
+127.0.0.1 - - [22/Dec/2026 11:59:59] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1782 tokens, 0.85s
+127.0.0.1 - - [22/Dec/2026 12:00:00] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 979 tokens, 0.60s
+127.0.0.1 - - [22/Dec/2026 12:00:06] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1654 tokens, 0.78s
+127.0.0.1 - - [22/Dec/2026 12:00:06] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2189 tokens, 1.18s
+127.0.0.1 - - [22/Dec/2026 12:00:15] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2414 tokens, 1.28s
+127.0.0.1 - - [22/Dec/2026 12:00:42] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1177 tokens, 0.73s
+127.0.0.1 - - [22/Dec/2026 12:00:53] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 5792 tokens, 3.49s
+127.0.0.1 - - [22/Dec/2026 12:01:10] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 528 tokens, 0.49s
+127.0.0.1 - - [22/Dec/2026 12:01:17] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 3917 tokens, 2.33s
+127.0.0.1 - - [22/Dec/2026 12:02:07] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 578 tokens, 0.47s
+127.0.0.1 - - [22/Dec/2026 12:02:08] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 716 tokens, 0.61s
+127.0.0.1 - - [22/Dec/2026 12:02:28] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2629 tokens, 1.52s
+127.0.0.1 - - [22/Dec/2026 12:02:33] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1381 tokens, 0.73s
+127.0.0.1 - - [22/Dec/2026 12:02:34] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 5027 tokens, 2.95s
+127.0.0.1 - - [22/Dec/2026 12:02:39] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 3067 tokens, 1.75s
+127.0.0.1 - - [22/Dec/2026 12:02:47] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 3320 tokens, 1.66s
+127.0.0.1 - - [22/Dec/2026 12:02:49] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 6044 tokens, 3.80s
+127.0.0.1 - - [22/Dec/2026 12:02:55] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2052 tokens, 1.13s
+127.0.0.1 - - [22/Dec/2026 12:03:20] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 864 tokens, 0.46s
+127.0.0.1 - - [22/Dec/2026 12:03:20] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1957 tokens, 1.18s
+127.0.0.1 - - [22/Dec/2026 12:03:46] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2387 tokens, 1.41s
+127.0.0.1 - - [22/Dec/2026 12:04:20] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1271 tokens, 0.75s
+127.0.0.1 - - [22/Dec/2026 12:04:26] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 969 tokens, 0.55s
+127.0.0.1 - - [22/Dec/2026 12:04:27] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2607 tokens, 1.54s
+127.0.0.1 - - [22/Dec/2026 12:04:45] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1951 tokens, 1.04s
+127.0.0.1 - - [22/Dec/2026 12:04:47] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 4288 tokens, 2.38s
+127.0.0.1 - - [22/Dec/2026 12:04:49] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2265 tokens, 1.35s
+127.0.0.1 - - [22/Dec/2026 12:04:55] "POST /v1/systemone HTTP/1.1" 200 -
+Inference failed: CUDA out of memory. Tried to allocate 4.62 GiB. GPU 0 has a total capacity of 7.61 GiB of which 3.14 GiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 3.58 GiB memory in use. Of the allocated memory 2.58 GiB is allocated by PyTorch, and 900.72 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:05:02] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.62 GiB. GPU 0 has a total capacity of 7.61 GiB of which 3.17 GiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 3.55 GiB memory in use. Of the allocated memory 2.58 GiB is allocated by PyTorch, and 874.72 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:05:05] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.62 GiB. GPU 0 has a total capacity of 7.61 GiB of which 3.20 GiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 3.52 GiB memory in use. Of the allocated memory 2.58 GiB is allocated by PyTorch, and 840.72 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:05:08] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.62 GiB. GPU 0 has a total capacity of 7.61 GiB of which 3.20 GiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 3.52 GiB memory in use. Of the allocated memory 2.58 GiB is allocated by PyTorch, and 840.72 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:05:13] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.62 GiB. GPU 0 has a total capacity of 7.61 GiB of which 3.20 GiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 3.52 GiB memory in use. Of the allocated memory 2.58 GiB is allocated by PyTorch, and 840.72 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:05:23] "POST /v1/systemone HTTP/1.1" 500 -
+Starlord: 2216 tokens, 1.30s
+127.0.0.1 - - [22/Dec/2026 12:05:30] "POST /v1/systemone HTTP/1.1" 200 -
+Inference failed: CUDA out of memory. Tried to allocate 4.62 GiB. GPU 0 has a total capacity of 7.61 GiB of which 3.20 GiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 3.52 GiB memory in use. Of the allocated memory 2.58 GiB is allocated by PyTorch, and 840.72 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:05:39] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.62 GiB. GPU 0 has a total capacity of 7.61 GiB of which 3.20 GiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 3.52 GiB memory in use. Of the allocated memory 2.58 GiB is allocated by PyTorch, and 840.72 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:05:55] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.62 GiB. GPU 0 has a total capacity of 7.61 GiB of which 3.20 GiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 3.52 GiB memory in use. Of the allocated memory 2.58 GiB is allocated by PyTorch, and 840.72 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:06:12] "POST /v1/systemone HTTP/1.1" 500 -
+Starlord: 2656 tokens, 1.56s
+127.0.0.1 - - [22/Dec/2026 12:06:25] "POST /v1/systemone HTTP/1.1" 200 -
+Inference failed: CUDA out of memory. Tried to allocate 4.62 GiB. GPU 0 has a total capacity of 7.61 GiB of which 3.20 GiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 3.52 GiB memory in use. Of the allocated memory 2.58 GiB is allocated by PyTorch, and 840.72 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:06:28] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.62 GiB. GPU 0 has a total capacity of 7.61 GiB of which 3.20 GiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 3.52 GiB memory in use. Of the allocated memory 2.58 GiB is allocated by PyTorch, and 840.72 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:06:44] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.62 GiB. GPU 0 has a total capacity of 7.61 GiB of which 3.20 GiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 3.52 GiB memory in use. Of the allocated memory 2.58 GiB is allocated by PyTorch, and 840.72 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:07:00] "POST /v1/systemone HTTP/1.1" 500 -
+Starlord: 1402 tokens, 0.77s
+127.0.0.1 - - [22/Dec/2026 12:07:05] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 952 tokens, 0.47s
+127.0.0.1 - - [22/Dec/2026 12:07:05] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1430 tokens, 0.80s
+127.0.0.1 - - [22/Dec/2026 12:07:08] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1439 tokens, 0.70s
+127.0.0.1 - - [22/Dec/2026 12:07:08] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 7463 tokens, 4.19s
+127.0.0.1 - - [22/Dec/2026 12:07:13] "POST /v1/systemone HTTP/1.1" 200 -
+Inference failed: CUDA out of memory. Tried to allocate 4.62 GiB. GPU 0 has a total capacity of 7.61 GiB of which 3.87 GiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 2.85 GiB memory in use. Of the allocated memory 2.58 GiB is allocated by PyTorch, and 150.72 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:07:17] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.62 GiB. GPU 0 has a total capacity of 7.61 GiB of which 3.68 GiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 3.04 GiB memory in use. Of the allocated memory 2.58 GiB is allocated by PyTorch, and 345.19 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:07:33] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.62 GiB. GPU 0 has a total capacity of 7.61 GiB of which 3.68 GiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 3.04 GiB memory in use. Of the allocated memory 2.58 GiB is allocated by PyTorch, and 345.19 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:07:49] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.62 GiB. GPU 0 has a total capacity of 7.61 GiB of which 3.68 GiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 3.04 GiB memory in use. Of the allocated memory 2.58 GiB is allocated by PyTorch, and 345.19 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:08:05] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.62 GiB. GPU 0 has a total capacity of 7.61 GiB of which 3.68 GiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 3.04 GiB memory in use. Of the allocated memory 2.58 GiB is allocated by PyTorch, and 345.19 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:08:22] "POST /v1/systemone HTTP/1.1" 500 -
+Starlord: 2159 tokens, 1.19s
+127.0.0.1 - - [22/Dec/2026 12:08:36] "POST /v1/systemone HTTP/1.1" 200 -
+Inference failed: CUDA out of memory. Tried to allocate 4.62 GiB. GPU 0 has a total capacity of 7.61 GiB of which 3.68 GiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 3.04 GiB memory in use. Of the allocated memory 2.58 GiB is allocated by PyTorch, and 345.19 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:08:38] "POST /v1/systemone HTTP/1.1" 500 -
+Starlord: 2376 tokens, 1.34s
+127.0.0.1 - - [22/Dec/2026 12:08:47] "POST /v1/systemone HTTP/1.1" 200 -
+Inference failed: CUDA out of memory. Tried to allocate 4.62 GiB. GPU 0 has a total capacity of 7.61 GiB of which 3.68 GiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 3.04 GiB memory in use. Of the allocated memory 2.58 GiB is allocated by PyTorch, and 345.19 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:08:54] "POST /v1/systemone HTTP/1.1" 500 -
+Starlord: 2345 tokens, 1.29s
+127.0.0.1 - - [22/Dec/2026 12:08:58] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 2555 tokens, 1.38s
+127.0.0.1 - - [22/Dec/2026 12:09:10] "POST /v1/systemone HTTP/1.1" 200 -
+Inference failed: CUDA out of memory. Tried to allocate 4.62 GiB. GPU 0 has a total capacity of 7.61 GiB of which 3.68 GiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 3.04 GiB memory in use. Of the allocated memory 2.58 GiB is allocated by PyTorch, and 345.19 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:09:11] "POST /v1/systemone HTTP/1.1" 500 -
+Starlord: 2347 tokens, 1.21s
+127.0.0.1 - - [22/Dec/2026 12:09:23] "POST /v1/systemone HTTP/1.1" 200 -
+Inference failed: CUDA out of memory. Tried to allocate 4.62 GiB. GPU 0 has a total capacity of 7.61 GiB of which 3.68 GiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 3.04 GiB memory in use. Of the allocated memory 2.58 GiB is allocated by PyTorch, and 345.19 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:09:27] "POST /v1/systemone HTTP/1.1" 500 -
+Starlord: 2557 tokens, 1.39s
+127.0.0.1 - - [22/Dec/2026 12:09:35] "POST /v1/systemone HTTP/1.1" 200 -
+Inference failed: CUDA out of memory. Tried to allocate 4.62 GiB. GPU 0 has a total capacity of 7.61 GiB of which 3.68 GiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 3.04 GiB memory in use. Of the allocated memory 2.58 GiB is allocated by PyTorch, and 345.19 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:09:43] "POST /v1/systemone HTTP/1.1" 500 -
+Starlord: 2386 tokens, 1.59s
+127.0.0.1 - - [22/Dec/2026 12:09:57] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 5504 tokens, 2.89s
+127.0.0.1 - - [22/Dec/2026 12:10:00] "POST /v1/systemone HTTP/1.1" 200 -
+Inference failed: CUDA out of memory. Tried to allocate 4.62 GiB. GPU 0 has a total capacity of 7.61 GiB of which 3.68 GiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 3.04 GiB memory in use. Of the allocated memory 2.58 GiB is allocated by PyTorch, and 345.19 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:10:01] "POST /v1/systemone HTTP/1.1" 500 -
+Starlord: 1146 tokens, 0.69s
+127.0.0.1 - - [22/Dec/2026 12:10:04] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1177 tokens, 0.58s
+127.0.0.1 - - [22/Dec/2026 12:10:04] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 1428 tokens, 0.70s
+127.0.0.1 - - [22/Dec/2026 12:10:05] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 3988 tokens, 2.26s
+127.0.0.1 - - [22/Dec/2026 12:10:08] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 4267 tokens, 2.41s
+127.0.0.1 - - [22/Dec/2026 12:10:11] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 4538 tokens, 2.66s
+127.0.0.1 - - [22/Dec/2026 12:10:14] "POST /v1/systemone HTTP/1.1" 200 -
+Starlord: 522 tokens, 0.42s
+127.0.0.1 - - [22/Dec/2026 12:10:14] "POST /v1/systemone HTTP/1.1" 200 -
+Inference failed: CUDA out of memory. Tried to allocate 4.92 GiB. GPU 0 has a total capacity of 7.61 GiB of which 3.68 GiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 3.04 GiB memory in use. Of the allocated memory 2.63 GiB is allocated by PyTorch, and 293.36 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:10:19] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.92 GiB. GPU 0 has a total capacity of 7.61 GiB of which 3.58 GiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 3.14 GiB memory in use. Of the allocated memory 2.63 GiB is allocated by PyTorch, and 395.36 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:10:21] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.92 GiB. GPU 0 has a total capacity of 7.61 GiB of which 3.58 GiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 3.14 GiB memory in use. Of the allocated memory 2.63 GiB is allocated by PyTorch, and 395.36 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:10:24] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.92 GiB. GPU 0 has a total capacity of 7.61 GiB of which 3.58 GiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 3.14 GiB memory in use. Of the allocated memory 2.63 GiB is allocated by PyTorch, and 395.36 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:10:30] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.95 GiB. GPU 0 has a total capacity of 7.61 GiB of which 3.58 GiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 3.14 GiB memory in use. Of the allocated memory 2.64 GiB is allocated by PyTorch, and 389.58 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:10:38] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.95 GiB. GPU 0 has a total capacity of 7.61 GiB of which 3.58 GiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 3.14 GiB memory in use. Of the allocated memory 2.64 GiB is allocated by PyTorch, and 389.58 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:10:41] "POST /v1/systemone HTTP/1.1" 500 -
+Starlord: 522 tokens, 0.40s
+127.0.0.1 - - [22/Dec/2026 12:10:41] "POST /v1/systemone HTTP/1.1" 200 -
+Inference failed: CUDA out of memory. Tried to allocate 4.95 GiB. GPU 0 has a total capacity of 7.61 GiB of which 3.58 GiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 3.14 GiB memory in use. Of the allocated memory 2.64 GiB is allocated by PyTorch, and 389.58 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:10:44] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.95 GiB. GPU 0 has a total capacity of 7.61 GiB of which 3.58 GiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 3.14 GiB memory in use. Of the allocated memory 2.64 GiB is allocated by PyTorch, and 389.58 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:10:49] "POST /v1/systemone HTTP/1.1" 500 -
+Starlord: 526 tokens, 0.68s
+127.0.0.1 - - [22/Dec/2026 12:10:52] "POST /v1/systemone HTTP/1.1" 200 -
+Inference failed: CUDA out of memory. Tried to allocate 4.95 GiB. GPU 0 has a total capacity of 7.61 GiB of which 3.58 GiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 3.14 GiB memory in use. Of the allocated memory 2.64 GiB is allocated by PyTorch, and 389.58 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:10:59] "POST /v1/systemone HTTP/1.1" 500 -
+Starlord: 2796 tokens, 1.52s
+127.0.0.1 - - [22/Dec/2026 12:11:06] "POST /v1/systemone HTTP/1.1" 200 -
+Inference failed: CUDA out of memory. Tried to allocate 3.37 GiB. GPU 0 has a total capacity of 7.61 GiB of which 664.25 MiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 6.07 GiB memory in use. Of the allocated memory 5.64 GiB is allocated by PyTorch, and 318.31 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:11:08] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 3.37 GiB. GPU 0 has a total capacity of 7.61 GiB of which 664.25 MiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 6.07 GiB memory in use. Of the allocated memory 5.64 GiB is allocated by PyTorch, and 318.31 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:11:10] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 3.37 GiB. GPU 0 has a total capacity of 7.61 GiB of which 664.25 MiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 6.07 GiB memory in use. Of the allocated memory 5.64 GiB is allocated by PyTorch, and 318.31 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:11:13] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.95 GiB. GPU 0 has a total capacity of 7.61 GiB of which 664.25 MiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 6.07 GiB memory in use. Of the allocated memory 2.64 GiB is allocated by PyTorch, and 3.31 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:11:15] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 3.37 GiB. GPU 0 has a total capacity of 7.61 GiB of which 664.25 MiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 6.07 GiB memory in use. Of the allocated memory 5.64 GiB is allocated by PyTorch, and 318.31 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:11:18] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 3.37 GiB. GPU 0 has a total capacity of 7.61 GiB of which 664.25 MiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 6.07 GiB memory in use. Of the allocated memory 5.64 GiB is allocated by PyTorch, and 318.31 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:11:28] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.95 GiB. GPU 0 has a total capacity of 7.61 GiB of which 664.25 MiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 6.07 GiB memory in use. Of the allocated memory 2.64 GiB is allocated by PyTorch, and 3.31 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:11:32] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 3.37 GiB. GPU 0 has a total capacity of 7.61 GiB of which 664.25 MiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 6.07 GiB memory in use. Of the allocated memory 5.64 GiB is allocated by PyTorch, and 318.31 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:11:44] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.95 GiB. GPU 0 has a total capacity of 7.61 GiB of which 664.25 MiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 6.07 GiB memory in use. Of the allocated memory 2.64 GiB is allocated by PyTorch, and 3.31 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:11:48] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 3.37 GiB. GPU 0 has a total capacity of 7.61 GiB of which 664.25 MiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 6.07 GiB memory in use. Of the allocated memory 5.64 GiB is allocated by PyTorch, and 318.31 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:12:00] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.95 GiB. GPU 0 has a total capacity of 7.61 GiB of which 664.25 MiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 6.07 GiB memory in use. Of the allocated memory 2.64 GiB is allocated by PyTorch, and 3.31 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:12:04] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 3.37 GiB. GPU 0 has a total capacity of 7.61 GiB of which 664.25 MiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 6.07 GiB memory in use. Of the allocated memory 5.64 GiB is allocated by PyTorch, and 318.31 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:12:17] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.95 GiB. GPU 0 has a total capacity of 7.61 GiB of which 664.25 MiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 6.07 GiB memory in use. Of the allocated memory 2.64 GiB is allocated by PyTorch, and 3.31 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:12:20] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 3.37 GiB. GPU 0 has a total capacity of 7.61 GiB of which 664.25 MiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 6.07 GiB memory in use. Of the allocated memory 5.64 GiB is allocated by PyTorch, and 318.31 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:12:33] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.95 GiB. GPU 0 has a total capacity of 7.61 GiB of which 664.25 MiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 6.07 GiB memory in use. Of the allocated memory 2.64 GiB is allocated by PyTorch, and 3.31 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:12:37] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 3.37 GiB. GPU 0 has a total capacity of 7.61 GiB of which 664.25 MiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 6.07 GiB memory in use. Of the allocated memory 5.64 GiB is allocated by PyTorch, and 318.31 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:12:49] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.95 GiB. GPU 0 has a total capacity of 7.61 GiB of which 664.25 MiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 6.07 GiB memory in use. Of the allocated memory 2.64 GiB is allocated by PyTorch, and 3.31 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:12:53] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 3.37 GiB. GPU 0 has a total capacity of 7.61 GiB of which 664.25 MiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 6.07 GiB memory in use. Of the allocated memory 5.64 GiB is allocated by PyTorch, and 318.31 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:13:05] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.95 GiB. GPU 0 has a total capacity of 7.61 GiB of which 664.25 MiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 6.07 GiB memory in use. Of the allocated memory 2.64 GiB is allocated by PyTorch, and 3.31 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:13:10] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 3.37 GiB. GPU 0 has a total capacity of 7.61 GiB of which 664.25 MiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 6.07 GiB memory in use. Of the allocated memory 5.64 GiB is allocated by PyTorch, and 318.31 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:13:22] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.95 GiB. GPU 0 has a total capacity of 7.61 GiB of which 664.25 MiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 6.07 GiB memory in use. Of the allocated memory 2.64 GiB is allocated by PyTorch, and 3.31 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:13:26] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 3.37 GiB. GPU 0 has a total capacity of 7.61 GiB of which 664.25 MiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 6.07 GiB memory in use. Of the allocated memory 5.64 GiB is allocated by PyTorch, and 318.31 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:13:38] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.95 GiB. GPU 0 has a total capacity of 7.61 GiB of which 664.25 MiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 6.07 GiB memory in use. Of the allocated memory 2.64 GiB is allocated by PyTorch, and 3.31 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:13:42] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 3.37 GiB. GPU 0 has a total capacity of 7.61 GiB of which 664.25 MiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 6.07 GiB memory in use. Of the allocated memory 5.64 GiB is allocated by PyTorch, and 318.31 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:13:54] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.95 GiB. GPU 0 has a total capacity of 7.61 GiB of which 664.25 MiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 6.07 GiB memory in use. Of the allocated memory 2.64 GiB is allocated by PyTorch, and 3.31 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:13:58] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 3.37 GiB. GPU 0 has a total capacity of 7.61 GiB of which 664.25 MiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 6.07 GiB memory in use. Of the allocated memory 5.64 GiB is allocated by PyTorch, and 318.31 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:14:10] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.95 GiB. GPU 0 has a total capacity of 7.61 GiB of which 664.25 MiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 6.07 GiB memory in use. Of the allocated memory 2.64 GiB is allocated by PyTorch, and 3.31 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:14:15] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 3.37 GiB. GPU 0 has a total capacity of 7.61 GiB of which 664.25 MiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 6.07 GiB memory in use. Of the allocated memory 5.64 GiB is allocated by PyTorch, and 318.31 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:14:27] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.95 GiB. GPU 0 has a total capacity of 7.61 GiB of which 664.25 MiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 6.07 GiB memory in use. Of the allocated memory 2.64 GiB is allocated by PyTorch, and 3.31 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:14:31] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 3.37 GiB. GPU 0 has a total capacity of 7.61 GiB of which 664.25 MiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 6.07 GiB memory in use. Of the allocated memory 5.64 GiB is allocated by PyTorch, and 318.31 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:14:43] "POST /v1/systemone HTTP/1.1" 500 -
+Inference failed: CUDA out of memory. Tried to allocate 4.95 GiB. GPU 0 has a total capacity of 7.61 GiB of which 664.25 MiB is free. Process 455195 has 908.00 MiB memory in use. Including non-PyTorch memory, this process has 6.07 GiB memory in use. Of the allocated memory 2.64 GiB is allocated by PyTorch, and 3.31 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+127.0.0.1 - - [22/Dec/2026 12:14:47] "POST /v1/systemone HTTP/1.1" 500 -

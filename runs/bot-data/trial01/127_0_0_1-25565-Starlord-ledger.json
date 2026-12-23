@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "runs": {
+    "request-mxyeqrlx-q9gp": {
+      "id": "request-mxyeqrlx-q9gp",
+      "kind": "request",
+      "name": "Beat the game",
+      "status": "open",
+      "startedAt": "2026-12-22T07:54:00.643Z",
+      "endedAt": null,
+      "restarts": 1,
+      "processId": "10196-mxyexcqu",
+      "calls": 4,
+      "failed": 3,
+      "inputTokens": 1950,
+      "outputTokens": 0,
+      "latencyMs": 32847,
+      "costUsd": 0,
+      "byKind": {
+        "survival": {
+          "calls": 3,
+          "failed": 3,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "latencyMs": 9,
+          "costUsd": 0
+        },
+        "idle": {
+          "calls": 1,
+          "failed": 0,
+          "inputTokens": 1950,
+          "outputTokens": 0,
+          "latencyMs": 32838,
+          "costUsd": 0
+        }
+      },
+      "byDay": {
+        "0": {
+          "calls": 4,
+          "failed": 3,
+          "inputTokens": 1950,
+          "outputTokens": 0,
+          "latencyMs": 32847,
+          "costUsd": 0
+        }
+      }
+    }
+  },
+  "closed": [],
+  "idle": {
+    "id": "idle",
+    "kind": "idle",
+    "name": "Between requests",
+    "status": "open",
+    "startedAt": "2026-12-22T07:53:59.203Z",
+    "endedAt": null,
+    "restarts": 0,
+    "processId": null,
+    "calls": 0,
+    "failed": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "latencyMs": 0,
+    "costUsd": 0,
+    "byKind": {},
+    "byDay": {}
+  },
+  "updatedAt": "2026-12-22T07:59:10.548Z"
+}

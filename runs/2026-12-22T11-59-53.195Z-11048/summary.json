@@ -1,0 +1,47 @@
+{
+  "stop": "connection",
+  "error": "Три попытки входа не удались. Проверь мир и режим авторизации.",
+  "mode": "full",
+  "world": "default",
+  "calls": 17,
+  "limit": 100000,
+  "items": [],
+  "lastStep": {
+    "action": "craft",
+    "item": "iron_pickaxe",
+    "count": 1,
+    "needs_table": true,
+    "recipe": {
+      "shape": [
+        [
+          "iron_ingot",
+          "iron_ingot",
+          "iron_ingot"
+        ],
+        [
+          null,
+          "stick",
+          null
+        ],
+        [
+          null,
+          "stick",
+          null
+        ]
+      ],
+      "count": 1,
+      "id": "iron_pickaxe"
+    },
+    "requires": {
+      "crafting_table": 1
+    },
+    "consumes": {
+      "iron_ingot": 3,
+      "stick": 2
+    },
+    "produces": {
+      "iron_pickaxe": 1
+    }
+  },
+  "at": "2026-12-22T12:24:31.448Z"
+}
