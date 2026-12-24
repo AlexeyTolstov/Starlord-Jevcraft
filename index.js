@@ -36,7 +36,7 @@ function finish(reason, error) {
 }
 const client = new Starlord({limit, onLimit:()=>finish('limit'), onDecision:row=>{
   record({event:'decision',...row});
-  console.log('[Starlord]',row.call+'/'+limit,row.kind,Object.values(row.answers).map(a=>a.choice ?? a.score ?? a.noul).join(', '));
+  console.log('[' + client.model + ']',row.call+'/'+limit,row.kind,Object.values(row.answers).map(a=>a.choice ?? a.score ?? a.noul).join(', '));
 }});
 const mission = {mode,finish,step(g,bot){
   const step = g.step || g.survivalAction;
@@ -48,7 +48,7 @@ const mission = {mode,finish,step(g,bot){
 }};
 for (const signal of ['SIGINT','SIGTERM','SIGBREAK']) process.once(signal,()=>finish('interrupted'));
 async function main(){
-  console.log('Starlord • Minecraft 26.1 •',mode,'•',dir);
+  console.log(client.model + ' • Minecraft 26.1 •',mode,'•',dir);
   try {
     await reconnect(()=> {
       session = createSession(config,client,{stateDirectory,mission});

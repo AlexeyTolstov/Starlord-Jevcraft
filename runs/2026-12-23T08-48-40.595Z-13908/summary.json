@@ -1,0 +1,25 @@
+{
+  "stop": "connection",
+  "error": "Три попытки входа не удались. Проверь мир и режим авторизации.",
+  "mode": "full",
+  "world": "default",
+  "calls": 546,
+  "limit": 100000,
+  "items": [],
+  "lastStep": {
+    "action": "ascend_to_surface",
+    "method": "straight_up",
+    "from": {
+      "x": 8,
+      "y": 82,
+      "z": 66
+    },
+    "top": 89,
+    "target": {
+      "x": 8,
+      "y": 89,
+      "z": 66
+    }
+  },
+  "at": "2026-12-23T11:53:12.320Z"
+}

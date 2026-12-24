@@ -23,6 +23,7 @@ RUNTIME = ROOT / ".runtime"
 PYTHON = ROOT / ".venv" / ("Scripts/python.exe" if os.name == "nt" else "bin/python")
 NODE = "node-v22.24.0-win-x64"
 DIGEST = "4263b6f719b291ceec663d4416100e745429f3981e76eb97d362409e635e3366"
+SEARCHJEV = "SearchJev/SearchJev-0.8B-v2"
 MODEL = "xsdfasfgsa/Starlord-0.8B-v2.1-preview"
 
 
@@ -80,7 +81,8 @@ def ready():
     try:
         with build_opener(ProxyHandler({})).open("http://127.0.0.1:8000/health", timeout=3) as r:
             status = json.load(r)
-        return status.get("status") == "ready" and status.get("model") == MODEL
+        expected = "ok" if MODEL == SEARCHJEV else "ready"
+        return status.get("status") == expected and status.get("model") == MODEL
     except (OSError, ValueError, AttributeError):
         return False
 
@@ -89,7 +91,7 @@ def ready():
 def model(args):
     if args.external_model:
         if not ready():
-            raise RuntimeError("Локальный сервер Starlord на порту 8000 не готов.")
+            raise RuntimeError(f"Сервер {MODEL} на порту 8000 не готов.")
         yield None
         return
     with socket.socket() as sock:
@@ -139,7 +141,13 @@ def main():
     parser.add_argument("--weights", type=Path, default=ROOT / "model/weights")
     parser.add_argument("--external-model", action="store_true")
     parser.add_argument("--external-world", action="store_true")
+    parser.add_argument("--backend", choices=["starlord", "searchjev"], default="starlord")
     args = parser.parse_args()
+    global MODEL
+    if args.backend == "searchjev":
+        MODEL = SEARCHJEV
+        args.external_model = True
+    os.environ["JEV_MODEL"] = MODEL
     args.weights = args.weights.resolve()
 
     if not 1 <= args.mc_port <= 65535:
@@ -168,7 +176,7 @@ def main():
             return 0
         lan.wait_for_world(interactive=not args.external_world)
         if not ready():
-            raise RuntimeError("Потеряно соединение со Starlord.")
+            raise RuntimeError(f"Потеряно соединение с {MODEL}.")
         proc = subprocess.Popen([node, "index.js", args.world_id, args.goal, str(args.n)], cwd=ROOT)
         try:
             while proc.poll() is None:

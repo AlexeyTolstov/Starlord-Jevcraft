@@ -1,7 +1,7 @@
 'use strict';
-// Preserve Jevcraft's public System One interface. Only the local Starlord server is contacted.
+// Preserve Jevcraft's public System One interface. Only the loopback endpoint is contacted.
 const { leanRequest } = require('./decisions/lean');
-const MODEL = 'xsdfasfgsa/Starlord-0.8B-v2.1-preview';
+const MODEL = process.env.JEV_MODEL || 'xsdfasfgsa/Starlord-0.8B-v2.1-preview';
 
 class TypeSafeError extends Error {
   constructor(message, { status, requestId, body } = {}) {
@@ -60,7 +60,7 @@ function pickByDistribution(response) {
 const unit = x => Number.isFinite(x) && x >= 0 && x <= 1;
 function checked(response, questions) {
   function invalid(key) {
-    throw Object.assign(new Error('Invalid Starlord response: ' + key), { name: 'BadAnswer' });
+    throw Object.assign(new Error('Invalid ' + MODEL + ' response: ' + key), { name: 'BadAnswer' });
   }
   if (!response?.answers || Object.keys(response.answers).length !== Object.keys(questions).length) invalid('questions');
   for (const [id, q] of Object.entries(questions)) {
@@ -109,7 +109,7 @@ class Starlord {
       });
       stage(trace, 'headers', {status:result.status});
       const text = await result.text();
-      if (!result.ok) throw new TypeSafeError('Starlord ' + result.status + ': ' + text.slice(0,500), {status:result.status});
+      if (!result.ok) throw new TypeSafeError(MODEL + ' ' + result.status + ': ' + text.slice(0,500), {status:result.status});
       signal?.throwIfAborted();
       response = checked(JSON.parse(text), questions);
       stage(trace, 'parsed');

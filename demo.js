@@ -12,7 +12,7 @@ async function replay(client, c) {
   return d.noneGood ? 'none_good' : d.path[0];
 }
 async function demo(port) {
-  const client = new Starlord({port, onDecision:r => console.log('Starlord', r.kind, JSON.stringify(r.answers))});
+  const client = new Starlord({port, onDecision:r => console.log(client.model, r.kind, JSON.stringify(r.answers))});
   // A smoke test must terminate even when the game would hold and retry.
   const send = client.systemOne.bind(client);
   client.systemOne = args => send(args).catch(e => { throw Object.assign(e, {name:'BadAnswer'}); });
@@ -24,7 +24,7 @@ async function demo(port) {
     bot_names:['Starlord'], explicitly_addressed:true}, questions:{
     addressed:['intake_addressed'], urgency:['intake_urgency'],
   }});
-  console.log('OK: Jevcraft → Starlord → Jevcraft. Проверены choice, noul и score. Мир не запускался.');
+  console.log('OK: Jevcraft → ' + client.model + ' → Jevcraft. Проверены choice, noul и score. Мир не запускался.');
 }
 if (require.main === module) demo(Number(process.argv[2] || 8000)).catch(e => { console.error(e); process.exitCode = 1; });
 module.exports = {demo, replay, cases};
