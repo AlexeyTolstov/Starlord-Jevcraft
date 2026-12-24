@@ -1,0 +1,162 @@
+{
+  "stop": "interrupted",
+  "mode": "full",
+  "world": "default",
+  "calls": 59,
+  "limit": 100000,
+  "items": [
+    {
+      "name": "flint_and_steel",
+      "count": 1
+    },
+    {
+      "name": "coal",
+      "count": 15
+    },
+    {
+      "name": "oak_planks",
+      "count": 4
+    },
+    {
+      "name": "copper_ingot",
+      "count": 9
+    },
+    {
+      "name": "oak_sapling",
+      "count": 2
+    },
+    {
+      "name": "cobblestone",
+      "count": 64
+    },
+    {
+      "name": "cobblestone",
+      "count": 6
+    },
+    {
+      "name": "shears",
+      "count": 1
+    },
+    {
+      "name": "lapis_lazuli",
+      "count": 31
+    },
+    {
+      "name": "water_bucket",
+      "count": 1
+    },
+    {
+      "name": "egg",
+      "count": 1
+    },
+    {
+      "name": "gold_ingot",
+      "count": 8
+    },
+    {
+      "name": "leaf_litter",
+      "count": 48
+    },
+    {
+      "name": "chest",
+      "count": 1
+    },
+    {
+      "name": "copper_chestplate",
+      "count": 1
+    },
+    {
+      "name": "raw_iron",
+      "count": 21
+    },
+    {
+      "name": "iron_ingot",
+      "count": 13
+    },
+    {
+      "name": "raw_gold",
+      "count": 13
+    },
+    {
+      "name": "gravel",
+      "count": 24
+    },
+    {
+      "name": "flint",
+      "count": 3
+    },
+    {
+      "name": "white_wool",
+      "count": 1
+    },
+    {
+      "name": "raw_copper",
+      "count": 32
+    },
+    {
+      "name": "white_bed",
+      "count": 1
+    },
+    {
+      "name": "andesite",
+      "count": 38
+    },
+    {
+      "name": "bone",
+      "count": 1
+    },
+    {
+      "name": "dirt",
+      "count": 43
+    },
+    {
+      "name": "bucket",
+      "count": 1
+    },
+    {
+      "name": "iron_sword",
+      "count": 1
+    },
+    {
+      "name": "furnace",
+      "count": 3
+    },
+    {
+      "name": "crafting_table",
+      "count": 1
+    },
+    {
+      "name": "cobblestone",
+      "count": 64
+    },
+    {
+      "name": "cobblestone",
+      "count": 64
+    },
+    {
+      "name": "cobblestone",
+      "count": 64
+    }
+  ],
+  "lastStep": {
+    "action": "craft",
+    "item": "oak_planks",
+    "count": 4,
+    "needs_table": false,
+    "recipe": {
+      "ingredients": [
+        "oak_log"
+      ],
+      "count": 4,
+      "id": "oak_planks"
+    },
+    "requires": {},
+    "consumes": {
+      "oak_log": 1
+    },
+    "produces": {
+      "oak_planks": 4
+    }
+  },
+  "at": "2026-12-24T07:24:11.762Z"
+}

@@ -1,0 +1,107 @@
+{
+  "stop": "interrupted",
+  "mode": "full",
+  "world": "default",
+  "calls": 14,
+  "limit": 100000,
+  "items": [
+    {
+      "name": "birch_log",
+      "count": 3
+    },
+    {
+      "name": "raw_iron",
+      "count": 5
+    },
+    {
+      "name": "birch_planks",
+      "count": 1
+    },
+    {
+      "name": "cobblestone",
+      "count": 54
+    },
+    {
+      "name": "stone_sword",
+      "count": 1
+    },
+    {
+      "name": "stick",
+      "count": 3
+    },
+    {
+      "name": "stone_axe",
+      "count": 1
+    },
+    {
+      "name": "stone_pickaxe",
+      "count": 1
+    },
+    {
+      "name": "dirt",
+      "count": 15
+    },
+    {
+      "name": "crafting_table",
+      "count": 2
+    },
+    {
+      "name": "granite",
+      "count": 17
+    },
+    {
+      "name": "gravel",
+      "count": 10
+    },
+    {
+      "name": "diorite",
+      "count": 11
+    },
+    {
+      "name": "furnace",
+      "count": 1
+    },
+    {
+      "name": "iron_pickaxe",
+      "count": 1
+    }
+  ],
+  "lastStep": {
+    "action": "craft",
+    "item": "iron_pickaxe",
+    "count": 1,
+    "needs_table": true,
+    "recipe": {
+      "shape": [
+        [
+          "iron_ingot",
+          "iron_ingot",
+          "iron_ingot"
+        ],
+        [
+          null,
+          "stick",
+          null
+        ],
+        [
+          null,
+          "stick",
+          null
+        ]
+      ],
+      "count": 1,
+      "id": "iron_pickaxe"
+    },
+    "requires": {
+      "crafting_table": 1
+    },
+    "consumes": {
+      "iron_ingot": 3,
+      "stick": 2
+    },
+    "produces": {
+      "iron_pickaxe": 1
+    }
+  },
+  "at": "2026-12-24T07:44:51.525Z"
+}

@@ -1,0 +1,71 @@
+{
+  "stop": "interrupted",
+  "mode": "full",
+  "world": "default",
+  "calls": 8,
+  "limit": 100000,
+  "items": [
+    {
+      "name": "birch_log",
+      "count": 4
+    },
+    {
+      "name": "stone_pickaxe",
+      "count": 1
+    },
+    {
+      "name": "birch_planks",
+      "count": 1
+    },
+    {
+      "name": "cobblestone",
+      "count": 8
+    },
+    {
+      "name": "stone_sword",
+      "count": 1
+    },
+    {
+      "name": "furnace",
+      "count": 1
+    },
+    {
+      "name": "stick",
+      "count": 1
+    },
+    {
+      "name": "stone_axe",
+      "count": 1
+    },
+    {
+      "name": "wooden_pickaxe",
+      "count": 1
+    },
+    {
+      "name": "dirt",
+      "count": 7
+    },
+    {
+      "name": "crafting_table",
+      "count": 2
+    }
+  ],
+  "lastStep": {
+    "action": "mine",
+    "block": "birch_log",
+    "sources": [
+      "birch_log"
+    ],
+    "drops": "birch_log",
+    "count": 3,
+    "depth": null,
+    "tier": 0,
+    "requires": {},
+    "consumes": {},
+    "produces": {
+      "birch_log": 3
+    },
+    "insteadOf": "oak_log"
+  },
+  "at": "2026-12-24T07:28:32.999Z"
+}

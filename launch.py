@@ -99,13 +99,17 @@ def model(args):
             raise RuntimeError("Порт 8000 занят. Для запущенного Starlord укажи --external-model.")
     install_model()
     cmd = [PYTHON, "model/serve.py", "--device", args.device, "--weights", args.weights]
+    # Add adapter path if specified
+    if args.adapter_path:
+        cmd.extend(["--adapter-path", args.adapter_path])
     run(*cmd, "--download-only")
     if args.command == "install":
         yield None
         return
     log = ROOT / "runs" / f"model-{time.time_ns()}.log"
     log.parent.mkdir(exist_ok=True)
-    print(f"Загружаю Starlord. Лог → {log}", flush=True)
+    adapter_msg = f" с адаптером {args.adapter_path}" if args.adapter_path else ""
+    print(f"Загружаю Starlord{adapter_msg}. Лог → {log}", flush=True)
     with log.open("wb") as stream:
         flags = {"creationflags": subprocess.CREATE_NEW_PROCESS_GROUP} if os.name == "nt" else {"start_new_session": True}
         proc = subprocess.Popen([*cmd, "--offline"], cwd=ROOT, stdout=stream, stderr=subprocess.STDOUT, **flags)
@@ -139,6 +143,7 @@ def main():
     parser.add_argument("-n", type=int, default=50)
     parser.add_argument("--device", choices=["cpu", "cuda", "auto"], default="auto")
     parser.add_argument("--weights", type=Path, default=ROOT / "model/weights")
+    parser.add_argument("--adapter-path", type=Path, default=None, help="Path to LoRA adapter directory")
     parser.add_argument("--external-model", action="store_true")
     parser.add_argument("--external-world", action="store_true")
     parser.add_argument("--backend", choices=["starlord", "searchjev"], default="starlord")
@@ -149,6 +154,9 @@ def main():
         args.external_model = True
     os.environ["JEV_MODEL"] = MODEL
     args.weights = args.weights.resolve()
+    # Resolve adapter path if provided
+    if args.adapter_path:
+        args.adapter_path = args.adapter_path.resolve()
 
     if not 1 <= args.mc_port <= 65535:
         parser.error("Некорректный порт Minecraft")

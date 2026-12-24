@@ -8,37 +8,37 @@
       "status": "open",
       "startedAt": "2026-12-22T17:05:21.122Z",
       "endedAt": null,
-      "restarts": 6,
-      "processId": "10048-my17widh",
-      "calls": 3105,
+      "restarts": 8,
+      "processId": "6596-my18q3oy",
+      "calls": 3177,
       "failed": 239,
-      "inputTokens": 10813551,
+      "inputTokens": 11023259,
       "outputTokens": 0,
-      "latencyMs": 7368906,
+      "latencyMs": 7589471,
       "costUsd": 0,
       "byKind": {
         "survival": {
-          "calls": 1454,
+          "calls": 1477,
           "failed": 133,
-          "inputTokens": 3820334,
+          "inputTokens": 3878919,
           "outputTokens": 0,
-          "latencyMs": 2925550,
+          "latencyMs": 2965265,
           "costUsd": 0
         },
         "upkeep": {
-          "calls": 391,
+          "calls": 402,
           "failed": 57,
-          "inputTokens": 1020595,
+          "inputTokens": 1046186,
           "outputTokens": 0,
-          "latencyMs": 610627,
+          "latencyMs": 626833,
           "costUsd": 0
         },
         "source": {
-          "calls": 27,
+          "calls": 28,
           "failed": 0,
-          "inputTokens": 41012,
+          "inputTokens": 42129,
           "outputTokens": 0,
-          "latencyMs": 25009,
+          "latencyMs": 25695,
           "costUsd": 0
         },
         "combat": {
@@ -50,35 +50,35 @@
           "costUsd": 0
         },
         "strategy": {
-          "calls": 397,
+          "calls": 417,
           "failed": 39,
-          "inputTokens": 2179574,
+          "inputTokens": 2262738,
           "outputTokens": 0,
-          "latencyMs": 1295758,
+          "latencyMs": 1356103,
           "costUsd": 0
         },
         "mining": {
-          "calls": 122,
+          "calls": 124,
           "failed": 0,
-          "inputTokens": 169246,
+          "inputTokens": 169786,
           "outputTokens": 0,
-          "latencyMs": 128558,
+          "latencyMs": 129835,
           "costUsd": 0
         },
         "smelting": {
-          "calls": 67,
+          "calls": 68,
           "failed": 0,
-          "inputTokens": 168402,
+          "inputTokens": 170276,
           "outputTokens": 0,
-          "latencyMs": 98291,
+          "latencyMs": 99143,
           "costUsd": 0
         },
         "idle": {
-          "calls": 272,
+          "calls": 286,
           "failed": 7,
-          "inputTokens": 1174589,
+          "inputTokens": 1213426,
           "outputTokens": 0,
-          "latencyMs": 817455,
+          "latencyMs": 918939,
           "costUsd": 0
         },
         "explore": {
@@ -108,11 +108,11 @@
       },
       "byDay": {
         "0": {
-          "calls": 165,
+          "calls": 187,
           "failed": 0,
-          "inputTokens": 462110,
+          "inputTokens": 510483,
           "outputTokens": 0,
-          "latencyMs": 282994,
+          "latencyMs": 386041,
           "costUsd": 0
         },
         "1": {
@@ -180,11 +180,11 @@
           "costUsd": 0
         },
         "9": {
-          "calls": 29,
+          "calls": 79,
           "failed": 0,
-          "inputTokens": 72483,
+          "inputTokens": 233818,
           "outputTokens": 0,
-          "latencyMs": 40230,
+          "latencyMs": 157748,
           "costUsd": 0
         },
         "10": {
@@ -425,5 +425,5 @@
     "byKind": {},
     "byDay": {}
   },
-  "updatedAt": "2026-12-24T07:06:55.602Z"
+  "updatedAt": "2026-12-24T07:43:56.961Z"
 }
