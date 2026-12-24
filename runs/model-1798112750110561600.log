@@ -1,0 +1,324 @@
+Verified Starlord files at D:\Starlord-Jevcraft-1.20.1\model\weights
+Flash Attention 2 unavailable, falling back to SDPA: FlashAttention2 has been toggled on, but it cannot be used due to the following error: the package flash_attn seems to be not installed. Please refer to the documentation of https://huggingface.co/docs/transformers/perf_infer_gpu_one#flashattention-2 to install Flash Attention 2.
+The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:   0%|          | 1/320 [00:00<00:42,  7.44it/s]Loading weights:  32%|███▎      | 104/320 [00:00<00:00, 532.76it/s]Loading weights:  66%|██████▋   | 212/320 [00:00<00:00, 759.30it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 735.12it/s]
+D:\Starlord-Jevcraft-1.20.1\.venv\Lib\site-packages\peft\import_utils.py:52: FutureWarning: Support for Transformers < 5.6 is deprecated in PEFT and will be removed in the next release, v1.0. You have Transformers 5.3.0. Please upgrade to Transformers >= 5.6.
+  warnings.warn(
+Loading LoRA adapter from D:\Starlord-Jevcraft-1.20.1\SearchJev...
+D:\Starlord-Jevcraft-1.20.1\.venv\Lib\site-packages\peft\peft_model.py:1706: UserWarning: Found missing adapter keys: ['base_model.model.model.layers.0.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.0.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.0.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.0.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.0.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.0.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.1.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.1.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.1.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.1.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.1.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.1.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.2.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.2.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.2.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.2.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.2.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.2.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.3.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.3.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.3.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.3.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.3.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.3.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.4.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.4.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.4.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.4.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.4.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.4.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.5.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.5.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.5.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.5.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.5.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.5.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.6.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.6.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.6.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.6.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.6.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.6.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.7.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.7.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.7.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.7.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.7.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.7.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.8.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.8.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.8.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.8.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.8.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.8.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.9.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.9.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.9.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.9.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.9.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.9.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.10.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.10.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.10.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.10.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.10.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.10.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.11.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.11.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.11.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.11.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.11.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.11.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.12.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.12.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.12.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.12.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.12.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.12.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.13.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.13.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.13.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.13.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.13.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.13.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.14.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.14.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.14.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.14.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.14.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.14.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.15.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.15.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.15.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.15.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.15.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.15.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.16.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.16.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.16.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.16.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.16.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.16.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.17.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.17.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.17.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.17.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.17.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.17.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.18.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.18.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.18.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.18.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.18.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.18.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.19.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.19.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.19.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.19.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.19.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.19.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.20.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.20.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.20.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.20.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.20.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.20.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.21.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.21.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.21.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.21.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.21.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.21.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.22.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.22.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.22.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.22.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.22.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.22.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.23.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.23.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.23.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.23.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.23.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.23.mlp.down_proj.lora_B.default.weight'] while loading the checkpoint.
+  warnings.warn(f"{hint}Found {problems} while loading the checkpoint.")
+LoRA adapter loaded and merged successfully
+Ready at http://127.0.0.1:8000  {'status': 'ready', 'model': 'SearchJev/SearchJev-0.8B-v2+LoRA', 'revision': 'e6d9577f1e20d3260a983df4b535c0fdf9daee35', 'device': 'cuda', 'dtype': 'torch.bfloat16', 'max_tokens': 16384}
+127.0.0.1 - - [24/Dec/2026 14:45:57] "GET /health HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 58460)
+Traceback (most recent call last):
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 317, in _handle_request_noblock
+    self.process_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 348, in process_request
+    self.finish_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 755, in __init__
+    self.handle()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 431, in handle
+    self.handle_one_request()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 419, in handle_one_request
+    method()
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 201, in do_GET
+    self.send_json(200, self.server.engine.status)
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 195, in send_json
+    self.wfile.write(raw)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+----------------------------------------
+127.0.0.1 - - [24/Dec/2026 14:45:57] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:45:58] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:45:59] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:00] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:01] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:02] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:03] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:04] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:05] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:06] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:07] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:08] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:09] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:11] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:12] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:13] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:14] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:15] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:16] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:17] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:18] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:19] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:20] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:21] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:22] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:23] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:24] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:25] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:26] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:27] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:28] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:29] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:30] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:31] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:32] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:33] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:34] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:35] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:36] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:37] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:38] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:39] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:40] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:41] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:42] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:43] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:44] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:45] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:46] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:47] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:48] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:49] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:50] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:51] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:52] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:53] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:54] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:55] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:56] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:57] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:58] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:46:59] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:00] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:01] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:02] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:03] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:04] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:05] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:06] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:07] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:08] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:09] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:10] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:11] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:12] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:13] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:14] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:15] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:16] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:17] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:18] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:19] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:20] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:21] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:22] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:23] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:24] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:25] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:26] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:27] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:28] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:29] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:30] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:31] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:32] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:33] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:34] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:35] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:36] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:37] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:38] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:39] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:40] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:41] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:43] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:44] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:45] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:46] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:47] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:48] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:49] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:50] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:51] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:52] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:53] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:54] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:55] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:56] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:57] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:58] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:47:59] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:00] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:01] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:02] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:03] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:04] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:05] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:06] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:07] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:08] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:09] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:10] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:11] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:12] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:13] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:14] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:15] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:16] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:17] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:18] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:19] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:20] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:21] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:22] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:23] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:24] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:25] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:26] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:27] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:28] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:29] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:30] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:31] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:32] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:33] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:34] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:35] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:36] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:37] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:38] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:39] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:40] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:41] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:42] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:43] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:44] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:45] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:46] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:47] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:48] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:49] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:50] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:51] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:52] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:53] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:54] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:55] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:56] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:57] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:58] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:48:59] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:00] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:01] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:02] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:03] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:04] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:05] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:06] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:07] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:09] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:10] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:11] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:12] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:13] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:14] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:15] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:16] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:17] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:18] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:19] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:20] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:21] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:22] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:23] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:24] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:25] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:26] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:27] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:28] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:29] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:30] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:31] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:32] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:33] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:34] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:35] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:36] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:37] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:38] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:39] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:40] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:41] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:42] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:43] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:44] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:45] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:46] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:47] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:48] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:49] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:50] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:51] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:52] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:53] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:54] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:55] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:56] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:57] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:58] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:49:59] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:00] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:01] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:02] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:03] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:04] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:05] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:06] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:07] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:08] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:09] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:10] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:11] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:12] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:13] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:14] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:15] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:16] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:17] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:18] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:19] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:20] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:21] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:22] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:23] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:24] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:25] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:26] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:27] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:28] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:29] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:30] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:32] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:33] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:34] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:35] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:36] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:37] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:38] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:39] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:40] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:41] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:42] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:43] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:44] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:45] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:46] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:47] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:48] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:50:49] "GET /health HTTP/1.1" 200 -

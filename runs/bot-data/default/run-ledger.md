@@ -5,3 +5,4 @@ One line per finished run, written by the bot itself (`src/ledger.js`): a dream 
 | Started (UTC) | Run | Outcome | Elapsed | Restarts | Jev calls | Tokens |
 |---|---|---|---|---|---|---|
 | 2026-12-22 17:05 | request · Beat the game | blocked | 1d 16h 49m | 9 | 3378 (239 failed) | 11,669,541 (11,669,541 in, 0 out) |
+| 2026-12-24 11:10 | request · Beat the game | blocked | 2s | 0 | 2 | 3,711 (3,711 in, 0 out) |

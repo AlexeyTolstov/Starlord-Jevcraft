@@ -1,0 +1,153 @@
+Verified Starlord files at D:\Starlord-Jevcraft-1.20.1\model\weights
+Flash Attention 2 unavailable, falling back to SDPA: FlashAttention2 has been toggled on, but it cannot be used due to the following error: the package flash_attn seems to be not installed. Please refer to the documentation of https://huggingface.co/docs/transformers/perf_infer_gpu_one#flashattention-2 to install Flash Attention 2.
+The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:   0%|          | 1/320 [00:00<00:45,  6.99it/s]Loading weights:  33%|███▎      | 105/320 [00:00<00:00, 520.96it/s]Loading weights:  65%|██████▌   | 209/320 [00:00<00:00, 734.28it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 720.86it/s]
+D:\Starlord-Jevcraft-1.20.1\.venv\Lib\site-packages\peft\import_utils.py:52: FutureWarning: Support for Transformers < 5.6 is deprecated in PEFT and will be removed in the next release, v1.0. You have Transformers 5.3.0. Please upgrade to Transformers >= 5.6.
+  warnings.warn(
+Loading LoRA adapter from D:\Starlord-Jevcraft-1.20.1\SearchJev...
+D:\Starlord-Jevcraft-1.20.1\.venv\Lib\site-packages\peft\peft_model.py:1706: UserWarning: Found missing adapter keys: ['base_model.model.model.layers.0.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.0.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.0.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.0.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.0.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.0.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.1.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.1.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.1.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.1.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.1.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.1.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.2.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.2.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.2.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.2.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.2.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.2.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.3.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.3.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.3.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.3.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.3.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.3.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.4.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.4.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.4.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.4.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.4.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.4.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.5.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.5.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.5.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.5.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.5.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.5.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.6.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.6.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.6.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.6.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.6.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.6.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.7.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.7.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.7.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.7.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.7.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.7.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.8.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.8.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.8.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.8.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.8.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.8.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.9.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.9.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.9.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.9.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.9.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.9.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.10.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.10.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.10.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.10.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.10.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.10.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.11.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.11.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.11.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.11.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.11.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.11.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.12.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.12.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.12.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.12.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.12.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.12.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.13.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.13.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.13.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.13.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.13.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.13.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.14.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.14.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.14.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.14.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.14.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.14.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.15.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.15.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.15.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.15.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.15.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.15.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.16.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.16.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.16.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.16.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.16.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.16.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.17.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.17.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.17.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.17.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.17.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.17.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.18.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.18.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.18.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.18.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.18.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.18.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.19.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.19.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.19.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.19.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.19.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.19.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.20.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.20.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.20.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.20.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.20.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.20.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.21.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.21.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.21.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.21.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.21.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.21.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.22.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.22.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.22.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.22.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.22.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.22.mlp.down_proj.lora_B.default.weight', 'base_model.model.model.layers.23.mlp.gate_proj.lora_A.default.weight', 'base_model.model.model.layers.23.mlp.gate_proj.lora_B.default.weight', 'base_model.model.model.layers.23.mlp.up_proj.lora_A.default.weight', 'base_model.model.model.layers.23.mlp.up_proj.lora_B.default.weight', 'base_model.model.model.layers.23.mlp.down_proj.lora_A.default.weight', 'base_model.model.model.layers.23.mlp.down_proj.lora_B.default.weight'] while loading the checkpoint.
+  warnings.warn(f"{hint}Found {problems} while loading the checkpoint.")
+LoRA adapter loaded and merged successfully
+Ready at http://127.0.0.1:8000  {'status': 'ready', 'model': 'SearchJev/SearchJev-0.8B-v2+LoRA', 'revision': 'e6d9577f1e20d3260a983df4b535c0fdf9daee35', 'device': 'cuda', 'dtype': 'torch.bfloat16', 'max_tokens': 16384}
+127.0.0.1 - - [24/Dec/2026 14:36:50] "GET /health HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 60730)
+Traceback (most recent call last):
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 317, in _handle_request_noblock
+    self.process_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 348, in process_request
+    self.finish_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 755, in __init__
+    self.handle()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 431, in handle
+    self.handle_one_request()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 419, in handle_one_request
+    method()
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 201, in do_GET
+    self.send_json(200, self.server.engine.status)
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 195, in send_json
+    self.wfile.write(raw)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+----------------------------------------
+127.0.0.1 - - [24/Dec/2026 14:36:50] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:36:51] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:36:52] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:36:53] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:36:54] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:36:55] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:36:56] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:36:57] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:36:58] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:36:59] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:00] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:01] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:02] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:03] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:04] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:05] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:06] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:07] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:08] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:09] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:10] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:11] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:12] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:13] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:14] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:15] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:16] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:17] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:18] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:19] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:20] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:21] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:22] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:23] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:24] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:25] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:26] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:27] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:28] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:29] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:30] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:31] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:32] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:33] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:34] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:35] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:36] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:37] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:38] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:39] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:40] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:42] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:43] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:44] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:45] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:46] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:47] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:48] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:49] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:50] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:51] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:52] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:53] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:54] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:55] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:56] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:57] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:58] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:37:59] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:00] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:01] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:02] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:03] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:04] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:05] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:06] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:07] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:08] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:09] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:10] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:11] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:12] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:13] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:14] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:15] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:16] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:17] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:18] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:19] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:20] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:21] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:22] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:23] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:24] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:25] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:26] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:27] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:28] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:29] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:30] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:31] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:32] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:33] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:34] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:35] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:36] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:37] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:38] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:39] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:40] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:41] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:42] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:43] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:44] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:45] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:46] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:47] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:38:48] "GET /health HTTP/1.1" 200 -

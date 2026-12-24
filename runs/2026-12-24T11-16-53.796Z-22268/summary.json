@@ -1,0 +1,143 @@
+{
+  "stop": "interrupted",
+  "mode": "full",
+  "world": "default",
+  "calls": 3,
+  "limit": 100000,
+  "items": [
+    {
+      "name": "raw_copper",
+      "count": 30
+    },
+    {
+      "name": "coal",
+      "count": 12
+    },
+    {
+      "name": "iron_ingot",
+      "count": 24
+    },
+    {
+      "name": "crafting_table",
+      "count": 2
+    },
+    {
+      "name": "birch_sapling",
+      "count": 2
+    },
+    {
+      "name": "furnace",
+      "count": 1
+    },
+    {
+      "name": "gravel",
+      "count": 64
+    },
+    {
+      "name": "birch_planks",
+      "count": 3
+    },
+    {
+      "name": "gravel",
+      "count": 11
+    },
+    {
+      "name": "lapis_lazuli",
+      "count": 28
+    },
+    {
+      "name": "bucket",
+      "count": 6
+    },
+    {
+      "name": "gold_ingot",
+      "count": 5
+    },
+    {
+      "name": "gold_nugget",
+      "count": 5
+    },
+    {
+      "name": "birch_log",
+      "count": 5
+    },
+    {
+      "name": "mutton",
+      "count": 5
+    },
+    {
+      "name": "diorite",
+      "count": 19
+    },
+    {
+      "name": "stick",
+      "count": 3
+    },
+    {
+      "name": "netherrack",
+      "count": 34
+    },
+    {
+      "name": "stone_axe",
+      "count": 1
+    },
+    {
+      "name": "stone_sword",
+      "count": 1
+    },
+    {
+      "name": "raw_gold",
+      "count": 11
+    },
+    {
+      "name": "flint",
+      "count": 9
+    },
+    {
+      "name": "netherrack",
+      "count": 64
+    },
+    {
+      "name": "netherrack",
+      "count": 64
+    },
+    {
+      "name": "netherrack",
+      "count": 64
+    },
+    {
+      "name": "diamond_pickaxe",
+      "count": 1
+    },
+    {
+      "name": "quartz",
+      "count": 2
+    },
+    {
+      "name": "cobblestone",
+      "count": 20
+    },
+    {
+      "name": "cobblestone",
+      "count": 36
+    },
+    {
+      "name": "flint_and_steel",
+      "count": 1
+    },
+    {
+      "name": "netherrack",
+      "count": 64
+    }
+  ],
+  "lastStep": {
+    "action": "warped_search",
+    "leg": 7,
+    "target": {
+      "x": 17,
+      "y": 68,
+      "z": 100
+    }
+  },
+  "at": "2026-12-24T11:21:31.024Z"
+}

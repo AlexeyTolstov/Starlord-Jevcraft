@@ -89,6 +89,13 @@ def ready():
 
 @contextlib.contextmanager
 def model(args):
+    global MODEL
+
+    # Determine if using SearchJev base model and update MODEL early
+    use_searchjev = args.adapter_path and "SearchJev" in str(args.adapter_path)
+    if use_searchjev:
+        MODEL = SEARCHJEV
+
     if args.external_model:
         if not ready():
             raise RuntimeError(f"Сервер {MODEL} на порту 8000 не готов.")
@@ -98,18 +105,24 @@ def model(args):
         if sock.connect_ex(("127.0.0.1", 8000)) == 0:
             raise RuntimeError("Порт 8000 занят. Для запущенного Starlord укажи --external-model.")
     install_model()
+
     cmd = [PYTHON, "model/serve.py", "--device", args.device, "--weights", args.weights]
     # Add adapter path if specified
     if args.adapter_path:
         cmd.extend(["--adapter-path", args.adapter_path])
+        # Auto-detect: if adapter is in SearchJev folder, use SearchJev as base
+        if use_searchjev:
+            cmd.append("--use-searchjev-base")
     run(*cmd, "--download-only")
     if args.command == "install":
         yield None
         return
     log = ROOT / "runs" / f"model-{time.time_ns()}.log"
     log.parent.mkdir(exist_ok=True)
+    base_model = "SearchJev" if use_searchjev else "Starlord"
     adapter_msg = f" с адаптером {args.adapter_path}" if args.adapter_path else ""
-    print(f"Загружаю Starlord{adapter_msg}. Лог → {log}", flush=True)
+    print(f"Загружаю {base_model}{adapter_msg}. Лог → {log}", flush=True)
+
     with log.open("wb") as stream:
         flags = {"creationflags": subprocess.CREATE_NEW_PROCESS_GROUP} if os.name == "nt" else {"start_new_session": True}
         proc = subprocess.Popen([*cmd, "--offline"], cwd=ROOT, stdout=stream, stderr=subprocess.STDOUT, **flags)
@@ -144,6 +157,7 @@ def main():
     parser.add_argument("--device", choices=["cpu", "cuda", "auto"], default="auto")
     parser.add_argument("--weights", type=Path, default=ROOT / "model/weights")
     parser.add_argument("--adapter-path", type=Path, default=None, help="Path to LoRA adapter directory")
+    parser.add_argument("--name", default="MineAI", help="Bot name in Minecraft (default: MineAI)")
     parser.add_argument("--external-model", action="store_true")
     parser.add_argument("--external-world", action="store_true")
     parser.add_argument("--backend", choices=["starlord", "searchjev"], default="starlord")
@@ -153,9 +167,11 @@ def main():
         MODEL = SEARCHJEV
         args.external_model = True
     os.environ["JEV_MODEL"] = MODEL
+    os.environ["BOT_NAME"] = args.name
     args.weights = args.weights.resolve()
     # Resolve adapter path if provided
     if args.adapter_path:
+        args.adapter_path = args.adapter_path.resolve()
         args.adapter_path = args.adapter_path.resolve()
 
     if not 1 <= args.mc_port <= 65535:

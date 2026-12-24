@@ -1,6 +1,59 @@
 {
   "version": 1,
-  "runs": {},
+  "runs": {
+    "request-my1gvfl7-oou5": {
+      "id": "request-my1gvfl7-oou5",
+      "kind": "request",
+      "name": "Beat the game",
+      "status": "open",
+      "startedAt": "2026-12-24T11:16:56.104Z",
+      "endedAt": null,
+      "restarts": 0,
+      "processId": "22268-my1gvdsz",
+      "calls": 3,
+      "failed": 0,
+      "inputTokens": 4571,
+      "outputTokens": 0,
+      "latencyMs": 2899,
+      "costUsd": 0,
+      "byKind": {
+        "upkeep": {
+          "calls": 1,
+          "failed": 0,
+          "inputTokens": 1862,
+          "outputTokens": 0,
+          "latencyMs": 1361,
+          "costUsd": 0
+        },
+        "strategy": {
+          "calls": 1,
+          "failed": 0,
+          "inputTokens": 2159,
+          "outputTokens": 0,
+          "latencyMs": 980,
+          "costUsd": 0
+        },
+        "mining": {
+          "calls": 1,
+          "failed": 0,
+          "inputTokens": 550,
+          "outputTokens": 0,
+          "latencyMs": 558,
+          "costUsd": 0
+        }
+      },
+      "byDay": {
+        "9": {
+          "calls": 3,
+          "failed": 0,
+          "inputTokens": 4571,
+          "outputTokens": 0,
+          "latencyMs": 2899,
+          "costUsd": 0
+        }
+      }
+    }
+  },
   "closed": [
     {
       "id": "request-mxyyfso4-twdu",
@@ -414,6 +467,51 @@
         }
       },
       "elapsedMs": 146952488
+    },
+    {
+      "id": "request-my1gmqyg-xdmz",
+      "kind": "request",
+      "name": "Beat the game",
+      "status": "blocked",
+      "startedAt": "2026-12-24T11:10:10.933Z",
+      "endedAt": "2026-12-24T11:10:13.793Z",
+      "restarts": 0,
+      "processId": "18188-my1gmnuk",
+      "calls": 2,
+      "failed": 0,
+      "inputTokens": 3711,
+      "outputTokens": 0,
+      "latencyMs": 1950,
+      "costUsd": 0,
+      "byKind": {
+        "upkeep": {
+          "calls": 1,
+          "failed": 0,
+          "inputTokens": 1925,
+          "outputTokens": 0,
+          "latencyMs": 1146,
+          "costUsd": 0
+        },
+        "strategy": {
+          "calls": 1,
+          "failed": 0,
+          "inputTokens": 1786,
+          "outputTokens": 0,
+          "latencyMs": 804,
+          "costUsd": 0
+        }
+      },
+      "byDay": {
+        "9": {
+          "calls": 2,
+          "failed": 0,
+          "inputTokens": 3711,
+          "outputTokens": 0,
+          "latencyMs": 1950,
+          "costUsd": 0
+        }
+      },
+      "elapsedMs": 2860
     }
   ],
   "idle": {
@@ -434,5 +532,5 @@
     "byKind": {},
     "byDay": {}
   },
-  "updatedAt": "2026-12-24T09:54:33.610Z"
+  "updatedAt": "2026-12-24T11:20:52.384Z"
 }

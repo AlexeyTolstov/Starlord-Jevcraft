@@ -1,0 +1,370 @@
+Verified Starlord files at D:\Starlord-Jevcraft-1.20.1\model\weights
+Flash Attention 2 unavailable, falling back to SDPA: FlashAttention2 has been toggled on, but it cannot be used due to the following error: the package flash_attn seems to be not installed. Please refer to the documentation of https://huggingface.co/docs/transformers/perf_infer_gpu_one#flashattention-2 to install Flash Attention 2.
+The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:   0%|          | 1/320 [00:00<00:43,  7.34it/s]Loading weights:  32%|███▎      | 104/320 [00:00<00:00, 527.77it/s]Loading weights:  66%|██████▌   | 210/320 [00:00<00:00, 751.67it/s]Loading weights:  99%|█████████▉| 316/320 [00:00<00:00, 864.92it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 725.14it/s]
+D:\Starlord-Jevcraft-1.20.1\.venv\Lib\site-packages\peft\import_utils.py:52: FutureWarning: Support for Transformers < 5.6 is deprecated in PEFT and will be removed in the next release, v1.0. You have Transformers 5.3.0. Please upgrade to Transformers >= 5.6.
+  warnings.warn(
+Loading LoRA adapter from D:\Starlord-Jevcraft-1.20.1\SearchJev...
+Warning: Failed to load LoRA adapter: Error(s) in loading state_dict for PeftModelForCausalLM:
+	size mismatch for base_model.model.model.layers.3.self_attn.q_proj.lora_A.default.weight: copying a param with shape torch.Size([16, 1024]) from checkpoint, the shape in current model is torch.Size([8, 1024]).
+	size mismatch for base_model.model.model.layers.3.self_attn.q_proj.lora_B.default.weight: copying a param with shape torch.Size([4096, 16]) from checkpoint, the shape in current model is torch.Size([4096, 8]).
+	size mismatch for base_model.model.model.layers.3.self_attn.k_proj.lora_A.default.weight: copying a param with shape torch.Size([16, 1024]) from checkpoint, the shape in current model is torch.Size([8, 1024]).
+	size mismatch for base_model.model.model.layers.3.self_attn.k_proj.lora_B.default.weight: copying a param with shape torch.Size([512, 16]) from checkpoint, the shape in current model is torch.Size([512, 8]).
+	size mismatch for base_model.model.model.layers.3.self_attn.v_proj.lora_A.default.weight: copying a param with shape torch.Size([16, 1024]) from checkpoint, the shape in current model is torch.Size([8, 1024]).
+	size mismatch for base_model.model.model.layers.3.self_attn.v_proj.lora_B.default.weight: copying a param with shape torch.Size([512, 16]) from checkpoint, the shape in current model is torch.Size([512, 8]).
+	size mismatch for base_model.model.model.layers.3.self_attn.o_proj.lora_A.default.weight: copying a param with shape torch.Size([16, 2048]) from checkpoint, the shape in current model is torch.Size([8, 2048]).
+	size mismatch for base_model.model.model.layers.3.self_attn.o_proj.lora_B.default.weight: copying a param with shape torch.Size([1024, 16]) from checkpoint, the shape in current model is torch.Size([1024, 8]).
+	size mismatch for base_model.model.model.layers.7.self_attn.q_proj.lora_A.default.weight: copying a param with shape torch.Size([16, 1024]) from checkpoint, the shape in current model is torch.Size([8, 1024]).
+	size mismatch for base_model.model.model.layers.7.self_attn.q_proj.lora_B.default.weight: copying a param with shape torch.Size([4096, 16]) from checkpoint, the shape in current model is torch.Size([4096, 8]).
+	size mismatch for base_model.model.model.layers.7.self_attn.k_proj.lora_A.default.weight: copying a param with shape torch.Size([16, 1024]) from checkpoint, the shape in current model is torch.Size([8, 1024]).
+	size mismatch for base_model.model.model.layers.7.self_attn.k_proj.lora_B.default.weight: copying a param with shape torch.Size([512, 16]) from checkpoint, the shape in current model is torch.Size([512, 8]).
+	size mismatch for base_model.model.model.layers.7.self_attn.v_proj.lora_A.default.weight: copying a param with shape torch.Size([16, 1024]) from checkpoint, the shape in current model is torch.Size([8, 1024]).
+	size mismatch for base_model.model.model.layers.7.self_attn.v_proj.lora_B.default.weight: copying a param with shape torch.Size([512, 16]) from checkpoint, the shape in current model is torch.Size([512, 8]).
+	size mismatch for base_model.model.model.layers.7.self_attn.o_proj.lora_A.default.weight: copying a param with shape torch.Size([16, 2048]) from checkpoint, the shape in current model is torch.Size([8, 2048]).
+	size mismatch for base_model.model.model.layers.7.self_attn.o_proj.lora_B.default.weight: copying a param with shape torch.Size([1024, 16]) from checkpoint, the shape in current model is torch.Size([1024, 8]).
+	size mismatch for base_model.model.model.layers.11.self_attn.q_proj.lora_A.default.weight: copying a param with shape torch.Size([16, 1024]) from checkpoint, the shape in current model is torch.Size([8, 1024]).
+	size mismatch for base_model.model.model.layers.11.self_attn.q_proj.lora_B.default.weight: copying a param with shape torch.Size([4096, 16]) from checkpoint, the shape in current model is torch.Size([4096, 8]).
+	size mismatch for base_model.model.model.layers.11.self_attn.k_proj.lora_A.default.weight: copying a param with shape torch.Size([16, 1024]) from checkpoint, the shape in current model is torch.Size([8, 1024]).
+	size mismatch for base_model.model.model.layers.11.self_attn.k_proj.lora_B.default.weight: copying a param with shape torch.Size([512, 16]) from checkpoint, the shape in current model is torch.Size([512, 8]).
+	size mismatch for base_model.model.model.layers.11.self_attn.v_proj.lora_A.default.weight: copying a param with shape torch.Size([16, 1024]) from checkpoint, the shape in current model is torch.Size([8, 1024]).
+	size mismatch for base_model.model.model.layers.11.self_attn.v_proj.lora_B.default.weight: copying a param with shape torch.Size([512, 16]) from checkpoint, the shape in current model is torch.Size([512, 8]).
+	size mismatch for base_model.model.model.layers.11.self_attn.o_proj.lora_A.default.weight: copying a param with shape torch.Size([16, 2048]) from checkpoint, the shape in current model is torch.Size([8, 2048]).
+	size mismatch for base_model.model.model.layers.11.self_attn.o_proj.lora_B.default.weight: copying a param with shape torch.Size([1024, 16]) from checkpoint, the shape in current model is torch.Size([1024, 8]).
+	size mismatch for base_model.model.model.layers.15.self_attn.q_proj.lora_A.default.weight: copying a param with shape torch.Size([16, 1024]) from checkpoint, the shape in current model is torch.Size([8, 1024]).
+	size mismatch for base_model.model.model.layers.15.self_attn.q_proj.lora_B.default.weight: copying a param with shape torch.Size([4096, 16]) from checkpoint, the shape in current model is torch.Size([4096, 8]).
+	size mismatch for base_model.model.model.layers.15.self_attn.k_proj.lora_A.default.weight: copying a param with shape torch.Size([16, 1024]) from checkpoint, the shape in current model is torch.Size([8, 1024]).
+	size mismatch for base_model.model.model.layers.15.self_attn.k_proj.lora_B.default.weight: copying a param with shape torch.Size([512, 16]) from checkpoint, the shape in current model is torch.Size([512, 8]).
+	size mismatch for base_model.model.model.layers.15.self_attn.v_proj.lora_A.default.weight: copying a param with shape torch.Size([16, 1024]) from checkpoint, the shape in current model is torch.Size([8, 1024]).
+	size mismatch for base_model.model.model.layers.15.self_attn.v_proj.lora_B.default.weight: copying a param with shape torch.Size([512, 16]) from checkpoint, the shape in current model is torch.Size([512, 8]).
+	size mismatch for base_model.model.model.layers.15.self_attn.o_proj.lora_A.default.weight: copying a param with shape torch.Size([16, 2048]) from checkpoint, the shape in current model is torch.Size([8, 2048]).
+	size mismatch for base_model.model.model.layers.15.self_attn.o_proj.lora_B.default.weight: copying a param with shape torch.Size([1024, 16]) from checkpoint, the shape in current model is torch.Size([1024, 8]).
+	size mismatch for base_model.model.model.layers.19.self_attn.q_proj.lora_A.default.weight: copying a param with shape torch.Size([16, 1024]) from checkpoint, the shape in current model is torch.Size([8, 1024]).
+	size mismatch for base_model.model.model.layers.19.self_attn.q_proj.lora_B.default.weight: copying a param with shape torch.Size([4096, 16]) from checkpoint, the shape in current model is torch.Size([4096, 8]).
+	size mismatch for base_model.model.model.layers.19.self_attn.k_proj.lora_A.default.weight: copying a param with shape torch.Size([16, 1024]) from checkpoint, the shape in current model is torch.Size([8, 1024]).
+	size mismatch for base_model.model.model.layers.19.self_attn.k_proj.lora_B.default.weight: copying a param with shape torch.Size([512, 16]) from checkpoint, the shape in current model is torch.Size([512, 8]).
+	size mismatch for base_model.model.model.layers.19.self_attn.v_proj.lora_A.default.weight: copying a param with shape torch.Size([16, 1024]) from checkpoint, the shape in current model is torch.Size([8, 1024]).
+	size mismatch for base_model.model.model.layers.19.self_attn.v_proj.lora_B.default.weight: copying a param with shape torch.Size([512, 16]) from checkpoint, the shape in current model is torch.Size([512, 8]).
+	size mismatch for base_model.model.model.layers.19.self_attn.o_proj.lora_A.default.weight: copying a param with shape torch.Size([16, 2048]) from checkpoint, the shape in current model is torch.Size([8, 2048]).
+	size mismatch for base_model.model.model.layers.19.self_attn.o_proj.lora_B.default.weight: copying a param with shape torch.Size([1024, 16]) from checkpoint, the shape in current model is torch.Size([1024, 8]).
+	size mismatch for base_model.model.model.layers.23.self_attn.q_proj.lora_A.default.weight: copying a param with shape torch.Size([16, 1024]) from checkpoint, the shape in current model is torch.Size([8, 1024]).
+	size mismatch for base_model.model.model.layers.23.self_attn.q_proj.lora_B.default.weight: copying a param with shape torch.Size([4096, 16]) from checkpoint, the shape in current model is torch.Size([4096, 8]).
+	size mismatch for base_model.model.model.layers.23.self_attn.k_proj.lora_A.default.weight: copying a param with shape torch.Size([16, 1024]) from checkpoint, the shape in current model is torch.Size([8, 1024]).
+	size mismatch for base_model.model.model.layers.23.self_attn.k_proj.lora_B.default.weight: copying a param with shape torch.Size([512, 16]) from checkpoint, the shape in current model is torch.Size([512, 8]).
+	size mismatch for base_model.model.model.layers.23.self_attn.v_proj.lora_A.default.weight: copying a param with shape torch.Size([16, 1024]) from checkpoint, the shape in current model is torch.Size([8, 1024]).
+	size mismatch for base_model.model.model.layers.23.self_attn.v_proj.lora_B.default.weight: copying a param with shape torch.Size([512, 16]) from checkpoint, the shape in current model is torch.Size([512, 8]).
+	size mismatch for base_model.model.model.layers.23.self_attn.o_proj.lora_A.default.weight: copying a param with shape torch.Size([16, 2048]) from checkpoint, the shape in current model is torch.Size([8, 2048]).
+	size mismatch for base_model.model.model.layers.23.self_attn.o_proj.lora_B.default.weight: copying a param with shape torch.Size([1024, 16]) from checkpoint, the shape in current model is torch.Size([1024, 8]).
+Continuing with base model...
+Ready at http://127.0.0.1:8000  {'status': 'ready', 'model': 'SearchJev/SearchJev-0.8B-v2', 'revision': 'e6d9577f1e20d3260a983df4b535c0fdf9daee35', 'device': 'cuda', 'dtype': 'torch.bfloat16', 'max_tokens': 16384}
+127.0.0.1 - - [24/Dec/2026 14:29:40] "GET /health HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 58867)
+Traceback (most recent call last):
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 317, in _handle_request_noblock
+    self.process_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 348, in process_request
+    self.finish_request(request, client_address)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 361, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 755, in __init__
+    self.handle()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 431, in handle
+    self.handle_one_request()
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\http\server.py", line 419, in handle_one_request
+    method()
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 201, in do_GET
+    self.send_json(200, self.server.engine.status)
+  File "D:\Starlord-Jevcraft-1.20.1\model\serve.py", line 195, in send_json
+    self.wfile.write(raw)
+  File "C:\Users\AlexTolstov\AppData\Local\Programs\Python\Python311\Lib\socketserver.py", line 834, in write
+    self._sock.sendall(b)
+ConnectionAbortedError: [WinError 10053] Программа на вашем хост-компьютере разорвала установленное подключение
+----------------------------------------
+127.0.0.1 - - [24/Dec/2026 14:29:40] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:29:41] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:29:42] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:29:43] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:29:44] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:29:45] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:29:46] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:29:47] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:29:48] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:29:49] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:29:50] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:29:51] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:29:52] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:29:53] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:29:54] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:29:55] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:29:56] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:29:57] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:29:58] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:29:59] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:00] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:01] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:02] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:03] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:04] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:05] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:06] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:07] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:08] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:09] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:10] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:11] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:12] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:13] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:14] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:15] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:16] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:17] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:18] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:19] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:20] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:21] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:22] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:23] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:24] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:25] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:26] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:27] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:28] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:29] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:30] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:31] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:32] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:33] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:34] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:35] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:36] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:37] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:38] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:40] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:41] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:42] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:43] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:44] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:45] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:46] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:47] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:48] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:49] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:50] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:51] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:52] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:53] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:54] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:55] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:56] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:57] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:58] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:30:59] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:00] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:01] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:02] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:03] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:04] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:05] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:06] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:07] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:08] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:09] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:10] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:11] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:12] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:13] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:14] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:15] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:16] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:17] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:18] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:19] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:20] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:21] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:22] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:23] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:24] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:25] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:26] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:27] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:28] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:29] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:30] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:31] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:32] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:33] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:34] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:35] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:36] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:37] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:38] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:39] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:40] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:41] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:42] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:43] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:44] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:45] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:46] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:47] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:48] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:49] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:50] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:51] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:52] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:53] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:54] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:55] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:56] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:57] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:31:58] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:00] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:01] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:02] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:03] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:04] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:05] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:06] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:07] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:08] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:09] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:10] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:11] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:12] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:13] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:14] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:15] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:16] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:17] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:18] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:19] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:20] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:21] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:22] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:23] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:24] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:25] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:26] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:27] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:28] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:29] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:30] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:31] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:32] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:33] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:34] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:35] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:36] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:37] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:38] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:39] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:40] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:41] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:42] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:43] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:44] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:45] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:46] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:47] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:48] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:49] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:50] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:51] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:52] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:53] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:54] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:55] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:56] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:57] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:58] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:32:59] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:00] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:01] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:03] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:04] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:05] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:06] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:07] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:08] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:09] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:10] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:11] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:12] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:13] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:14] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:15] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:16] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:17] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:18] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:19] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:20] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:21] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:22] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:23] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:24] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:25] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:26] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:27] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:28] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:29] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:30] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:31] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:32] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:33] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:34] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:35] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:36] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:37] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:38] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:39] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:40] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:41] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:42] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:43] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:44] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:45] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:46] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:47] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:48] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:49] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:50] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:51] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:52] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:53] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:54] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:55] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:56] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:57] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:58] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:33:59] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:34:00] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:34:01] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:34:02] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:34:03] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:34:04] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:34:05] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:34:06] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:34:08] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:34:09] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:34:10] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:34:11] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:34:12] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:34:13] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:34:14] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:34:15] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:34:16] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:34:17] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:34:18] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:34:19] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:34:20] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:34:21] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:34:22] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:34:23] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:34:24] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:34:25] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:34:26] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:34:27] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:34:28] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:34:29] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:34:30] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [24/Dec/2026 14:34:31] "GET /health HTTP/1.1" 200 -
