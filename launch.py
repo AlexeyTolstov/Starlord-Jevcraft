@@ -93,8 +93,9 @@ def model(args):
 
     # Determine if using SearchJev base model and update MODEL early
     use_searchjev = args.adapter_path and "SearchJev" in str(args.adapter_path)
-    if use_searchjev:
-        MODEL = SEARCHJEV
+    if use_searchjev and not args.external_model:
+        MODEL = SEARCHJEV + "+LoRA"
+        os.environ["JEV_MODEL"] = MODEL
 
     if args.external_model:
         if not ready():

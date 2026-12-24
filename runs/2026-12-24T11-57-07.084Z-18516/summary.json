@@ -1,0 +1,46 @@
+{
+  "stop": "interrupted",
+  "mode": "full",
+  "world": "default",
+  "calls": 3,
+  "limit": 100000,
+  "items": [
+    {
+      "name": "dirt",
+      "count": 2
+    }
+  ],
+  "lastStep": {
+    "action": "mine",
+    "block": "grass_block",
+    "sources": [
+      "grass_block",
+      "dirt",
+      "podzol",
+      "farmland",
+      "mycelium",
+      "dirt_path"
+    ],
+    "drops": "dirt",
+    "count": 19,
+    "depth": null,
+    "tier": 0,
+    "requires": {},
+    "consumes": {},
+    "produces": {
+      "dirt": 19
+    },
+    "minimumY": 66,
+    "target": {
+      "x": -41,
+      "y": 66,
+      "z": -26
+    },
+    "from": {
+      "x": -42,
+      "y": 67,
+      "z": -27
+    }
+  },
+  "at": "2026-12-24T11:57:22.613Z"
+}

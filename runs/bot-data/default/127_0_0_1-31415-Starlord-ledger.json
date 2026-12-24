@@ -8,13 +8,13 @@
       "status": "open",
       "startedAt": "2026-12-24T11:16:56.104Z",
       "endedAt": null,
-      "restarts": 0,
-      "processId": "22268-my1gvdsz",
-      "calls": 3,
+      "restarts": 1,
+      "processId": "18516-my1ib3wr",
+      "calls": 6,
       "failed": 0,
-      "inputTokens": 4571,
+      "inputTokens": 12702,
       "outputTokens": 0,
-      "latencyMs": 2899,
+      "latencyMs": 8244,
       "costUsd": 0,
       "byKind": {
         "upkeep": {
@@ -40,9 +40,25 @@
           "outputTokens": 0,
           "latencyMs": 558,
           "costUsd": 0
+        },
+        "survival": {
+          "calls": 3,
+          "failed": 0,
+          "inputTokens": 8131,
+          "outputTokens": 0,
+          "latencyMs": 5345,
+          "costUsd": 0
         }
       },
       "byDay": {
+        "1": {
+          "calls": 3,
+          "failed": 0,
+          "inputTokens": 8131,
+          "outputTokens": 0,
+          "latencyMs": 5345,
+          "costUsd": 0
+        },
         "9": {
           "calls": 3,
           "failed": 0,
@@ -532,5 +548,5 @@
     "byKind": {},
     "byDay": {}
   },
-  "updatedAt": "2026-12-24T11:20:52.384Z"
+  "updatedAt": "2026-12-24T11:57:14.966Z"
 }
