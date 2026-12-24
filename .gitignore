@@ -2,4 +2,4 @@ __pycache__/
 .venv/
 .runtime/
 *.zip
-model/
+model/weights/

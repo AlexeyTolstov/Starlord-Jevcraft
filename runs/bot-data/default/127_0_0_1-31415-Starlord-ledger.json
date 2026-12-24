@@ -8,29 +8,29 @@
       "status": "open",
       "startedAt": "2026-12-24T11:16:56.104Z",
       "endedAt": null,
-      "restarts": 1,
-      "processId": "18516-my1ib3wr",
-      "calls": 6,
+      "restarts": 2,
+      "processId": "18672-my1iegud",
+      "calls": 17,
       "failed": 0,
-      "inputTokens": 12702,
+      "inputTokens": 46046,
       "outputTokens": 0,
-      "latencyMs": 8244,
+      "latencyMs": 28649,
       "costUsd": 0,
       "byKind": {
         "upkeep": {
-          "calls": 1,
+          "calls": 5,
           "failed": 0,
-          "inputTokens": 1862,
+          "inputTokens": 11783,
           "outputTokens": 0,
-          "latencyMs": 1361,
+          "latencyMs": 8173,
           "costUsd": 0
         },
         "strategy": {
-          "calls": 1,
+          "calls": 4,
           "failed": 0,
-          "inputTokens": 2159,
+          "inputTokens": 13074,
           "outputTokens": 0,
-          "latencyMs": 980,
+          "latencyMs": 7867,
           "costUsd": 0
         },
         "mining": {
@@ -42,21 +42,29 @@
           "costUsd": 0
         },
         "survival": {
-          "calls": 3,
+          "calls": 6,
           "failed": 0,
-          "inputTokens": 8131,
+          "inputTokens": 19547,
           "outputTokens": 0,
-          "latencyMs": 5345,
+          "latencyMs": 10975,
+          "costUsd": 0
+        },
+        "source": {
+          "calls": 1,
+          "failed": 0,
+          "inputTokens": 1092,
+          "outputTokens": 0,
+          "latencyMs": 1076,
           "costUsd": 0
         }
       },
       "byDay": {
         "1": {
-          "calls": 3,
+          "calls": 14,
           "failed": 0,
-          "inputTokens": 8131,
+          "inputTokens": 41475,
           "outputTokens": 0,
-          "latencyMs": 5345,
+          "latencyMs": 25750,
           "costUsd": 0
         },
         "9": {
@@ -548,5 +556,5 @@
     "byKind": {},
     "byDay": {}
   },
-  "updatedAt": "2026-12-24T11:57:14.966Z"
+  "updatedAt": "2026-12-24T12:02:14.786Z"
 }
