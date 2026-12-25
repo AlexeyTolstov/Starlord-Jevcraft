@@ -10,19 +10,19 @@
       "endedAt": null,
       "restarts": 0,
       "processId": "9524-my2t47xn",
-      "calls": 7,
+      "calls": 23,
       "failed": 0,
-      "inputTokens": 13683,
+      "inputTokens": 67685,
       "outputTokens": 0,
-      "latencyMs": 40270,
+      "latencyMs": 222666,
       "costUsd": 0,
       "byKind": {
         "survival": {
-          "calls": 3,
+          "calls": 9,
           "failed": 0,
-          "inputTokens": 8641,
+          "inputTokens": 37192,
           "outputTokens": 0,
-          "latencyMs": 15569,
+          "latencyMs": 67669,
           "costUsd": 0
         },
         "explore": {
@@ -34,11 +34,27 @@
           "costUsd": 0
         },
         "travel": {
-          "calls": 3,
+          "calls": 9,
           "failed": 0,
-          "inputTokens": 2583,
+          "inputTokens": 7701,
           "outputTokens": 0,
-          "latencyMs": 13258,
+          "latencyMs": 15903,
+          "costUsd": 0
+        },
+        "combat": {
+          "calls": 2,
+          "failed": 0,
+          "inputTokens": 9609,
+          "outputTokens": 0,
+          "latencyMs": 64354,
+          "costUsd": 0
+        },
+        "idle": {
+          "calls": 2,
+          "failed": 0,
+          "inputTokens": 10724,
+          "outputTokens": 0,
+          "latencyMs": 63297,
           "costUsd": 0
         }
       },
@@ -52,11 +68,11 @@
           "costUsd": 0
         },
         "7": {
-          "calls": 4,
+          "calls": 20,
           "failed": 0,
-          "inputTokens": 5198,
+          "inputTokens": 59200,
           "outputTokens": 0,
-          "latencyMs": 14041,
+          "latencyMs": 196437,
           "costUsd": 0
         }
       }
@@ -81,5 +97,5 @@
     "byKind": {},
     "byDay": {}
   },
-  "updatedAt": "2026-12-25T09:49:08.337Z"
+  "updatedAt": "2026-12-25T09:56:21.259Z"
 }
