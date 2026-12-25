@@ -1,0 +1,779 @@
+Verified SearchJev/SearchJev-0.8B-v2 @ a0200c0044cc562437ba8172929261093864425d in D:\Starlord-Jevcraft-1.20.1\model\weights\searchjev
+The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+D:\Starlord-Jevcraft-1.20.1\.venv\Lib\site-packages\peft\import_utils.py:52: FutureWarning: Support for Transformers < 5.6 is deprecated in PEFT and will be removed in the next release, v1.0. You have Transformers 5.3.0. Please upgrade to Transformers >= 5.6.
+  warnings.warn(
+LoRA merged: 48 tensors, r=16, alpha=32, sha256=ba60128e4631c02d1ca27138cd998eff0976a8045f4e9871c4d7e34610da0aeb
+Loaded {"status": "ready", "model": "SearchJev/SearchJev-0.8B-v2+LoRA", "base_model": "SearchJev/SearchJev-0.8B-v2", "revision": "a0200c0044cc562437ba8172929261093864425d", "device": "cuda", "dtype": "torch.bfloat16", "max_tokens": 16384, "adapter": {"merged": true, "tensors": 48, "rank": 16, "alpha": 32, "sha256": "ba60128e4631c02d1ca27138cd998eff0976a8045f4e9871c4d7e34610da0aeb"}, "architecture": "bidir", "max_options": 173, "weights_sha256": "2ae5b61a5f4e09417f75bc47740c205eab8830f82dd2cb876ac0cc28d3d7364b"}
+Ready at http://127.0.0.1:8000  {'status': 'ready', 'model': 'SearchJev/SearchJev-0.8B-v2+LoRA', 'base_model': 'SearchJev/SearchJev-0.8B-v2', 'revision': 'a0200c0044cc562437ba8172929261093864425d', 'device': 'cuda', 'dtype': 'torch.bfloat16', 'max_tokens': 16384, 'adapter': {'merged': True, 'tensors': 48, 'rank': 16, 'alpha': 32, 'sha256': 'ba60128e4631c02d1ca27138cd998eff0976a8045f4e9871c4d7e34610da0aeb'}, 'architecture': 'bidir', 'max_options': 173, 'weights_sha256': '2ae5b61a5f4e09417f75bc47740c205eab8830f82dd2cb876ac0cc28d3d7364b'}
+127.0.0.1 - - [25/Dec/2026 10:16:17] "GET /health HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 1087 tokens, 4.17s
+127.0.0.1 - - [25/Dec/2026 10:16:29] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 1184 tokens, 3.38s
+127.0.0.1 - - [25/Dec/2026 10:16:32] "POST /v1/systemone HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:33:27] "GET /health HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 2119 tokens, 1.39s
+127.0.0.1 - - [25/Dec/2026 10:33:50] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4627 tokens, 10.72s
+127.0.0.1 - - [25/Dec/2026 10:34:02] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4199 tokens, 2.61s
+127.0.0.1 - - [25/Dec/2026 10:34:55] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 1809 tokens, 2.81s
+127.0.0.1 - - [25/Dec/2026 10:35:54] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4015 tokens, 5.19s
+127.0.0.1 - - [25/Dec/2026 10:36:04] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 2137 tokens, 3.36s
+127.0.0.1 - - [25/Dec/2026 10:36:13] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 2513 tokens, 3.20s
+127.0.0.1 - - [25/Dec/2026 10:36:44] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3113 tokens, 3.88s
+127.0.0.1 - - [25/Dec/2026 10:36:48] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3185 tokens, 4.23s
+127.0.0.1 - - [25/Dec/2026 10:36:52] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4987 tokens, 13.36s
+127.0.0.1 - - [25/Dec/2026 10:37:16] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 2297 tokens, 3.06s
+127.0.0.1 - - [25/Dec/2026 10:37:47] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4857 tokens, 14.89s
+127.0.0.1 - - [25/Dec/2026 10:39:01] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5049 tokens, 19.33s
+127.0.0.1 - - [25/Dec/2026 10:39:53] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 2141 tokens, 7.03s
+127.0.0.1 - - [25/Dec/2026 10:40:07] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 2105 tokens, 6.20s
+127.0.0.1 - - [25/Dec/2026 10:40:13] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 2105 tokens, 6.38s
+127.0.0.1 - - [25/Dec/2026 10:40:20] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 2105 tokens, 7.98s
+127.0.0.1 - - [25/Dec/2026 10:40:28] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 2105 tokens, 5.91s
+127.0.0.1 - - [25/Dec/2026 10:40:34] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 2165 tokens, 8.55s
+127.0.0.1 - - [25/Dec/2026 10:40:42] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 2165 tokens, 7.26s
+127.0.0.1 - - [25/Dec/2026 10:40:50] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 2165 tokens, 5.83s
+127.0.0.1 - - [25/Dec/2026 10:40:55] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 2165 tokens, 2.11s
+127.0.0.1 - - [25/Dec/2026 10:40:58] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3797 tokens, 3.16s
+127.0.0.1 - - [25/Dec/2026 10:41:01] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4992 tokens, 9.92s
+127.0.0.1 - - [25/Dec/2026 10:41:11] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 2339 tokens, 1.88s
+127.0.0.1 - - [25/Dec/2026 10:41:18] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 12311 tokens, 41.47s
+127.0.0.1 - - [25/Dec/2026 10:42:00] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 11662 tokens, 16.64s
+127.0.0.1 - - [25/Dec/2026 10:42:17] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3617 tokens, 4.94s
+127.0.0.1 - - [25/Dec/2026 10:42:22] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4245 tokens, 6.08s
+127.0.0.1 - - [25/Dec/2026 10:42:28] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3539 tokens, 4.33s
+127.0.0.1 - - [25/Dec/2026 10:42:58] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3607 tokens, 3.97s
+127.0.0.1 - - [25/Dec/2026 10:43:02] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3243 tokens, 2.94s
+127.0.0.1 - - [25/Dec/2026 10:43:17] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3315 tokens, 3.06s
+127.0.0.1 - - [25/Dec/2026 10:43:20] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3195 tokens, 2.49s
+127.0.0.1 - - [25/Dec/2026 10:43:23] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4886 tokens, 5.58s
+127.0.0.1 - - [25/Dec/2026 10:43:28] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3355 tokens, 2.42s
+127.0.0.1 - - [25/Dec/2026 10:43:38] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3373 tokens, 2.70s
+127.0.0.1 - - [25/Dec/2026 10:43:41] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3245 tokens, 2.45s
+127.0.0.1 - - [25/Dec/2026 10:43:43] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5037 tokens, 8.16s
+127.0.0.1 - - [25/Dec/2026 10:43:52] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5303 tokens, 10.38s
+127.0.0.1 - - [25/Dec/2026 10:44:08] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5303 tokens, 9.41s
+127.0.0.1 - - [25/Dec/2026 10:44:17] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5315 tokens, 10.03s
+127.0.0.1 - - [25/Dec/2026 10:44:27] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5343 tokens, 9.49s
+127.0.0.1 - - [25/Dec/2026 10:44:37] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5343 tokens, 9.98s
+127.0.0.1 - - [25/Dec/2026 10:44:46] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5343 tokens, 10.16s
+127.0.0.1 - - [25/Dec/2026 10:44:57] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5343 tokens, 10.05s
+127.0.0.1 - - [25/Dec/2026 10:45:07] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5341 tokens, 9.75s
+127.0.0.1 - - [25/Dec/2026 10:45:16] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5345 tokens, 9.33s
+127.0.0.1 - - [25/Dec/2026 10:45:26] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5345 tokens, 8.94s
+127.0.0.1 - - [25/Dec/2026 10:45:35] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5149 tokens, 7.33s
+127.0.0.1 - - [25/Dec/2026 10:45:42] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3264 tokens, 4.06s
+127.0.0.1 - - [25/Dec/2026 10:45:46] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4475 tokens, 4.92s
+127.0.0.1 - - [25/Dec/2026 10:46:02] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 2719 tokens, 3.08s
+127.0.0.1 - - [25/Dec/2026 10:46:05] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3329 tokens, 4.05s
+127.0.0.1 - - [25/Dec/2026 10:46:11] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3765 tokens, 6.12s
+127.0.0.1 - - [25/Dec/2026 10:46:18] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3817 tokens, 5.72s
+127.0.0.1 - - [25/Dec/2026 10:46:33] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 2623 tokens, 2.94s
+127.0.0.1 - - [25/Dec/2026 10:46:46] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4040 tokens, 5.56s
+127.0.0.1 - - [25/Dec/2026 10:47:26] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3992 tokens, 4.94s
+127.0.0.1 - - [25/Dec/2026 10:47:31] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4062 tokens, 5.53s
+127.0.0.1 - - [25/Dec/2026 10:47:38] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3139 tokens, 4.27s
+127.0.0.1 - - [25/Dec/2026 10:48:00] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5607 tokens, 8.88s
+127.0.0.1 - - [25/Dec/2026 10:48:09] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 6273 tokens, 16.27s
+127.0.0.1 - - [25/Dec/2026 10:48:26] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 6371 tokens, 20.31s
+127.0.0.1 - - [25/Dec/2026 10:48:46] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4159 tokens, 7.05s
+127.0.0.1 - - [25/Dec/2026 10:48:56] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4531 tokens, 6.83s
+127.0.0.1 - - [25/Dec/2026 10:49:02] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4537 tokens, 7.30s
+127.0.0.1 - - [25/Dec/2026 10:49:10] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4537 tokens, 6.98s
+127.0.0.1 - - [25/Dec/2026 10:49:17] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4537 tokens, 7.31s
+127.0.0.1 - - [25/Dec/2026 10:49:24] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4537 tokens, 7.52s
+127.0.0.1 - - [25/Dec/2026 10:49:32] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4537 tokens, 7.33s
+127.0.0.1 - - [25/Dec/2026 10:49:39] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4537 tokens, 6.62s
+127.0.0.1 - - [25/Dec/2026 10:49:46] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4537 tokens, 6.72s
+127.0.0.1 - - [25/Dec/2026 10:49:52] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4537 tokens, 6.86s
+127.0.0.1 - - [25/Dec/2026 10:49:59] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3199 tokens, 4.47s
+127.0.0.1 - - [25/Dec/2026 10:50:04] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4525 tokens, 7.45s
+127.0.0.1 - - [25/Dec/2026 10:50:23] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4525 tokens, 7.64s
+127.0.0.1 - - [25/Dec/2026 10:50:31] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4525 tokens, 7.08s
+127.0.0.1 - - [25/Dec/2026 10:50:38] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4531 tokens, 7.22s
+127.0.0.1 - - [25/Dec/2026 10:50:45] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4531 tokens, 7.42s
+127.0.0.1 - - [25/Dec/2026 10:50:53] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4507 tokens, 7.34s
+127.0.0.1 - - [25/Dec/2026 10:51:00] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4509 tokens, 7.64s
+127.0.0.1 - - [25/Dec/2026 10:51:08] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4379 tokens, 6.08s
+127.0.0.1 - - [25/Dec/2026 10:51:14] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4379 tokens, 6.72s
+127.0.0.1 - - [25/Dec/2026 10:51:20] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4379 tokens, 6.98s
+127.0.0.1 - - [25/Dec/2026 10:51:27] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4379 tokens, 6.69s
+127.0.0.1 - - [25/Dec/2026 10:51:34] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5709 tokens, 13.00s
+127.0.0.1 - - [25/Dec/2026 10:51:47] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4407 tokens, 7.02s
+127.0.0.1 - - [25/Dec/2026 10:52:02] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4407 tokens, 7.49s
+127.0.0.1 - - [25/Dec/2026 10:52:10] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4407 tokens, 8.20s
+127.0.0.1 - - [25/Dec/2026 10:52:18] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4407 tokens, 7.72s
+127.0.0.1 - - [25/Dec/2026 10:52:26] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4121 tokens, 6.48s
+127.0.0.1 - - [25/Dec/2026 10:52:32] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4121 tokens, 7.22s
+127.0.0.1 - - [25/Dec/2026 10:52:39] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4121 tokens, 7.99s
+127.0.0.1 - - [25/Dec/2026 10:52:47] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4121 tokens, 6.98s
+127.0.0.1 - - [25/Dec/2026 10:52:54] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4123 tokens, 6.75s
+127.0.0.1 - - [25/Dec/2026 10:53:01] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4533 tokens, 8.03s
+127.0.0.1 - - [25/Dec/2026 10:53:09] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4203 tokens, 6.78s
+127.0.0.1 - - [25/Dec/2026 10:53:39] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4203 tokens, 6.80s
+127.0.0.1 - - [25/Dec/2026 10:53:46] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4343 tokens, 7.47s
+127.0.0.1 - - [25/Dec/2026 10:53:53] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4343 tokens, 7.02s
+127.0.0.1 - - [25/Dec/2026 10:54:00] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4273 tokens, 7.05s
+127.0.0.1 - - [25/Dec/2026 10:54:07] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4261 tokens, 7.17s
+127.0.0.1 - - [25/Dec/2026 10:54:14] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4261 tokens, 7.02s
+127.0.0.1 - - [25/Dec/2026 10:54:21] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4401 tokens, 7.16s
+127.0.0.1 - - [25/Dec/2026 10:54:29] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4401 tokens, 6.28s
+127.0.0.1 - - [25/Dec/2026 10:54:35] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4399 tokens, 6.98s
+127.0.0.1 - - [25/Dec/2026 10:54:42] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4399 tokens, 6.84s
+127.0.0.1 - - [25/Dec/2026 10:54:49] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5017 tokens, 9.95s
+127.0.0.1 - - [25/Dec/2026 10:54:59] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3725 tokens, 6.73s
+127.0.0.1 - - [25/Dec/2026 10:55:05] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3793 tokens, 6.31s
+127.0.0.1 - - [25/Dec/2026 10:55:12] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 6942 tokens, 24.06s
+127.0.0.1 - - [25/Dec/2026 10:55:36] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 7591 tokens, 32.84s
+127.0.0.1 - - [25/Dec/2026 10:56:09] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4697 tokens, 7.78s
+127.0.0.1 - - [25/Dec/2026 10:56:16] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3877 tokens, 3.78s
+127.0.0.1 - - [25/Dec/2026 10:56:20] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3721 tokens, 3.61s
+127.0.0.1 - - [25/Dec/2026 10:56:24] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3745 tokens, 3.58s
+127.0.0.1 - - [25/Dec/2026 10:56:28] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 12183 tokens, 36.64s
+127.0.0.1 - - [25/Dec/2026 10:57:05] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 11679 tokens, 22.39s
+127.0.0.1 - - [25/Dec/2026 10:57:40] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3801 tokens, 4.20s
+127.0.0.1 - - [25/Dec/2026 10:57:45] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4605 tokens, 5.16s
+127.0.0.1 - - [25/Dec/2026 10:57:50] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 2791 tokens, 3.03s
+127.0.0.1 - - [25/Dec/2026 10:58:31] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4484 tokens, 6.03s
+127.0.0.1 - - [25/Dec/2026 10:58:45] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5437 tokens, 9.03s
+127.0.0.1 - - [25/Dec/2026 10:59:09] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3729 tokens, 4.61s
+127.0.0.1 - - [25/Dec/2026 10:59:13] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3238 tokens, 3.20s
+127.0.0.1 - - [25/Dec/2026 10:59:17] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5963 tokens, 9.70s
+127.0.0.1 - - [25/Dec/2026 10:59:44] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3115 tokens, 3.05s
+127.0.0.1 - - [25/Dec/2026 10:59:50] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3130 tokens, 2.78s
+127.0.0.1 - - [25/Dec/2026 10:59:59] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3267 tokens, 3.25s
+127.0.0.1 - - [25/Dec/2026 11:00:03] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5153 tokens, 7.41s
+127.0.0.1 - - [25/Dec/2026 11:00:12] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3294 tokens, 3.08s
+127.0.0.1 - - [25/Dec/2026 11:00:16] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 2993 tokens, 2.91s
+127.0.0.1 - - [25/Dec/2026 11:00:59] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5425 tokens, 7.28s
+127.0.0.1 - - [25/Dec/2026 11:01:06] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3632 tokens, 4.25s
+127.0.0.1 - - [25/Dec/2026 11:01:11] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5457 tokens, 8.98s
+127.0.0.1 - - [25/Dec/2026 11:01:21] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5732 tokens, 12.05s
+127.0.0.1 - - [25/Dec/2026 11:01:43] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 2563 tokens, 3.74s
+127.0.0.1 - - [25/Dec/2026 11:04:14] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 2841 tokens, 3.78s
+127.0.0.1 - - [25/Dec/2026 11:04:18] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 2859 tokens, 3.80s
+127.0.0.1 - - [25/Dec/2026 11:04:22] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 2649 tokens, 3.27s
+127.0.0.1 - - [25/Dec/2026 11:04:27] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3117 tokens, 3.69s
+127.0.0.1 - - [25/Dec/2026 11:04:52] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 2653 tokens, 3.25s
+127.0.0.1 - - [25/Dec/2026 11:05:52] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 1307 tokens, 1.50s
+127.0.0.1 - - [25/Dec/2026 11:06:03] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3003 tokens, 3.27s
+127.0.0.1 - - [25/Dec/2026 11:06:19] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5477 tokens, 12.33s
+127.0.0.1 - - [25/Dec/2026 11:06:32] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3386 tokens, 4.53s
+127.0.0.1 - - [25/Dec/2026 11:06:54] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5687 tokens, 13.16s
+127.0.0.1 - - [25/Dec/2026 11:07:08] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3242 tokens, 3.61s
+127.0.0.1 - - [25/Dec/2026 11:07:12] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4459 tokens, 7.06s
+127.0.0.1 - - [25/Dec/2026 11:07:58] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4361 tokens, 7.28s
+127.0.0.1 - - [25/Dec/2026 11:08:05] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3913 tokens, 5.58s
+127.0.0.1 - - [25/Dec/2026 11:08:11] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3819 tokens, 4.94s
+127.0.0.1 - - [25/Dec/2026 11:08:16] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3827 tokens, 5.39s
+127.0.0.1 - - [25/Dec/2026 11:08:21] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3917 tokens, 6.03s
+127.0.0.1 - - [25/Dec/2026 11:08:27] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3895 tokens, 5.45s
+127.0.0.1 - - [25/Dec/2026 11:08:33] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3071 tokens, 3.72s
+127.0.0.1 - - [25/Dec/2026 11:08:37] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3091 tokens, 3.55s
+127.0.0.1 - - [25/Dec/2026 11:08:40] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 9412 tokens, 15.31s
+127.0.0.1 - - [25/Dec/2026 11:08:56] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 9335 tokens, 14.58s
+127.0.0.1 - - [25/Dec/2026 11:09:11] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4089 tokens, 5.91s
+127.0.0.1 - - [25/Dec/2026 11:09:23] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3741 tokens, 5.17s
+127.0.0.1 - - [25/Dec/2026 11:09:29] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3793 tokens, 5.06s
+127.0.0.1 - - [25/Dec/2026 11:09:34] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3475 tokens, 4.84s
+127.0.0.1 - - [25/Dec/2026 11:09:39] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4371 tokens, 6.56s
+127.0.0.1 - - [25/Dec/2026 11:09:46] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3785 tokens, 5.31s
+127.0.0.1 - - [25/Dec/2026 11:09:51] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4375 tokens, 6.39s
+127.0.0.1 - - [25/Dec/2026 11:09:58] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4221 tokens, 6.41s
+127.0.0.1 - - [25/Dec/2026 11:10:04] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 6344 tokens, 19.36s
+127.0.0.1 - - [25/Dec/2026 11:10:23] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4653 tokens, 7.75s
+127.0.0.1 - - [25/Dec/2026 11:10:37] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4655 tokens, 8.26s
+127.0.0.1 - - [25/Dec/2026 11:10:45] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3809 tokens, 5.67s
+127.0.0.1 - - [25/Dec/2026 11:10:51] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3851 tokens, 5.64s
+127.0.0.1 - - [25/Dec/2026 11:10:56] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 9984 tokens, 16.45s
+127.0.0.1 - - [25/Dec/2026 11:11:13] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4733 tokens, 8.00s
+127.0.0.1 - - [25/Dec/2026 11:11:21] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4639 tokens, 6.30s
+127.0.0.1 - - [25/Dec/2026 11:11:28] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4641 tokens, 7.41s
+127.0.0.1 - - [25/Dec/2026 11:11:36] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4641 tokens, 7.00s
+127.0.0.1 - - [25/Dec/2026 11:11:43] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3403 tokens, 3.89s
+127.0.0.1 - - [25/Dec/2026 11:11:46] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4539 tokens, 6.70s
+127.0.0.1 - - [25/Dec/2026 11:12:02] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4509 tokens, 6.23s
+127.0.0.1 - - [25/Dec/2026 11:12:08] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4509 tokens, 6.66s
+127.0.0.1 - - [25/Dec/2026 11:12:15] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4509 tokens, 6.52s
+127.0.0.1 - - [25/Dec/2026 11:12:21] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4651 tokens, 6.17s
+127.0.0.1 - - [25/Dec/2026 11:12:27] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4651 tokens, 6.34s
+127.0.0.1 - - [25/Dec/2026 11:12:34] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5853 tokens, 12.59s
+127.0.0.1 - - [25/Dec/2026 11:12:46] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5397 tokens, 11.33s
+127.0.0.1 - - [25/Dec/2026 11:13:10] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5219 tokens, 10.39s
+127.0.0.1 - - [25/Dec/2026 11:13:21] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5219 tokens, 10.44s
+127.0.0.1 - - [25/Dec/2026 11:13:31] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5219 tokens, 10.45s
+127.0.0.1 - - [25/Dec/2026 11:13:41] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5219 tokens, 10.47s
+127.0.0.1 - - [25/Dec/2026 11:13:52] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5219 tokens, 10.69s
+127.0.0.1 - - [25/Dec/2026 11:14:03] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5219 tokens, 10.81s
+127.0.0.1 - - [25/Dec/2026 11:14:13] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5221 tokens, 10.33s
+127.0.0.1 - - [25/Dec/2026 11:14:24] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5221 tokens, 8.62s
+127.0.0.1 - - [25/Dec/2026 11:14:32] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5221 tokens, 8.31s
+127.0.0.1 - - [25/Dec/2026 11:14:41] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5221 tokens, 8.08s
+127.0.0.1 - - [25/Dec/2026 11:14:49] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3324 tokens, 3.67s
+127.0.0.1 - - [25/Dec/2026 11:14:53] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5411 tokens, 8.02s
+127.0.0.1 - - [25/Dec/2026 11:15:28] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5401 tokens, 7.98s
+127.0.0.1 - - [25/Dec/2026 11:15:36] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5551 tokens, 7.97s
+127.0.0.1 - - [25/Dec/2026 11:15:44] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5697 tokens, 7.97s
+127.0.0.1 - - [25/Dec/2026 11:15:52] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5551 tokens, 7.69s
+127.0.0.1 - - [25/Dec/2026 11:16:00] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5551 tokens, 8.64s
+127.0.0.1 - - [25/Dec/2026 11:16:09] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5697 tokens, 11.02s
+127.0.0.1 - - [25/Dec/2026 11:16:20] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5859 tokens, 11.55s
+127.0.0.1 - - [25/Dec/2026 11:16:31] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3116 tokens, 4.06s
+127.0.0.1 - - [25/Dec/2026 11:16:35] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5703 tokens, 12.30s
+127.0.0.1 - - [25/Dec/2026 11:16:47] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3485 tokens, 3.77s
+127.0.0.1 - - [25/Dec/2026 11:16:51] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4135 tokens, 5.72s
+127.0.0.1 - - [25/Dec/2026 11:16:57] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4135 tokens, 5.69s
+127.0.0.1 - - [25/Dec/2026 11:17:03] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4135 tokens, 6.02s
+127.0.0.1 - - [25/Dec/2026 11:17:09] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4135 tokens, 5.80s
+127.0.0.1 - - [25/Dec/2026 11:17:14] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4135 tokens, 6.02s
+127.0.0.1 - - [25/Dec/2026 11:17:21] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4135 tokens, 6.41s
+127.0.0.1 - - [25/Dec/2026 11:17:27] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4135 tokens, 6.11s
+127.0.0.1 - - [25/Dec/2026 11:17:33] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4135 tokens, 6.17s
+127.0.0.1 - - [25/Dec/2026 11:17:39] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4135 tokens, 5.78s
+127.0.0.1 - - [25/Dec/2026 11:17:45] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5275 tokens, 11.03s
+127.0.0.1 - - [25/Dec/2026 11:17:56] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4273 tokens, 6.30s
+127.0.0.1 - - [25/Dec/2026 11:18:03] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4265 tokens, 6.73s
+127.0.0.1 - - [25/Dec/2026 11:18:09] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4301 tokens, 7.06s
+127.0.0.1 - - [25/Dec/2026 11:18:16] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4303 tokens, 6.70s
+127.0.0.1 - - [25/Dec/2026 11:18:23] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5913 tokens, 16.55s
+127.0.0.1 - - [25/Dec/2026 11:18:40] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4239 tokens, 6.11s
+127.0.0.1 - - [25/Dec/2026 11:18:46] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4391 tokens, 7.52s
+127.0.0.1 - - [25/Dec/2026 11:18:56] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4393 tokens, 6.50s
+127.0.0.1 - - [25/Dec/2026 11:19:03] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4605 tokens, 7.30s
+127.0.0.1 - - [25/Dec/2026 11:19:10] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4519 tokens, 7.31s
+127.0.0.1 - - [25/Dec/2026 11:19:17] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4427 tokens, 7.14s
+127.0.0.1 - - [25/Dec/2026 11:19:24] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4423 tokens, 7.42s
+127.0.0.1 - - [25/Dec/2026 11:19:32] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4333 tokens, 6.98s
+127.0.0.1 - - [25/Dec/2026 11:19:39] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4333 tokens, 7.08s
+127.0.0.1 - - [25/Dec/2026 11:19:46] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5981 tokens, 16.58s
+127.0.0.1 - - [25/Dec/2026 11:20:02] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4349 tokens, 7.06s
+127.0.0.1 - - [25/Dec/2026 11:20:14] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4373 tokens, 7.19s
+127.0.0.1 - - [25/Dec/2026 11:20:21] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4351 tokens, 6.77s
+127.0.0.1 - - [25/Dec/2026 11:20:28] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4353 tokens, 6.56s
+127.0.0.1 - - [25/Dec/2026 11:20:35] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4505 tokens, 7.33s
+127.0.0.1 - - [25/Dec/2026 11:20:42] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4505 tokens, 7.31s
+127.0.0.1 - - [25/Dec/2026 11:20:49] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4505 tokens, 7.16s
+127.0.0.1 - - [25/Dec/2026 11:20:56] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4505 tokens, 7.03s
+127.0.0.1 - - [25/Dec/2026 11:21:03] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4505 tokens, 7.27s
+127.0.0.1 - - [25/Dec/2026 11:21:11] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5643 tokens, 10.19s
+127.0.0.1 - - [25/Dec/2026 11:21:21] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4151 tokens, 5.05s
+127.0.0.1 - - [25/Dec/2026 11:21:28] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4151 tokens, 5.28s
+127.0.0.1 - - [25/Dec/2026 11:21:33] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4505 tokens, 6.23s
+127.0.0.1 - - [25/Dec/2026 11:21:39] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4481 tokens, 6.39s
+127.0.0.1 - - [25/Dec/2026 11:21:46] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4151 tokens, 5.62s
+127.0.0.1 - - [25/Dec/2026 11:21:51] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4127 tokens, 4.70s
+127.0.0.1 - - [25/Dec/2026 11:21:56] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4147 tokens, 5.03s
+127.0.0.1 - - [25/Dec/2026 11:22:01] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4119 tokens, 4.53s
+127.0.0.1 - - [25/Dec/2026 11:22:06] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 6164 tokens, 16.61s
+127.0.0.1 - - [25/Dec/2026 11:22:22] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 6328 tokens, 17.17s
+127.0.0.1 - - [25/Dec/2026 11:22:39] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 7180 tokens, 29.75s
+127.0.0.1 - - [25/Dec/2026 11:23:09] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 7395 tokens, 32.67s
+127.0.0.1 - - [25/Dec/2026 11:23:42] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4209 tokens, 5.61s
+127.0.0.1 - - [25/Dec/2026 11:23:47] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4501 tokens, 5.81s
+127.0.0.1 - - [25/Dec/2026 11:23:53] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4411 tokens, 6.42s
+127.0.0.1 - - [25/Dec/2026 11:24:00] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4407 tokens, 5.94s
+127.0.0.1 - - [25/Dec/2026 11:24:06] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4407 tokens, 6.14s
+127.0.0.1 - - [25/Dec/2026 11:24:12] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 2959 tokens, 2.59s
+127.0.0.1 - - [25/Dec/2026 11:24:15] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4903 tokens, 6.19s
+127.0.0.1 - - [25/Dec/2026 11:24:21] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3569 tokens, 4.16s
+127.0.0.1 - - [25/Dec/2026 11:24:28] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5941 tokens, 9.39s
+127.0.0.1 - - [25/Dec/2026 11:24:38] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5797 tokens, 9.12s
+127.0.0.1 - - [25/Dec/2026 11:25:09] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3225 tokens, 3.81s
+127.0.0.1 - - [25/Dec/2026 11:25:29] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3186 tokens, 3.00s
+127.0.0.1 - - [25/Dec/2026 11:26:11] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5681 tokens, 8.08s
+127.0.0.1 - - [25/Dec/2026 11:26:27] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3186 tokens, 4.16s
+127.0.0.1 - - [25/Dec/2026 11:26:59] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 9049 tokens, 17.62s
+127.0.0.1 - - [25/Dec/2026 11:27:16] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4177 tokens, 5.81s
+127.0.0.1 - - [25/Dec/2026 11:27:34] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4177 tokens, 5.75s
+127.0.0.1 - - [25/Dec/2026 11:27:39] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4179 tokens, 6.23s
+127.0.0.1 - - [25/Dec/2026 11:27:46] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4179 tokens, 6.33s
+127.0.0.1 - - [25/Dec/2026 11:27:52] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4179 tokens, 5.36s
+127.0.0.1 - - [25/Dec/2026 11:27:57] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4179 tokens, 5.72s
+127.0.0.1 - - [25/Dec/2026 11:28:03] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4179 tokens, 6.69s
+127.0.0.1 - - [25/Dec/2026 11:28:10] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4179 tokens, 5.97s
+127.0.0.1 - - [25/Dec/2026 11:28:16] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4179 tokens, 6.20s
+127.0.0.1 - - [25/Dec/2026 11:28:22] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3754 tokens, 5.41s
+127.0.0.1 - - [25/Dec/2026 11:28:27] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4181 tokens, 6.05s
+127.0.0.1 - - [25/Dec/2026 11:28:39] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4181 tokens, 6.02s
+127.0.0.1 - - [25/Dec/2026 11:28:45] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4181 tokens, 6.20s
+127.0.0.1 - - [25/Dec/2026 11:28:51] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4177 tokens, 6.06s
+127.0.0.1 - - [25/Dec/2026 11:28:57] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4177 tokens, 6.08s
+127.0.0.1 - - [25/Dec/2026 11:29:03] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4177 tokens, 6.02s
+127.0.0.1 - - [25/Dec/2026 11:29:09] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4177 tokens, 6.23s
+127.0.0.1 - - [25/Dec/2026 11:29:16] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3589 tokens, 5.20s
+127.0.0.1 - - [25/Dec/2026 11:29:21] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3983 tokens, 5.69s
+127.0.0.1 - - [25/Dec/2026 11:29:32] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3983 tokens, 6.03s
+127.0.0.1 - - [25/Dec/2026 11:29:38] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3987 tokens, 6.59s
+127.0.0.1 - - [25/Dec/2026 11:29:44] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3987 tokens, 6.38s
+127.0.0.1 - - [25/Dec/2026 11:29:51] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3987 tokens, 6.53s
+127.0.0.1 - - [25/Dec/2026 11:29:57] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3987 tokens, 6.53s
+127.0.0.1 - - [25/Dec/2026 11:30:04] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3987 tokens, 6.27s
+127.0.0.1 - - [25/Dec/2026 11:30:10] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3987 tokens, 6.30s
+127.0.0.1 - - [25/Dec/2026 11:30:16] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3987 tokens, 6.36s
+127.0.0.1 - - [25/Dec/2026 11:30:23] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3987 tokens, 5.73s
+127.0.0.1 - - [25/Dec/2026 11:30:28] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3987 tokens, 5.77s
+127.0.0.1 - - [25/Dec/2026 11:30:34] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3987 tokens, 5.84s
+127.0.0.1 - - [25/Dec/2026 11:30:40] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5465 tokens, 15.31s
+127.0.0.1 - - [25/Dec/2026 11:30:55] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3975 tokens, 6.50s
+127.0.0.1 - - [25/Dec/2026 11:31:06] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3975 tokens, 6.23s
+127.0.0.1 - - [25/Dec/2026 11:31:13] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3979 tokens, 6.00s
+127.0.0.1 - - [25/Dec/2026 11:31:19] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3979 tokens, 6.28s
+127.0.0.1 - - [25/Dec/2026 11:31:25] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3979 tokens, 6.97s
+127.0.0.1 - - [25/Dec/2026 11:31:32] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3873 tokens, 6.14s
+127.0.0.1 - - [25/Dec/2026 11:31:38] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3873 tokens, 5.80s
+127.0.0.1 - - [25/Dec/2026 11:31:44] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3967 tokens, 6.17s
+127.0.0.1 - - [25/Dec/2026 11:31:50] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3873 tokens, 5.81s
+127.0.0.1 - - [25/Dec/2026 11:31:56] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5549 tokens, 12.27s
+127.0.0.1 - - [25/Dec/2026 11:32:08] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3885 tokens, 5.64s
+127.0.0.1 - - [25/Dec/2026 11:32:18] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3905 tokens, 5.31s
+127.0.0.1 - - [25/Dec/2026 11:32:24] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3907 tokens, 5.49s
+127.0.0.1 - - [25/Dec/2026 11:32:29] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3907 tokens, 5.11s
+127.0.0.1 - - [25/Dec/2026 11:32:34] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3907 tokens, 5.38s
+127.0.0.1 - - [25/Dec/2026 11:32:40] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4715 tokens, 7.34s
+127.0.0.1 - - [25/Dec/2026 11:32:47] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4397 tokens, 7.06s
+127.0.0.1 - - [25/Dec/2026 11:32:59] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4709 tokens, 7.30s
+127.0.0.1 - - [25/Dec/2026 11:33:28] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5081 tokens, 10.91s
+127.0.0.1 - - [25/Dec/2026 11:33:59] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5235 tokens, 10.89s
+127.0.0.1 - - [25/Dec/2026 11:34:25] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5249 tokens, 12.00s
+127.0.0.1 - - [25/Dec/2026 11:34:53] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4965 tokens, 8.92s
+127.0.0.1 - - [25/Dec/2026 11:35:02] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5053 tokens, 10.02s
+127.0.0.1 - - [25/Dec/2026 11:35:12] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3285 tokens, 4.44s
+127.0.0.1 - - [25/Dec/2026 11:35:32] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5859 tokens, 13.30s
+127.0.0.1 - - [25/Dec/2026 11:37:01] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3355 tokens, 3.98s
+127.0.0.1 - - [25/Dec/2026 11:37:21] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3473 tokens, 4.08s
+127.0.0.1 - - [25/Dec/2026 11:37:46] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3222 tokens, 3.88s
+127.0.0.1 - - [25/Dec/2026 11:38:36] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3745 tokens, 4.45s
+127.0.0.1 - - [25/Dec/2026 11:38:56] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5693 tokens, 12.22s
+127.0.0.1 - - [25/Dec/2026 11:39:08] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3217 tokens, 3.64s
+127.0.0.1 - - [25/Dec/2026 11:39:12] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5421 tokens, 13.12s
+127.0.0.1 - - [25/Dec/2026 11:40:12] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5361 tokens, 11.64s
+127.0.0.1 - - [25/Dec/2026 11:40:39] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5523 tokens, 12.08s
+127.0.0.1 - - [25/Dec/2026 11:41:07] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 937 tokens, 2.31s
+127.0.0.1 - - [25/Dec/2026 11:41:16] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3255 tokens, 3.84s
+127.0.0.1 - - [25/Dec/2026 11:42:12] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3134 tokens, 3.53s
+127.0.0.1 - - [25/Dec/2026 11:42:20] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3567 tokens, 4.64s
+127.0.0.1 - - [25/Dec/2026 11:43:14] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5503 tokens, 12.89s
+127.0.0.1 - - [25/Dec/2026 11:43:43] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5113 tokens, 12.88s
+127.0.0.1 - - [25/Dec/2026 11:45:29] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5221 tokens, 11.09s
+127.0.0.1 - - [25/Dec/2026 11:45:50] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4741 tokens, 6.55s
+127.0.0.1 - - [25/Dec/2026 11:46:00] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3429 tokens, 4.08s
+127.0.0.1 - - [25/Dec/2026 11:46:22] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3312 tokens, 3.45s
+127.0.0.1 - - [25/Dec/2026 11:46:25] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4499 tokens, 5.34s
+127.0.0.1 - - [25/Dec/2026 11:46:35] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4371 tokens, 5.23s
+127.0.0.1 - - [25/Dec/2026 11:47:53] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4371 tokens, 4.83s
+127.0.0.1 - - [25/Dec/2026 11:47:58] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3294 tokens, 3.58s
+127.0.0.1 - - [25/Dec/2026 11:48:01] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5647 tokens, 12.50s
+127.0.0.1 - - [25/Dec/2026 11:48:14] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5429 tokens, 11.52s
+127.0.0.1 - - [25/Dec/2026 11:48:46] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5913 tokens, 17.12s
+127.0.0.1 - - [25/Dec/2026 11:49:08] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3077 tokens, 3.73s
+127.0.0.1 - - [25/Dec/2026 11:49:34] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5407 tokens, 11.50s
+127.0.0.1 - - [25/Dec/2026 11:50:06] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5899 tokens, 17.19s
+127.0.0.1 - - [25/Dec/2026 11:50:56] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5588 tokens, 12.75s
+127.0.0.1 - - [25/Dec/2026 11:51:09] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3023 tokens, 3.33s
+127.0.0.1 - - [25/Dec/2026 11:51:12] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3165 tokens, 3.69s
+127.0.0.1 - - [25/Dec/2026 11:51:34] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3409 tokens, 3.95s
+127.0.0.1 - - [25/Dec/2026 11:52:27] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3807 tokens, 4.74s
+127.0.0.1 - - [25/Dec/2026 11:52:32] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3687 tokens, 4.51s
+127.0.0.1 - - [25/Dec/2026 11:52:36] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3679 tokens, 4.45s
+127.0.0.1 - - [25/Dec/2026 11:52:41] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 3791 tokens, 4.84s
+127.0.0.1 - - [25/Dec/2026 11:52:46] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4137 tokens, 5.75s
+127.0.0.1 - - [25/Dec/2026 11:52:51] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 6712 tokens, 22.28s
+127.0.0.1 - - [25/Dec/2026 11:53:14] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4221 tokens, 6.14s
+127.0.0.1 - - [25/Dec/2026 11:53:20] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4679 tokens, 7.42s
+127.0.0.1 - - [25/Dec/2026 11:53:27] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4833 tokens, 7.73s
+127.0.0.1 - - [25/Dec/2026 11:53:35] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4187 tokens, 6.47s
+127.0.0.1 - - [25/Dec/2026 11:53:41] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4645 tokens, 7.84s
+127.0.0.1 - - [25/Dec/2026 11:53:50] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4653 tokens, 7.84s
+127.0.0.1 - - [25/Dec/2026 11:53:58] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4495 tokens, 7.52s
+127.0.0.1 - - [25/Dec/2026 11:54:05] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4755 tokens, 7.97s
+127.0.0.1 - - [25/Dec/2026 11:54:13] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4787 tokens, 8.64s
+127.0.0.1 - - [25/Dec/2026 11:54:22] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5391 tokens, 12.17s
+127.0.0.1 - - [25/Dec/2026 11:54:34] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5021 tokens, 12.53s
+127.0.0.1 - - [25/Dec/2026 11:54:47] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5037 tokens, 8.83s
+127.0.0.1 - - [25/Dec/2026 11:54:56] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5333 tokens, 10.05s
+127.0.0.1 - - [25/Dec/2026 11:55:06] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 4897 tokens, 7.77s
+127.0.0.1 - - [25/Dec/2026 11:55:13] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5047 tokens, 8.09s
+127.0.0.1 - - [25/Dec/2026 11:55:21] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5047 tokens, 8.06s
+127.0.0.1 - - [25/Dec/2026 11:55:30] "POST /v1/systemone HTTP/1.1" 200 -
+SearchJev/SearchJev-0.8B-v2+LoRA: 5047 tokens, 7.91s
+127.0.0.1 - - [25/Dec/2026 11:55:37] "POST /v1/systemone HTTP/1.1" 200 -

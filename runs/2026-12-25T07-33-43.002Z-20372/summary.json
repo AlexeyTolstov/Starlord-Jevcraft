@@ -1,0 +1,94 @@
+{
+  "stop": "interrupted",
+  "mode": "full",
+  "world": "trevor01",
+  "username": "Trevor",
+  "model": "SearchJev/SearchJev-0.8B-v2+LoRA",
+  "calls": 142,
+  "limit": 100000,
+  "items": [
+    {
+      "name": "oak_log",
+      "count": 5
+    },
+    {
+      "name": "leaf_litter",
+      "count": 6
+    },
+    {
+      "name": "mutton",
+      "count": 1
+    },
+    {
+      "name": "raw_copper",
+      "count": 10
+    },
+    {
+      "name": "coal",
+      "count": 15
+    },
+    {
+      "name": "cooked_chicken",
+      "count": 1
+    },
+    {
+      "name": "stick",
+      "count": 1
+    },
+    {
+      "name": "cobblestone",
+      "count": 64
+    },
+    {
+      "name": "stone_pickaxe",
+      "count": 1
+    },
+    {
+      "name": "stone_axe",
+      "count": 1
+    },
+    {
+      "name": "crafting_table",
+      "count": 1
+    },
+    {
+      "name": "furnace",
+      "count": 2
+    },
+    {
+      "name": "cobblestone",
+      "count": 15
+    },
+    {
+      "name": "dirt",
+      "count": 17
+    },
+    {
+      "name": "stone_sword",
+      "count": 1
+    },
+    {
+      "name": "stone_pickaxe",
+      "count": 1
+    },
+    {
+      "name": "granite",
+      "count": 11
+    }
+  ],
+  "lastStep": {
+    "action": "tunnel",
+    "target": {
+      "x": -6,
+      "y": 51,
+      "z": 65
+    },
+    "destination": {
+      "x": -3,
+      "y": 51,
+      "z": 63
+    },
+    "steps": 75
+  },
+  "at": "2026-12-25T08:55:40.588Z"
+}

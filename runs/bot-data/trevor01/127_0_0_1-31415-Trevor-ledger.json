@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "runs": {
+    "request-my2occ2d-hwgu": {
+      "id": "request-my2occ2d-hwgu",
+      "kind": "request",
+      "name": "Beat the game",
+      "status": "open",
+      "startedAt": "2026-12-25T07:33:48.176Z",
+      "endedAt": null,
+      "restarts": 0,
+      "processId": "20372-my2oc81s",
+      "calls": 167,
+      "failed": 25,
+      "inputTokens": 645837,
+      "outputTokens": 0,
+      "latencyMs": 1575271,
+      "costUsd": 0,
+      "byKind": {
+        "survival": {
+          "calls": 80,
+          "failed": 25,
+          "inputTokens": 262629,
+          "outputTokens": 0,
+          "latencyMs": 644506,
+          "costUsd": 0
+        },
+        "upkeep": {
+          "calls": 19,
+          "failed": 0,
+          "inputTokens": 73144,
+          "outputTokens": 0,
+          "latencyMs": 103365,
+          "costUsd": 0
+        },
+        "source": {
+          "calls": 4,
+          "failed": 0,
+          "inputTokens": 10776,
+          "outputTokens": 0,
+          "latencyMs": 13179,
+          "costUsd": 0
+        },
+        "combat": {
+          "calls": 9,
+          "failed": 0,
+          "inputTokens": 51432,
+          "outputTokens": 0,
+          "latencyMs": 149488,
+          "costUsd": 0
+        },
+        "idle": {
+          "calls": 20,
+          "failed": 0,
+          "inputTokens": 89926,
+          "outputTokens": 0,
+          "latencyMs": 374920,
+          "costUsd": 0
+        },
+        "strategy": {
+          "calls": 11,
+          "failed": 0,
+          "inputTokens": 56298,
+          "outputTokens": 0,
+          "latencyMs": 102052,
+          "costUsd": 0
+        },
+        "explore": {
+          "calls": 1,
+          "failed": 0,
+          "inputTokens": 3729,
+          "outputTokens": 0,
+          "latencyMs": 4611,
+          "costUsd": 0
+        },
+        "smelting": {
+          "calls": 5,
+          "failed": 0,
+          "inputTokens": 26945,
+          "outputTokens": 0,
+          "latencyMs": 55528,
+          "costUsd": 0
+        },
+        "mining": {
+          "calls": 18,
+          "failed": 0,
+          "inputTokens": 70958,
+          "outputTokens": 0,
+          "latencyMs": 127622,
+          "costUsd": 0
+        }
+      },
+      "byDay": {
+        "0": {
+          "calls": 34,
+          "failed": 0,
+          "inputTokens": 142357,
+          "outputTokens": 0,
+          "latencyMs": 270106,
+          "costUsd": 0
+        },
+        "1": {
+          "calls": 48,
+          "failed": 11,
+          "inputTokens": 167757,
+          "outputTokens": 0,
+          "latencyMs": 417997,
+          "costUsd": 0
+        },
+        "2": {
+          "calls": 32,
+          "failed": 6,
+          "inputTokens": 137992,
+          "outputTokens": 0,
+          "latencyMs": 423359,
+          "costUsd": 0
+        },
+        "3": {
+          "calls": 35,
+          "failed": 0,
+          "inputTokens": 150996,
+          "outputTokens": 0,
+          "latencyMs": 319409,
+          "costUsd": 0
+        },
+        "4": {
+          "calls": 18,
+          "failed": 8,
+          "inputTokens": 46735,
+          "outputTokens": 0,
+          "latencyMs": 144400,
+          "costUsd": 0
+        }
+      }
+    }
+  },
+  "closed": [],
+  "idle": {
+    "id": "idle",
+    "kind": "idle",
+    "name": "Between requests",
+    "status": "open",
+    "startedAt": "2026-12-25T07:33:44.104Z",
+    "endedAt": null,
+    "restarts": 0,
+    "processId": null,
+    "calls": 0,
+    "failed": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "latencyMs": 0,
+    "costUsd": 0,
+    "byKind": {},
+    "byDay": {}
+  },
+  "updatedAt": "2026-12-25T08:55:37.974Z"
+}
