@@ -1,6 +1,7 @@
 """Check the already-open Minecraft Java LAN game before starting Starlord."""
 from io import BytesIO
 import json
+import os
 import socket
 
 HOST = "127.0.0.1"
@@ -69,13 +70,14 @@ def check():
 
 
 def wait_for_world(*, interactive):
+    username = os.environ.get("BOT_NAME") or "Starlord"
     if interactive:
         print(f"""
 Открой TLauncher и запусти Minecraft Java {VERSION}.
 Выбери одиночную игру и открой тестовый мир выживания.
 Нажми Esc → Открыть для сети. В поле порта укажи {PORT}.
 Нажми «Начать игру по сети». Проверь номер порта в чате.
-Оставь игру открытой. Бот войдёт под именем Starlord.""", flush=True)
+Оставь игру открытой. Бот войдёт под именем {username}.""", flush=True)
     while True:
         if interactive:
             input("Когда мир открыт, нажми Enter в этом окне. Отмена — Ctrl+C. ")
@@ -86,5 +88,5 @@ def wait_for_world(*, interactive):
                 raise
             print(f"{err} Если порт другой, выйди в меню, вернись в мир и открой его на {PORT}.", flush=True)
         else:
-            print(f"Minecraft Java отвечает на {HOST}:{PORT}. Подключаю Starlord…", flush=True)
+            print(f"Minecraft Java отвечает на {HOST}:{PORT}. Подключаю {username}…", flush=True)
             return

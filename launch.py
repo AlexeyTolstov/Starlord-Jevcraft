@@ -24,7 +24,11 @@ PYTHON = ROOT / ".venv" / ("Scripts/python.exe" if os.name == "nt" else "bin/pyt
 NODE = "node-v22.24.0-win-x64"
 DIGEST = "4263b6f719b291ceec663d4416100e745429f3981e76eb97d362409e635e3366"
 SEARCHJEV = "SearchJev/SearchJev-0.8B-v2"
-MODEL = "xsdfasfgsa/Starlord-0.8B-v2.1-preview"
+STARLORD = "xsdfasfgsa/Starlord-0.8B-v2.1-preview"
+MODEL = STARLORD
+ADAPTER_SHA = None
+SEARCHJEV_REV = "a0200c0044cc562437ba8172929261093864425d"
+SEARCHJEV_WEIGHTS = "2ae5b61a5f4e09417f75bc47740c205eab8830f82dd2cb876ac0cc28d3d7364b"
 
 
 def run(*cmd):
@@ -81,22 +85,31 @@ def ready():
     try:
         with build_opener(ProxyHandler({})).open("http://127.0.0.1:8000/health", timeout=3) as r:
             status = json.load(r)
-        expected = "ok" if MODEL == SEARCHJEV else "ready"
-        return status.get("status") == expected and status.get("model") == MODEL
+        if status.get("model") != MODEL:
+            return False
+        if MODEL == SEARCHJEV and not ADAPTER_SHA:
+            return status.get("status") in ("ok", "ready")
+        if status.get("status") != "ready":
+            return False
+        if ADAPTER_SHA:
+            adapter = status.get("adapter") or {}
+            if not adapter.get("merged") or adapter.get("sha256") != ADAPTER_SHA:
+                return False
+            if MODEL == SEARCHJEV + "+LoRA":
+                return (status.get("base_model") == SEARCHJEV
+                        and status.get("revision") == SEARCHJEV_REV
+                        and status.get("weights_sha256") == SEARCHJEV_WEIGHTS
+                        and status.get("architecture") == "bidir"
+                        and adapter.get("tensors") == 48 and adapter.get("rank") == 16
+                        and adapter.get("alpha") == 32)
+        return True
     except (OSError, ValueError, AttributeError):
         return False
 
 
 @contextlib.contextmanager
 def model(args):
-    global MODEL
-
-    # Determine if using SearchJev base model and update MODEL early
-    use_searchjev = args.adapter_path and "SearchJev" in str(args.adapter_path)
-    if use_searchjev and not args.external_model:
-        MODEL = SEARCHJEV + "+LoRA"
-        os.environ["JEV_MODEL"] = MODEL
-
+    use_searchjev = args.backend == "searchjev"
     if args.external_model:
         if not ready():
             raise RuntimeError(f"Сервер {MODEL} на порту 8000 не готов.")
@@ -104,16 +117,15 @@ def model(args):
         return
     with socket.socket() as sock:
         if sock.connect_ex(("127.0.0.1", 8000)) == 0:
-            raise RuntimeError("Порт 8000 занят. Для запущенного Starlord укажи --external-model.")
+            raise RuntimeError("Порт 8000 занят. Для запущенного сервера укажи --external-model.")
     install_model()
 
     cmd = [PYTHON, "model/serve.py", "--device", args.device, "--weights", args.weights]
     # Add adapter path if specified
     if args.adapter_path:
         cmd.extend(["--adapter-path", args.adapter_path])
-        # Auto-detect: if adapter is in SearchJev folder, use SearchJev as base
-        if use_searchjev:
-            cmd.append("--use-searchjev-base")
+    if use_searchjev:
+        cmd.append("--use-searchjev-base")
     run(*cmd, "--download-only")
     if args.command == "install":
         yield None
@@ -134,7 +146,7 @@ def model(args):
                     yield proc
                     return
                 time.sleep(1)
-            raise RuntimeError("Не удалось запустить модель. " + log.read_text(errors="replace")[-1400:])
+            raise RuntimeError("Не удалось запустить модель. " + log.read_text(encoding="utf-8", errors="replace")[-1400:])
         finally:
             if proc.poll() is None:
                 if os.name == "nt":
@@ -158,22 +170,38 @@ def main():
     parser.add_argument("--device", choices=["cpu", "cuda", "auto"], default="auto")
     parser.add_argument("--weights", type=Path, default=ROOT / "model/weights")
     parser.add_argument("--adapter-path", type=Path, default=None, help="Path to LoRA adapter directory")
-    parser.add_argument("--name", default="MineAI", help="Bot name in Minecraft (default: MineAI)")
+    parser.add_argument("--name", default="Starlord", help="Bot name in Minecraft (default: Starlord)")
     parser.add_argument("--external-model", action="store_true")
     parser.add_argument("--external-world", action="store_true")
-    parser.add_argument("--backend", choices=["starlord", "searchjev"], default="starlord")
+    parser.add_argument("--backend", choices=["starlord", "searchjev"], default=None)
     args = parser.parse_args()
-    global MODEL
-    if args.backend == "searchjev":
-        MODEL = SEARCHJEV
-        args.external_model = True
-    os.environ["JEV_MODEL"] = MODEL
-    os.environ["BOT_NAME"] = args.name
+    global MODEL, ADAPTER_SHA
+    if not re.fullmatch(r"[a-zA-Z0-9_]{1,16}", args.name):
+        parser.error("Ник бота должен содержать 1–16 латинских букв, цифр или знаков _")
     args.weights = args.weights.resolve()
-    # Resolve adapter path if provided
+    ADAPTER_SHA = None
     if args.adapter_path:
         args.adapter_path = args.adapter_path.resolve()
-        args.adapter_path = args.adapter_path.resolve()
+        checkpoint = args.adapter_path / "adapter_model.safetensors"
+        config = args.adapter_path / "adapter_config.json"
+        if not checkpoint.is_file() or not config.is_file():
+            parser.error(f"Ожидались adapter_config.json и adapter_model.safetensors в {args.adapter_path}")
+        with checkpoint.open("rb") as fp:
+            ADAPTER_SHA = hashlib.file_digest(fp, "sha256").hexdigest()
+        if args.backend is None:
+            cfg = json.loads(config.read_text(encoding="utf-8-sig"))
+            is_sj = (cfg.get("base_model_name_or_path") == SEARCHJEV
+                     or ADAPTER_SHA == "ba60128e4631c02d1ca27138cd998eff0976a8045f4e9871c4d7e34610da0aeb")
+            args.backend = "searchjev" if is_sj else "starlord"
+    elif args.backend == "searchjev":
+        # Retain the repository's existing mode for a separate, unadapted server.
+        args.external_model = True
+    args.backend = args.backend or "starlord"
+    MODEL = SEARCHJEV if args.backend == "searchjev" else STARLORD
+    if args.adapter_path:
+        MODEL += "+LoRA"
+    os.environ["JEV_MODEL"] = MODEL
+    os.environ["BOT_NAME"] = args.name
 
     if not 1 <= args.mc_port <= 65535:
         parser.error("Некорректный порт Minecraft")
@@ -206,7 +234,7 @@ def main():
         try:
             while proc.poll() is None:
                 if service and service.poll() is not None:
-                    raise RuntimeError("Сервер Starlord остановился. Проверь runs/model-*.log")
+                    raise RuntimeError("Сервер модели остановился. Проверь runs/model-*.log")
                 time.sleep(0.5)
             return proc.returncode
         finally:

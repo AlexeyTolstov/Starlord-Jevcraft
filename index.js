@@ -6,7 +6,9 @@ const { Starlord } = require('./src/typesafe');
 const { createSession } = require('./src/session');
 const { reconnect } = require('./src/reconnect');
 
-const config = {host:'127.0.0.1', port:Number(process.env.MC_PORT || 25565), version:'26.1', username:'Starlord', auth:'offline'};
+const username = process.env.BOT_NAME || 'Starlord';
+if (!/^[a-zA-Z0-9_]{1,16}$/.test(username)) throw new Error('Invalid Minecraft bot name');
+const config = {host:'127.0.0.1', port:Number(process.env.MC_PORT || 25565), version:'26.1', username, auth:'offline'};
 const world = process.argv[2] || 'default', mode = process.argv[3] || 'stone';
 const limit = Number(process.argv[4] || 50);
 if (!/^[a-zA-Z0-9_-]{1,48}$/.test(world) || !['stone','full'].includes(mode) || !Number.isSafeInteger(limit) || limit < 1)
@@ -31,7 +33,7 @@ function finish(reason, error) {
   if (stop) return;
   const items = inventory(session?.bot);
   if (mode === 'stone' && items.some(i=>i.name === 'stone_pickaxe' && i.count > 0) && ['limit','blocked'].includes(reason)) reason='goal';
-  stop = {stop:reason, error, mode, world, calls:client.calls, limit, items, lastStep, at:new Date()};
+  stop = {stop:reason, error, mode, world, username, model:client.model, calls:client.calls, limit, items, lastStep, at:new Date()};
   controller.abort();
 }
 const client = new Starlord({limit, onLimit:()=>finish('limit'), onDecision:row=>{
@@ -48,7 +50,7 @@ const mission = {mode,finish,step(g,bot){
 }};
 for (const signal of ['SIGINT','SIGTERM','SIGBREAK']) process.once(signal,()=>finish('interrupted'));
 async function main(){
-  console.log(client.model + ' • Minecraft 26.1 •',mode,'•',dir);
+  console.log(username + ' • ' + client.model + ' • Minecraft 26.1 •',mode,'•',dir);
   try {
     await reconnect(()=> {
       session = createSession(config,client,{stateDirectory,mission});
