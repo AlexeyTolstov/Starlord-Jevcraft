@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "runs": {
+    "request-my2t49nm-iyn7": {
+      "id": "request-my2t49nm-iyn7",
+      "kind": "request",
+      "name": "Beat the game",
+      "status": "open",
+      "startedAt": "2026-12-25T09:47:29.888Z",
+      "endedAt": null,
+      "restarts": 0,
+      "processId": "9524-my2t47xn",
+      "calls": 7,
+      "failed": 0,
+      "inputTokens": 13683,
+      "outputTokens": 0,
+      "latencyMs": 40270,
+      "costUsd": 0,
+      "byKind": {
+        "survival": {
+          "calls": 3,
+          "failed": 0,
+          "inputTokens": 8641,
+          "outputTokens": 0,
+          "latencyMs": 15569,
+          "costUsd": 0
+        },
+        "explore": {
+          "calls": 1,
+          "failed": 0,
+          "inputTokens": 2459,
+          "outputTokens": 0,
+          "latencyMs": 11443,
+          "costUsd": 0
+        },
+        "travel": {
+          "calls": 3,
+          "failed": 0,
+          "inputTokens": 2583,
+          "outputTokens": 0,
+          "latencyMs": 13258,
+          "costUsd": 0
+        }
+      },
+      "byDay": {
+        "6": {
+          "calls": 3,
+          "failed": 0,
+          "inputTokens": 8485,
+          "outputTokens": 0,
+          "latencyMs": 26229,
+          "costUsd": 0
+        },
+        "7": {
+          "calls": 4,
+          "failed": 0,
+          "inputTokens": 5198,
+          "outputTokens": 0,
+          "latencyMs": 14041,
+          "costUsd": 0
+        }
+      }
+    }
+  },
+  "closed": [],
+  "idle": {
+    "id": "idle",
+    "kind": "idle",
+    "name": "Between requests",
+    "status": "open",
+    "startedAt": "2026-12-25T09:47:27.988Z",
+    "endedAt": null,
+    "restarts": 0,
+    "processId": null,
+    "calls": 0,
+    "failed": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "latencyMs": 0,
+    "costUsd": 0,
+    "byKind": {},
+    "byDay": {}
+  },
+  "updatedAt": "2026-12-25T09:49:08.337Z"
+}

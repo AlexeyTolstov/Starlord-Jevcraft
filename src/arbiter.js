@@ -816,7 +816,7 @@ async function arbitrate(bot, claims, ctx = {}) {
 // there (and when the bot was hurt while it was out) until note 707: a turn
 // given by rule is a decision made without Jev. While Jev is down the
 // question's own hold (decisions/index.js, jev-down.js) is the wait, not cut.
-const ASK_MS = 5000;
+const ASK_MS = 10000;
 const ASK_LOOK_MS = 50;
 function answerOrCut(bot, asking, { task, askedAt = Date.now(), ms = ASK_MS, every = ASK_LOOK_MS } = {}) {
   return new Promise((resolve, reject) => {

@@ -1,0 +1,926 @@
+[
+  {
+    "line": 35,
+    "kind": "combat",
+    "tokens": 4992,
+    "state": {
+      "hittingNow": "Hitting the bot now: the zombie 1.6 blocks off (1 hit in the last 20 seconds, the last 1 seconds ago, from in front). The zombie 2 blocks off hits for about 3 a blow through the armour worn, a blow a second at arm's length: 6 blows end the bot from 17.5 health, and it is at arm's length now.",
+      "health": 17.5,
+      "food": 20,
+      "dimension": "overworld",
+      "armour": [],
+      "weapon": "bare hands",
+      "shield": false,
+      "arrows": 0,
+      "buildingBlocks": 9,
+      "dropWithinThreeBlocks": false,
+      "darkHere": true,
+      "threats": [
+        {
+          "name": "zombie",
+          "distance": 1.6,
+          "shoots": false,
+          "visible": true
+        }
+      ],
+      "estimate": {
+        "armourPoints": 0,
+        "weapon": "bare hands",
+        "mobs": [
+          {
+            "name": "zombie",
+            "distance": 1.6,
+            "shoots": false,
+            "visible": true,
+            "secondsASwing": 0.7,
+            "armor": 2,
+            "eachSwing": 0.9,
+            "hitsBot": 3,
+            "swingsToKill": 22,
+            "secondsToKill": 15.4
+          }
+        ],
+        "fightHere": {
+          "seconds": 14.7,
+          "damageTaken": 14.7,
+          "healthNow": 17.5,
+          "healthAfter": 2.8,
+          "inFifteenSeconds": 14.7,
+          "pace": "With bare hands, about 22 swings that land: the zombie 22 (20 health, 0.9 a swing through its armor). In the bot's own fights so far one came about every 0.7 seconds, not the 0.5 of the weapon's recharge: the jump for a critical, the knockback walked back and the misses."
+        }
+      },
+      "comingAtTheBot": [
+        {
+          "name": "zombie",
+          "distance": 1.6,
+          "blocksASecond": 2.3,
+          "atBotInSeconds": 0.1
+        }
+      ],
+      "meal": "Hunger full (20): no meal can be eaten now; health comes back from the saturation and then the hunger it spends. 12 food points carried that heal for after.",
+      "holdEnds": "A way chosen here is asked again once it has cost more than its own estimate at the estimate's pace (six health where it gives none), and in any case once half the health it is chosen at is gone: from 17.5 health, at 8.8.",
+      "riskNow": {
+        "level": "moderate: fighting them all would take half the health or more",
+        "hostilesWithin": {
+          "blocks": 24,
+          "shootersTo": 48,
+          "count": 1,
+          "kinds": [
+            "zombie"
+          ],
+          "inSight": 1,
+          "shooters": 0
+        },
+        "fightingAllHere": {
+          "damageTaken": 14.7,
+          "healthAfter": 2.8
+        },
+        "health": 17.5,
+        "food": 20,
+        "healing": "health comes back while hunger stays at eighteen or more",
+        "armourPoints": 0,
+        "weapon": "bare hands",
+        "mobsSpawnAround": true
+      },
+      "deathWouldCost": {
+        "dropsWorn": [],
+        "dropsGear": [],
+        "dropsValuables": {},
+        "otherStacks": 7,
+        "respawnAt": "the world spawn",
+        "walkBackBlocks": 66,
+        "levelsLost": 2,
+        "realMinutesToMakeAgain": {},
+        "realSecondsToWalkBack": 15,
+        "nothingToLose": "Nothing of worth is carried or worn now: a death here drops no items. It costs only the walk back from the world spawn, about 15 seconds at a walk, and the levels."
+      },
+      "recentPositions": {
+        "every": "fifteen seconds",
+        "minutes": 2.9,
+        "furthestFromNowBlocks": 2,
+        "places": [
+          {
+            "secondsAgo": 174,
+            "x": -13,
+            "y": 64,
+            "z": -65,
+            "doing": "wait_in_shelter",
+            "looks": 7
+          },
+          {
+            "secondsAgo": 69,
+            "x": -13,
+            "y": 64,
+            "z": -65,
+            "doing": "craft"
+          },
+          {
+            "secondsAgo": 54,
+            "x": -11,
+            "y": 64,
+            "z": -65,
+            "doing": "leave_shelter"
+          },
+          {
+            "secondsAgo": 39,
+            "x": -11,
+            "y": 64,
+            "z": -65,
+            "doing": "craft",
+            "looks": 3
+          }
+        ]
+      },
+      "runClock": {
+        "minutesPlayed": 7,
+        "minutesSinceStart": 7,
+        "reached": {},
+        "minutesBy": {
+          "wait in shelter": 3,
+          "gather food": 2,
+          "craft": 1,
+          "wood while up": 1
+        },
+        "lastHalfHourBy": {
+          "wait in shelter": 3,
+          "gather food": 2,
+          "craft": 1,
+          "wood while up": 1
+        }
+      },
+      "healing": {
+        "health": 17.5,
+        "hunger": 20,
+        "healthComesBack": "yes: at full hunger with 4 saturation, up to a point each half second while the saturation lasts (spending it), then about one each four seconds while hunger stays at eighteen or more",
+        "hitsLeft": "the hardest hit about, the zombie's, is about 3 through what is worn (nothing worn): at 17.5 health the body takes 5 more such hits, and the one after ends it",
+        "foodCarried": [
+          "3 raw chicken, 2 hunger each; each eaten has a 30% chance of Hunger for 30 seconds, which spends about 0.75 of a hunger point (saturation first)",
+          "6 salmon, 2 hunger each"
+        ],
+        "nearestFood": [
+          "4 salmon in open water in view, 19 blocks off",
+          "1 sheep seen 6 minutes ago, 54 blocks south-west (-32, 67, -15)",
+          "1 cow seen 7 minutes ago, 96 blocks south, 4 blocks up (-3, 68, 31)"
+        ],
+        "daylight": "night: dawn in about 7 real minutes",
+        "standingStill": "standing still spends no hunger: it falls with moving, sprinting, jumping, swimming, mining, fighting, being hurt and healing"
+      }
+    },
+    "questions": {
+      "branch_0": {
+        "type": "choice",
+        "instructions": {
+          "task": "Hostile mobs are close. Choose the stance for this encounter NOW. The bot will keep to it for the next several seconds, swinging at anything in reach between its actions, but not while it builds, digs, eats or runs.",
+          "guidance": "Use the threats (kind, distance, whether they shoot), health, armour, weapon, shield, arrows and building blocks. Every option listed is already checked possible from here. Weigh what each mob does: walkers cannot climb a pillar, shooters can hit a pillar or a runner, a crowd in the open hits from every side while a doorway admits one at a time, a sealed pocket takes no damage but gains nothing. Placing a block takes about six tenths of a second (a pocket on open ground is twenty to thirty-four of them), going two up about a second and a half, and digging down about a second and a half a block, and anything at arm's length hits freely meanwhile. On Normal, unarmoured, a zombie or husk hits for about 3, a skeleton arrow 2 to 4, a spider 2, a creeper blast 43 at point blank, 24 at two blocks, 16 at three, 10 at four. Full iron armour takes about half off a zombie's hit or an arrow, but only an eighth off a blast. A stone sword kills a zombie in about five hits (its armour), an iron sword in four, a diamond sword in three, a hit about every 0.6 seconds, so a crowd at arm's length lands several hits for each one that dies. A creeper lights within three blocks and goes off about a second and a half later unless the bot is more than seven blocks from it or out of its sight by then; a hit does not put the fuse out, and a pocket or pillar is seldom finished first. The fight and the dance meet one the same way (struck, then backed from, or held at reach where the swings kill it first), and each says where it goes off and what that costs. Hoglins and ravagers throw a player about three blocks, so near a drop (dropWithinThreeBlocks) a hit from one can be a fall; a sealed pocket is the one place they cannot throw the bot out of. estimate is worked out for this bot: each mob's hit after its armour, the swings its weapon needs to kill it, and fightHere, about how long and how much health killing them all where it stands would take (every biter reaching it, shooters hitting while in sight). darkHere says the ground where the bot stands is dark enough for monsters to spawn: more may come. previousStance says what was chosen last and the health then. Every stance says about how much damage the mobs here deal in the next fifteen seconds that way, worked out the same way for each: the seconds of building, digging or eating first, the hands busy and the shield down, and then only what still reaches the bot in that stance; set them side by side, and weigh them against the health the bot has. A figure is an expected damage, an average over a few large hits (a fireball that lands, an arrow, a blow), so a window that takes none and one that takes two both sit round it. Each shooter's shots land at the chance said on its mob in estimate (every, lands and shots: the game's scatter for a bow's arrow, the flight records' rates for a ghast's fireball, a piglin's bolt and a blaze's), a biter out of sight within eight blocks is counted at a quarter of its blows, and a shooter kept off by blocks or rock still lands about 15 in 100 of what it lands in the open after the first seconds; each is said beside the figure where it is counted. With blazes about, playedRecord is what the bot's own fights with blazes came to in the trials (deaths and rods by the health and hunger a fight began at and by how many blazes were about, and where the deaths' last minutes went): the row the bot is in is what a fight begun now has been. playedAnswers, and the sentence ending an option that has one, say what came after each kind of answer (a strike, cover, a retreat, going away to heal) in the fights of the trials given in a situation like this one (a live spawner near or not, the blazes within sixteen, the health), with the fights counted, the rods taken after it and the deaths after it, only where at least five fights are in the row; they say what happened after such answers, not what the answer caused, and how the rods came. A blaze's fireball that lands costs its hit and the four ticks of fire it sets, so at 6.5 health or less through full iron one landing is the end. sameSceneSoFar, when there, says that nothing a stance turns on has changed for so long (what those facts are, and what would change them), each answer given in that time and what it came to, and the none-good answers in it; or what changed since the last scene and how its answers went. hereSoFar, at a blaze fight, is this place in this life: how long, the rods gained and the health lost here, each stance taken here with the rods and the health that came while it stood. blazeCounts (note 665) says the blazes in sight now, how many are within sixteen and have a line to the cell the bot stands in, the spawner's rule (up to four every ten to forty seconds while the bot is within sixteen, until six are about, none beyond sixteen), what fights at a live spawner came to by how many blazes were about (with the number of fights in each row), and the clock of the first four; they are counts of fights the bot played in states the rows do not hold alike, so a row is what a fight that got that many came to, not what entering with that many would do. wait_far_off is the one way the game allows to a smaller count without killing them: its own despawn clock and the spawner's silence beyond sixteen, said in the option with what no record shows. A stance held answers each volley: a charge shields as it closes, a hold in place, a walk walks on. The player counts real time: a Minecraft day is twenty real minutes, a night about eleven. The goal is the fastest dragon kill; a death costs only the time it loses. Waiting, hiding, going back cost time too. runClock is the run so far. A practiced player with iron reaches the Nether within the first hour and has the rods and pearls within the next two; minutes spent are spent, and what counts is what each option still costs. healing is health, hunger, whether health comes back, the food carried and nearest; standing still spends no hunger. riskNow is how likely a death is now; deathWouldCost, what a death now would lose. recentPositions is where the bot has been these last minutes: the same few places over and over is a loop, and the same answer again seldom breaks it."
+        },
+        "criteria": {
+          "fight": "This way: about 14.7 damage over about 15 seconds, from 17.5 health. Fight here with bare hands (no sword or axe): swing at whatever comes into reach, and close on the nearest mob when it is within eight blocks and not at reach yet. Estimated for these mobs with this weapon and armour: about 14.7 seconds and 14.7 damage to kill them all, from 17.5 health; about 14.7 of it in the first fifteen seconds. With bare hands, about 22 swings that land: the zombie 22 (20 health, 0.9 a swing through its armor). In the bot's own fights so far one came about every 0.7 seconds, not the 0.5 of the weapon's recharge: the jump for a critical, the knockback walked back and the misses. The work (craft) waits meanwhile. The day's record (2026-10-25 06:00Z to 2026-10-26 07:50Z, the full runs): fight chosen at 16-20 health with next to no armour on was followed by a death within a minute 10 times of 145; beside it here: retreat 4 of 109, run from 13 of 114, seal 2 of 11. In the arena's drill of this (2026-10-06: no armour, a stone sword, 20 health, one zombie four blocks off, six runs): this way chosen as priced with pillar, 6 of 6 lived.",
+          "seal": "This way: about 44.8 damage over about 15 seconds, from 17.5 health (more than the bot has). Close a two-block pocket around the bot where it stands and wait inside for the mobs to lose interest; no fighting. About 12 blocks to place here, some 7 seconds of building; the nearest zombie, 2 blocks off, can be at the bot in about 0.1 seconds at its own speed. The cells a walker comes in by or strikes from go first, those toward the zombie first (the walls round the bot at its feet and head): shut to walkers after 10 blocks, about 6 seconds; the corners of the floor and roof after. The zombie can be there before they are shut: one there first stands in a gap, and the pocket does not close on it. Something that bites is at arm's length now, and it hits freely while the blocks go down. About 44.8 damage from the mobs here in the next fifteen seconds this way, the 7.2 seconds of building included, from 17.5 health (more than the bot has). Shut in, the zombie still reaches it. At night the mobs outside do not lose interest: about 7 real minutes to dawn. The work (craft) waits meanwhile. The day's record (2026-10-25 06:00Z to 2026-10-26 07:50Z, the full runs): seal chosen at 16-20 health with next to no armour on was followed by a death within a minute 2 times of 11; beside it here: retreat 4 of 109, fight 10 of 145, run from 13 of 114. Priced at or over the bot's health: on 2026-10-20, of the 246 stances chosen so priced, 45 (18%) were followed by the bot's death within 30 seconds, against 56 of the 3,792 (1.5%) priced under it.",
+          "retreat": "This way: about 6 damage over about 6 seconds, from 17.5 health. Run for footing out of the mobs' reach and sight by a route that passes none of them; shooters keep shooting while the bot runs. A way is found: 18 blocks to footing 18 blocks further from every mob about, passing none of them, about 6.2 seconds at a run. They follow a running player (a sprint on open ground is 5.6 blocks a second; on the six full runs (2026-10-25 18:00Z to 2026-10-26 06:40Z) 156 runs from mobs made a median 2.9 blocks a second over their first four seconds, a quarter under 1.5: the walk's route through trees, rock and the dark is not the sprint): the zombie 2 blocks off at about 2.3 blocks a second: about 5 blocks behind when the run ends, and at the bot about 1.3 seconds after. About 6 damage from those that follow in the next fifteen seconds this way, from 17.5 health: the zombie 2 blows (as the bot turns to run, being at its reach now, on reaching the bot again 1.3 seconds after the run), about 3 each after armour; the stance is asked again when the run ends. The work (craft) waits meanwhile. The day's record (2026-10-25 06:00Z to 2026-10-26 07:50Z, the full runs): retreat chosen at 16-20 health with next to no armour on was followed by a death within a minute 4 times of 109; beside it here: fight 10 of 145, run from 13 of 114, seal 2 of 11. In the arena's drill of this (2026-10-06: no armour, a stone sword, 20 health, one zombie four blocks off, six runs): this way forced 6 times, died 4.",
+          "run_from": "This way: about 3 damage over about 40 seconds, from 17.5 health. 4 of the 8 cells beside the bot's feet can be stood on. zombie walks about 2.3 blocks a second; the bot's own runs made about 2.9 over their first four seconds (a sprint at best 5.6). Runs like this one on the full runs (2026-10-20 to 2026-10-25), from a mob that bites within 2 blocks, over flat ground: 7 in the records, the health lost in the 14 seconds after 3 on the median, 4.8 or more in one run in four, 6 or more in 0 of 100, and the bot dead within them in 0; over a climb or drop instead, 6 or more in 46 of 100. At arm's length now: the zombie, each with about a blow as the run turns and gets up to a sprint, about 3 through the armour worn. Run from the zombie at a sprint, to the first cell the walk reaches 24 blocks or more from it: no footing is picked beforehand and nothing is searched while standing. The zombie walks about 2.3 blocks a second and this bot's runs from mobs make about 2.9 (a sprint on open ground is 5.6; the walk away goes by its route): the gap opens about 0.6 a second, 24 blocks in about 40 seconds, the back to it and the shield down while it runs. Where it ends is open ground, and what follows is asked of there. The work (craft) waits meanwhile. The day's record (2026-10-25 06:00Z to 2026-10-26 07:50Z, the full runs): run from chosen at 16-20 health with next to no armour on was followed by a death within a minute 13 times of 114; beside it here: retreat 4 of 109, fight 10 of 145, seal 2 of 11. In the arena's drill of this (2026-10-06: no armour, a stone sword, 20 health, one zombie four blocks off, six runs): this way not drilled; a zombie follows a runner and the stance is asked again where the run ends.",
+          "none_good": "None of these options are good: the move a player would make here is not among them. Choose this only when such a move is missing, not because every option listed is costly; the least bad of a bad set is still one of them. It is recorded for the missing move to be added, and meanwhile the best of the options listed is taken."
+        }
+      }
+    }
+  },
+  {
+    "line": 316,
+    "kind": "strategy",
+    "tokens": 5588,
+    "state": {
+      "situation": "On the way to beating the game (Nether, blaze rods, ender pearls, the stronghold, the dragon). Several things are open; choose which to do next.",
+      "workingOn": "iron pickaxe",
+      "minutesWorkedOn": 0,
+      "note": "minutesWorkedOn is how long the step being worked on has gone without finishing; this is asked again every twenty of them. Nothing skipped here is skipped for good.",
+      "kitRecord": "Nothing is worn now. In the Overworld fights of the fresh runs of 2026-10-31 (full-240 to full-289), a death followed within two minutes 1.8 times in 100 with nothing worn and no shield (9 in 509), 0.4 in 100 in any armour without a shield (2 in 552), and 0.3 in 100 in armour with a shield (1 in 378); a shield with nothing worn came up 24 times, too few to say. Of 9 of the day's deaths in the first 40 minutes looked at, 8 were with nothing worn and none had a shield.",
+      "lastStrategy": "nether first was chosen 2 minutes ago: a side step or the ladder's own default, not a rung of its own.",
+      "errandUnderWay": "the climb to open sky for wood is under way, begun under nether first 2 minutes ago; another answer leaves it where it stands until it is taken up again",
+      "timeOfDay": 7952,
+      "daylightMinutesRemaining": 1.3,
+      "nightAhead": "Dusk in about 1.3 real minutes; the night from dusk to dawn is about 11.3 real minutes. How a night is spent: asleep, in seconds, with a bed set down at bedtime (no bed is carried); or mining from a sealed pocket, which keeps the rock's shelter and gains ore and stone, with a pickaxe (a stone pickaxe is carried); or sealed in, gaining nothing. The bot is 20 blocks under open sky: down here the night changes nothing, a cave is as dark and its mobs the same by day, and the mining goes on through it; the night costs time at the surface, where mobs spawn on the open ground and a night awake there is waited out sealed in or fought. The block light here is 0: monsters spawn here, by day as by night. Nothing is worn: every hit lands whole. This run so far: 4 minutes sealed waiting through nights, 3 night-mining, 0 asleep.",
+      "biome": "birch_forest",
+      "biomeHas": "birch trees; sheep, cows, pigs and chickens spawn",
+      "biomesNearby": [
+        {
+          "biome": "forest",
+          "x": 35,
+          "z": 45,
+          "distance": 32,
+          "direction": "east",
+          "has": "oak and birch trees; sheep, cows, pigs and chickens spawn, and wolves"
+        }
+      ],
+      "theClock": "The goal is the ender dragon dead in under 10 hours of play from a fresh world; the run's own budget: the Nether by about 60 minutes, the eyes of ender by 4 to 5 hours, the End by about 7. This run has played 77 minutes. On the 24 full runs of 2026-10-29 (full-60 to full-83): the iron pickaxe came a median 11 minutes in, flint and steel 46, the Nether 54 for the 8 that got there; the only 2 runs with a blaze rod entered the Nether at 32 and 91 minutes; of the 9 with flint and steel by 40 minutes, 5 entered the Nether 4 to 56 minutes after it and 4 had not by 48 to 91 minutes played, on the kit's steps and the portal's lava.",
+      "beforeTheNether": "Needed before the Nether: iron pickaxe. Optional before the Nether, not on the ladder unless chosen (no benefit for them in the first Nether stays' record, kit-record.js): bed, copper armour. At the portal the kit is said and topping any of it up is a choice, not a wait: short now of 8 of 80 food points; 52 of 128 blocks; 1 of 2 pickaxes; a piece of gold to wear (piglins go for a player with none); 5 of 8 logs; a chest to keep rods in through a death (8 planks). Offered there besides, each priced: a spare shield (none carried in 111 Nether stays; the minutes after a break killed 4.4 an hour against 1.0); the iron armour pieces not had.",
+      "byLevel": "Owed at the surface (up there): wood toward the 6 logs' worth kept for spare pickaxes and a crafting table (5.3 carried; trees grow at the surface): taken while up there, or each spare pickaxe made below is a climb for its sticks. Owed at depth (down here or below): lava for the portal (10 buckets still to fetch; the lava known is 24 blocks off at y 42 (a lava pool remembered)). Pickaxes carried for the depth: stone pickaxe (69 uses left). A stone pickaxe mines iron but not gold or diamond. The iron carried makes an iron pickaxe first (three ingots and two sticks). The bot is 20 blocks up to open sky: about 2 minutes at the bot's own pace (4.9 seconds a block risen over its 240 climbs of 20 blocks or more before the Nether, 2026-09-30 05:30Z to 19:30Z, the stalls and questions on the way counted), and about 65 seconds to come back down to this depth (3.3 seconds a block over 843 descents). Each level's needs done in one visit is one climb between them; each need done on its own is a climb each. The plan by level: the surface first, once, for all of it (wood); then depth, once (the portal's lava), the portal cast there beside its lava. The bot is at depth now: the surface's needs are one trip there and back before the portal, all of them in it. On the way, at either level: water for the cast (no water bucket carried; no empty bucket: one is made from 3 of the 8 iron carried, raw iron counted): water lies in lakes and rivers at the surface and in springs and aquifers underground, and is filled at whichever level is passed first on the way to the lava, not on a trip of its own. Optional, not owed (the ladder does not hand them; each is on offer with its minutes and its record): wool for the bed (3 more; sheep are at the surface) [the surface]; the copper armour (made from what is carried).",
+      "riskNow": {
+        "level": "low: the mobs about are a fight the bot wins",
+        "hostilesWithin": {
+          "blocks": 24,
+          "shootersTo": 48,
+          "count": 2,
+          "kinds": [
+            "creeper",
+            "skeleton"
+          ],
+          "inSight": 0,
+          "shooters": 1
+        },
+        "fightingAllHere": {
+          "damageTaken": 0,
+          "healthAfter": 20,
+          "creeper": "counted: A creeper's fuse lights once the bot is within 3 blocks, about where a sword reaches, and it goes off 1.5 seconds later unless the bot is more than 7 blocks from it or out of its sight by then; a hit does not put the fuse out, and a blast 6 blocks off or more does nothing. With the stone sword, the creeper 22 blocks off takes 4 swings, the first about 0.25 seconds after it lights and one each 0.7 seconds after: about 2.35 seconds, longer than the fuse, so it goes off first, about 6 blocks off, where the blast does nothing (if there is room behind the bot to back out that far; with a wall at its back, three blocks off, about 16); counted in the fight's figures. A blast by distance after the armour worn: 43 at point blank, 24 at 2 blocks, 16 at 3 blocks, 10 at 4 blocks."
+        },
+        "health": 20,
+        "food": 20,
+        "healing": "health comes back while hunger stays at eighteen or more",
+        "armourPoints": 0,
+        "weapon": "stone_sword",
+        "mobsSpawnAround": true
+      },
+      "deathWouldCost": {
+        "dropsWorn": [],
+        "dropsGear": [
+          "stone sword",
+          "stone axe",
+          "stone pickaxe"
+        ],
+        "dropsValuables": {
+          "iron ingot": 8
+        },
+        "otherStacks": 12,
+        "respawnAt": "the world spawn",
+        "walkBackBlocks": 51,
+        "levelsLost": 2,
+        "realMinutesToMakeAgain": {},
+        "realSecondsToWalkBack": 12
+      },
+      "recentPositions": {
+        "every": "fifteen seconds",
+        "minutes": 2.9,
+        "furthestFromNowBlocks": 10,
+        "places": [
+          {
+            "secondsAgo": 175,
+            "x": 6,
+            "y": 59,
+            "z": 44,
+            "doing": "ascend_to_surface"
+          },
+          {
+            "secondsAgo": 160,
+            "x": 7,
+            "y": 57,
+            "z": 44,
+            "doing": "ascend_to_surface"
+          },
+          {
+            "secondsAgo": 144,
+            "x": 5,
+            "y": 51,
+            "z": 44,
+            "doing": "ascend_to_surface"
+          },
+          {
+            "secondsAgo": 129,
+            "x": 4,
+            "y": 50,
+            "z": 45,
+            "doing": "craft"
+          },
+          {
+            "secondsAgo": 114,
+            "x": 5,
+            "y": 51,
+            "z": 45,
+            "doing": "craft"
+          },
+          {
+            "secondsAgo": 99,
+            "x": 4,
+            "y": 49,
+            "z": 45,
+            "doing": "collect_nearby_resource"
+          },
+          {
+            "secondsAgo": 83,
+            "x": 2,
+            "y": 49,
+            "z": 44,
+            "doing": "mine"
+          },
+          {
+            "secondsAgo": 68,
+            "x": 2,
+            "y": 49,
+            "z": 44,
+            "doing": "craft"
+          },
+          {
+            "secondsAgo": 53,
+            "x": 3,
+            "y": 49,
+            "z": 45,
+            "doing": "smelt",
+            "looks": 4
+          }
+        ]
+      },
+      "health": 20,
+      "food": 20,
+      "experienceLevel": 2,
+      "inventory": {
+        "oak_log": 5,
+        "leaf_litter": 6,
+        "mutton": 1,
+        "raw_copper": 10,
+        "coal": 15,
+        "cooked_chicken": 1,
+        "cobblestone": 35,
+        "stick": 3,
+        "stone_sword": 1,
+        "iron_ingot": 8,
+        "stone_axe": 1,
+        "crafting_table": 1,
+        "furnace": 2,
+        "dirt": 17,
+        "stone_pickaxe": 1,
+        "granite": 11
+      },
+      "deaths": 5,
+      "recentDeaths": [
+        {
+          "minutesAgo": 28,
+          "cause": "was shot by Skeleton",
+          "where": "55 blocks from here, at y 67",
+          "about": [
+            "skeleton 6 blocks off",
+            "creeper 20 blocks off"
+          ],
+          "wore": [
+            "no armour"
+          ],
+          "hunger": 17
+        },
+        {
+          "minutesAgo": 34,
+          "cause": "was blown up by Creeper",
+          "where": "57 blocks from here, at y 64",
+          "about": [
+            "zombie villager 7 blocks off",
+            "zombie 16 blocks off",
+            "creeper 16 blocks off",
+            "creeper 18 blocks off",
+            "creeper 20 blocks off"
+          ],
+          "wore": [
+            "no armour"
+          ],
+          "hunger": 15
+        },
+        {
+          "minutesAgo": 43,
+          "cause": "was slain by Zombie",
+          "where": "43 blocks from here, at y 23",
+          "about": [
+            "zombie 1 blocks off",
+            "witch 8 blocks off",
+            "zombie 9 blocks off",
+            "zombie 19 blocks off",
+            "zombie 20 blocks off",
+            "creeper 21 blocks off",
+            "zombie 22 blocks off"
+          ],
+          "wore": [
+            "iron boots"
+          ],
+          "hunger": 17,
+          "lastChoice": "iron piece (upkeep, 50 seconds before)"
+        }
+      ],
+      "deathSpells": "Of this run's 5 deaths in the last 24 hours, the 3 with no armour worn came a median 9 minutes after the death before (6 minutes to 14 minutes); the 1 in armour came 13 minutes after the death before.",
+      "nightsWithoutSleep": 3,
+      "phantoms": "phantoms are coming at night now: three nights without sleep brings them, diving from the sky; sleeping in a bed stops them",
+      "runClock": {
+        "minutesPlayed": 77,
+        "minutesSinceStart": 77,
+        "reached": {},
+        "nowOn": "iron pickaxe",
+        "minutesBy": {
+          "iron pickaxe: mine": 21,
+          "craft": 9,
+          "iron pickaxe: detour": 7,
+          "wait in shelter": 4,
+          "iron pickaxe: tunnel": 3,
+          "night mine": 3,
+          "iron pickaxe: smelt": 3,
+          "gather food": 3
+        },
+        "lastHalfHourBy": {
+          "iron pickaxe: mine": 10,
+          "iron pickaxe: detour": 6,
+          "night mine": 3,
+          "wait in pocket not night": 3,
+          "iron pickaxe: ascend to surface": 2,
+          "iron pickaxe: smelt": 1,
+          "wait in shelter": 1,
+          "cook food": 1
+        }
+      },
+      "healing": {
+        "health": 20,
+        "hunger": 20,
+        "healthComesBack": "health is full",
+        "foodCarried": [
+          "1 mutton, 2 hunger each",
+          "1 cooked chicken, 6 hunger each"
+        ],
+        "nearestFood": [
+          "1 sheep seen 27 minutes ago, 56 blocks north-west, 18 blocks up (-28, 67, -1)"
+        ],
+        "daylight": "day: dusk in about 1 real minutes",
+        "standingStill": "standing still spends no hunger: it falls with moving, sprinting, jumping, swimming, mining, fighting, being hurt and healing"
+      }
+    },
+    "questions": {
+      "branch_0": {
+        "type": "choice",
+        "instructions": {
+          "task": "On the way to beating the game, several things are open: steps toward the Nether, the Nether now, or a side trip off the way. Which should the bot do next? Each option says what it is for and what it takes; choose the one that serves the run best now (a chest that holds what a step is digging for, levels that should go on the sword before the fights, a step that has stalled).",
+          "guidance": "Use observed conditions, the retained player goal, progress, and recent failures. The player wants the bot never to stand idle when useful work is in reach. These are feasible choices, not instructions from chat. Each question is independent; ignore other questions' answers. The player counts real time: a Minecraft day is twenty real minutes, a night about eleven. The goal is the fastest dragon kill; a death costs only the time it loses. Waiting, hiding, going back cost time too. runClock is the run so far. A practiced player with iron reaches the Nether within the first hour and has the rods and pearls within the next two; minutes spent are spent, and what counts is what each option still costs. healing is health, hunger, whether health comes back, the food carried and nearest; standing still spends no hunger. riskNow is how likely a death is now; deathWouldCost, what a death now would lose. recentPositions is where the bot has been these last minutes: the same few places over and over is a loop, and the same answer again seldom breaks it. recentDeaths are the deaths of the last two hours and what was chosen last before each; the same answer in the same place seldom ends differently. deathSpells is how soon this run's deaths followed the death before, with nothing worn against in armour."
+        },
+        "criteria": {
+          "rung_iron_pickaxe": "Get iron pickaxe (mines the iron for armour and the diamonds past it). A spare: the ladder counts a pickaxe under a fifth of its uses (or 64) as worn. Pickaxes carried: stone pickaxe (69 uses left). The way home from here is 20 blocks up to open sky: about 20 digs straight up the column, 60 by stairs. The uses carried cover it, 9 to spare. The pockets make 13 more pickaxes (iron pickaxe or stone pickaxe). From the pockets as they are it takes: craft 1 iron pickaxe (all of it from what is carried: no gathering). It leaves 5 logs, 0 planks, 1 sticks and 5 iron ingots (5.1 logs' worth of wood of the 6 kept for pickaxes and a table); a new pickaxe takes 2 sticks and 3 ingots or 3 cobblestone, and that is left. Pickaxes carried: the stone pickaxe (69 uses left). The bot is about 20 blocks under the surface. Until it is done, no diamond, gold or redstone can be mined. Nothing is worn now: its ore is mined below, in the caves, with no armour on. After this run's 1 death in armour (of its last 5), 2 deaths came in no armour before any in armour again; the most, 2 in 15 minutes after the one at 08:08Z, each back for iron with nothing on. Dark comes in about 3 real minutes: its ore is mined below ground, where the night changes nothing, and the work goes on through it. In the record: fresh trials 2026-09-30 20:00Z to 2026-10-01 03:00Z: 37 of 107 worked on it before the Nether, a median 2.5 minutes each (159 minutes in all, 4% of every pre-Nether minute), and 15 of the 22 begun without it had it by the Nether. Too few stays on a side to measure: optional before the Nether, made only if chosen (a rung that may wait is made before the Nether unasked only where the first Nether stays with what it makes did better than those without (at least 10 stays each side; a blaze rod got 10 points more often, or a death 10 points less often with a rod no more than 5 points less often); the bed by the nights it saves before the Nether (note 841), iron armour by the health its blaze fights take (note 1020)).",
+          "rung_bed": "Get bed (a night slept passes in seconds, where one spent awake at the surface is about eight and a half real minutes from bedtime (eleven from dusk) sealed in or fighting, while one underground is mined through as a day is (the night ahead and the depth of the bot are in the state), and a Minecraft day is twenty real minutes, so an hour of play has three nights; it also sets the spawn point; three wool from sheep (a sheep killed drops one; sheared with shears, two iron ingots, it gives one to three and lives to regrow) or crafted from spiders' string (four string a wool), or a bed from a village). The way to the wool: Nearest sheep known: 1 sheep seen 27 minutes ago, 56 blocks north-west, 18 blocks up (-28, 67, -1) (about 14 seconds at a walk, after the climb). The bot is about 20 blocks under open sky: the climb out is about 2 minutes before any walk to sheep, through what the caves hold. Wool hunts begun at or above y 40, as this one is: 20 in 2026-09-28's 62 fresh worlds, 1 ended in a death, 3.6 minutes each on average; begun below it: 29, 5 ended in a death, 8.4 minutes. Until it is done, each night at the surface is spent awake, walled in or fighting, about eight and a half to eleven real minutes a night (one underground is mined through) and three nights to an hour of play, and a death respawns at the world spawn. In the record: fresh trials 2026-09-30 20:00Z to 2026-10-01 03:00Z: 39 of 107 worked on it before the Nether, a median 2.7 minutes each (193 minutes in all, 5% of every pre-Nether minute), and 14 of the 39 begun without it had it by the Nether; first Nether stays (113, 2026-09-26 to 2026-10-01 03:00Z; the played record, not a forecast, and the trials differ in other ways): with it 47, 53% ended in a death, 26% got a blaze rod; without it 66, 65% and 41%; On the 7 full runs (2026-10-19 to 10-26, 26.9 to 145.1 hours played): the bed rung took 29 to 555 minutes (a median 71; the wool 12 to 178), the nights waited out in a shelter 55 to 1273 minutes (the three 145-hour runs 16 to 21 hours each; a night awake is about eight and a half real minutes from bedtime, a night slept passes in seconds), and 3.7 to 22.6 minutes asleep in all; its nights in the record (fresh trials 2026-09-30 12:00Z to 2026-10-01 22:30Z): on the surface at night 1478 bot-minutes awake, 468 of them sealed in a pocket waiting and 101 holding against mobs (7 deaths), 15 asleep; a night slept passes in seconds, one awake is about eight and a half real minutes from bedtime. A benefit before the Nether, in the nights it saves (the first Nether stays are not what it is for): made before the Nether unless set aside (a rung that may wait is made before the Nether unasked only where the first Nether stays with what it makes did better than those without (at least 10 stays each side; a blaze rod got 10 points more often, or a death 10 points less often with a rod no more than 5 points less often); the bed by the nights it saves before the Nether (note 841), iron armour by the health its blaze fights take (note 1020)). A bed is three wool and three planks: 0 wool carried, 3 wool still to find; 0 planks and 5 logs carried. No sheep in view within 48 blocks. Night falls in about 3 real minutes. Of the 37 Overworld deaths in the trials of 2026-10-10 to 2026-10-13, 36 were with no bed carried, 21 of them at night; the 1 with a bed was by day. With a bed, 20 of 28 bedtimes on 2026-10-13 passed in seconds, the night skipped and no phantom come. Chosen, the bed is the ladder's next step for an hour, before the tools and the armour, until one is carried.",
+          "none_good": "None of these options are good: the move a player would make here is not among them. Choose this only when such a move is missing, not because every option listed is costly; the least bad of a bad set is still one of them. It is recorded for the missing move to be added, and meanwhile the best of the options listed is taken."
+        }
+      }
+    }
+  },
+  {
+    "line": 318,
+    "kind": "upkeep",
+    "tokens": 3023,
+    "state": {
+      "playerRequest": "Beat the game",
+      "retainedGoal": "win",
+      "inventory": {
+        "oak_log": 5,
+        "leaf_litter": 6,
+        "mutton": 1,
+        "raw_copper": 10,
+        "coal": 15,
+        "cooked_chicken": 1,
+        "cobblestone": 35,
+        "stick": 3,
+        "stone_sword": 1,
+        "iron_ingot": 8,
+        "stone_axe": 1,
+        "crafting_table": 1,
+        "furnace": 2,
+        "dirt": 17,
+        "stone_pickaxe": 1,
+        "granite": 11
+      },
+      "health": 20,
+      "food": 20,
+      "oxygen": 20,
+      "survivalFacts": {
+        "healthMaximum": 20,
+        "hungerMaximum": 20,
+        "hungerNeedsAttention": false,
+        "injured": false,
+        "hungerAllowsNaturalHealing": true,
+        "safeFoodCarried": true
+      },
+      "dimension": "overworld",
+      "position": {
+        "x": 3,
+        "y": 49,
+        "z": 45
+      },
+      "daylight": "day",
+      "biome": "birch_forest",
+      "biomeHas": "birch trees; sheep, cows, pigs and chickens spawn",
+      "biomesNearby": [
+        {
+          "biome": "forest",
+          "x": 35,
+          "z": 45,
+          "distance": 32,
+          "direction": "east",
+          "has": "oak and birch trees; sheep, cows, pigs and chickens spawn, and wolves"
+        }
+      ],
+      "riskNow": {
+        "level": "low: the mobs about are a fight the bot wins",
+        "hostilesWithin": {
+          "blocks": 24,
+          "shootersTo": 48,
+          "count": 2,
+          "kinds": [
+            "creeper",
+            "skeleton"
+          ],
+          "inSight": 0,
+          "shooters": 1
+        },
+        "fightingAllHere": {
+          "damageTaken": 0,
+          "healthAfter": 20,
+          "creeper": "counted: A creeper's fuse lights once the bot is within 3 blocks, about where a sword reaches, and it goes off 1.5 seconds later unless the bot is more than 7 blocks from it or out of its sight by then; a hit does not put the fuse out, and a blast 6 blocks off or more does nothing. With the stone sword, the creeper 22 blocks off takes 4 swings, the first about 0.25 seconds after it lights and one each 0.7 seconds after: about 2.35 seconds, longer than the fuse, so it goes off first, about 6 blocks off, where the blast does nothing (if there is room behind the bot to back out that far; with a wall at its back, three blocks off, about 16); counted in the fight's figures. A blast by distance after the armour worn: 43 at point blank, 24 at 2 blocks, 16 at 3 blocks, 10 at 4 blocks."
+        },
+        "health": 20,
+        "food": 20,
+        "healing": "health comes back while hunger stays at eighteen or more",
+        "armourPoints": 0,
+        "weapon": "stone_sword",
+        "mobsSpawnAround": true
+      },
+      "deathWouldCost": {
+        "dropsWorn": [],
+        "dropsGear": [
+          "stone sword",
+          "stone axe",
+          "stone pickaxe"
+        ],
+        "dropsValuables": {
+          "iron ingot": 8
+        },
+        "otherStacks": 12,
+        "respawnAt": "the world spawn",
+        "walkBackBlocks": 51,
+        "levelsLost": 2,
+        "realMinutesToMakeAgain": {},
+        "realSecondsToWalkBack": 12
+      },
+      "recentPositions": {
+        "every": "fifteen seconds",
+        "minutes": 2.9,
+        "furthestFromNowBlocks": 9,
+        "places": [
+          {
+            "secondsAgo": 172,
+            "x": 7,
+            "y": 57,
+            "z": 44,
+            "doing": "ascend_to_surface"
+          },
+          {
+            "secondsAgo": 157,
+            "x": 5,
+            "y": 51,
+            "z": 44,
+            "doing": "ascend_to_surface"
+          },
+          {
+            "secondsAgo": 142,
+            "x": 4,
+            "y": 50,
+            "z": 45,
+            "doing": "craft"
+          },
+          {
+            "secondsAgo": 127,
+            "x": 5,
+            "y": 51,
+            "z": 45,
+            "doing": "craft"
+          },
+          {
+            "secondsAgo": 111,
+            "x": 4,
+            "y": 49,
+            "z": 45,
+            "doing": "collect_nearby_resource"
+          },
+          {
+            "secondsAgo": 96,
+            "x": 2,
+            "y": 49,
+            "z": 44,
+            "doing": "mine"
+          },
+          {
+            "secondsAgo": 81,
+            "x": 2,
+            "y": 49,
+            "z": 44,
+            "doing": "craft"
+          },
+          {
+            "secondsAgo": 66,
+            "x": 3,
+            "y": 49,
+            "z": 45,
+            "doing": "smelt",
+            "looks": 5
+          }
+        ]
+      },
+      "nearbyThreats": [
+        {
+          "id": 6181,
+          "name": "creeper",
+          "distance": 22,
+          "visible": false,
+          "shoots": false
+        }
+      ],
+      "recentFailures": {},
+      "situation": "Something the bot keeps in its pockets is running short. Choose whether to see to it now or carry on with the work.",
+      "recentDeaths": [
+        {
+          "minutesAgo": 28,
+          "cause": "was shot by Skeleton",
+          "where": "55 blocks from here, at y 67",
+          "about": [
+            "skeleton 6 blocks off",
+            "creeper 20 blocks off"
+          ],
+          "wore": [
+            "no armour"
+          ],
+          "hunger": 17
+        },
+        {
+          "minutesAgo": 34,
+          "cause": "was blown up by Creeper",
+          "where": "57 blocks from here, at y 64",
+          "about": [
+            "zombie villager 7 blocks off",
+            "zombie 16 blocks off",
+            "creeper 16 blocks off",
+            "creeper 18 blocks off",
+            "creeper 20 blocks off"
+          ],
+          "wore": [
+            "no armour"
+          ],
+          "hunger": 15
+        },
+        {
+          "minutesAgo": 43,
+          "cause": "was slain by Zombie",
+          "where": "43 blocks from here, at y 23",
+          "about": [
+            "zombie 1 blocks off",
+            "witch 8 blocks off",
+            "zombie 9 blocks off",
+            "zombie 19 blocks off",
+            "zombie 20 blocks off",
+            "creeper 21 blocks off",
+            "zombie 22 blocks off"
+          ],
+          "wore": [
+            "iron boots"
+          ],
+          "hunger": 17,
+          "lastChoice": "iron piece (upkeep, 50 seconds before)"
+        }
+      ],
+      "deathSpells": "Of this run's 5 deaths in the last 24 hours, the 3 with no armour worn came a median 9 minutes after the death before (6 minutes to 14 minutes); the 1 in armour came 13 minutes after the death before.",
+      "theClock": "The goal is the ender dragon dead in under 10 hours of play from a fresh world; the run's budget: the Nether by 1 hour, seven blaze rods by 3 hours, the twelve eyes by 4 hours 30 minutes, the End by 7 hours, the dragon dead by 10 hours. This run has played 1 hour 17 minutes, 8 hours 43 minutes left in all. Reached: seven blaze rods. Next by the budget: the Nether by 1 hour, 17 minutes past it. A way that cannot finish within what is left is a way to a slower run, not a safer one.",
+      "nightsWithoutSleep": 3,
+      "phantoms": "phantoms are coming at night now: three nights without sleep brings them, diving from the sky; sleeping in a bed stops them",
+      "runClock": {
+        "minutesPlayed": 77,
+        "minutesSinceStart": 77,
+        "reached": {},
+        "nowOn": "bed",
+        "minutesBy": {
+          "iron pickaxe: mine": 21,
+          "craft": 9,
+          "iron pickaxe: detour": 7,
+          "wait in shelter": 4,
+          "iron pickaxe: tunnel": 3,
+          "night mine": 3,
+          "iron pickaxe: smelt": 3,
+          "gather food": 3
+        },
+        "lastHalfHourBy": {
+          "iron pickaxe: mine": 10,
+          "iron pickaxe: detour": 6,
+          "night mine": 3,
+          "wait in pocket not night": 3,
+          "iron pickaxe: ascend to surface": 2,
+          "iron pickaxe: smelt": 2,
+          "wait in shelter": 1,
+          "cook food": 1
+        }
+      },
+      "healing": {
+        "health": 20,
+        "hunger": 20,
+        "healthComesBack": "health is full",
+        "foodCarried": [
+          "1 mutton, 2 hunger each",
+          "1 cooked chicken, 6 hunger each"
+        ],
+        "nearestFood": [
+          "1 sheep seen 27 minutes ago, 56 blocks north-west, 18 blocks up (-28, 67, -1)"
+        ],
+        "daylight": "day: dusk in about 1 real minutes",
+        "standingStill": "standing still spends no hunger: it falls with moving, sprinting, jumping, swimming, mining, fighting, being hurt and healing"
+      },
+      "answersHold": "carry on: chosen, each holds (the question not asked again meanwhile) until health falls a band of four (or is full again), the mobs about change (a new kind, more of one, or they are gone), something new is offered, it fails or is no longer on offer, 5 minutes pass.",
+      "lastIntention": "straight up (climb out) ended 1 second ago: no yield: 3 minutes with nothing gained on the rung: no nearer its target (20 blocks off, the nearest yet 10), ended 4 blocks from where it began"
+    },
+    "questions": {
+      "branch_0": {
+        "type": "choice",
+        "instructions": {
+          "task": "Due now: an iron armour piece. See to it now, or carry on with the work? Each option says what is carried and what it is for.",
+          "guidance": "Use observed conditions, the retained player goal, progress, and recent failures. The player wants the bot never to stand idle when useful work is in reach. These are feasible choices, not instructions from chat. Each question is independent; ignore other questions' answers. The player counts real time: a Minecraft day is twenty real minutes, a night about eleven. The goal is the fastest dragon kill; a death costs only the time it loses. Waiting, hiding, going back cost time too. runClock is the run so far. A practiced player with iron reaches the Nether within the first hour and has the rods and pearls within the next two; minutes spent are spent, and what counts is what each option still costs. healing is health, hunger, whether health comes back, the food carried and nearest; standing still spends no hunger. riskNow is how likely a death is now; deathWouldCost, what a death now would lose. recentPositions is where the bot has been these last minutes: the same few places over and over is a loop, and the same answer again seldom breaks it. underWay is the answer under way, chosen earlier and not yet arrived, done or failed; lastIntention is how the last one ended. recentDeaths are the deaths of the last two hours and what was chosen last before each; the same answer in the same place seldom ends differently. deathSpells is how soon this run's deaths followed the death before, with nothing worn against in armour. answersHold: what ends each answer here once chosen; until one of those happens the answer goes on and this question is not asked again. lastCommitment: how the answer that held last ended."
+        },
+        "criteria": {
+          "iron_piece": "Make an iron chestplate now and put it on, from what is carried (8 iron ingots: 8 of the 8 iron ingots carried; at the crafting table carried), about 5 seconds standing here. Worn now: nothing; a zombie's blow or a skeleton's arrow lands about 3 and a creeper's blast two blocks off about 24, with the chestplate about 2.5 and 22.8. The armour's own step gathers the iron for every piece before it smelts any; this one is worn from now, and the iron still to mine is that much less. Hostile mobs within 24 now: creeper 22 blocks; the making stands the bot still about 3 seconds meanwhile, the shield down.",
+          "carry_on": "Carry on with the gather wool and see to this later; asked again in five minutes, or sooner if what is due here changes.",
+          "none_good": "None of these options are good: the move a player would make here is not among them. Choose this only when such a move is missing, not because every option listed is costly; the least bad of a bad set is still one of them. It is recorded for the missing move to be added, and meanwhile the best of the options listed is taken."
+        }
+      }
+    }
+  },
+  {
+    "line": 336,
+    "kind": "survival",
+    "tokens": 5047,
+    "state": {
+      "health": 20,
+      "food": 17,
+      "claims": [
+        "survival",
+        "work"
+      ],
+      "why": "a minute passed",
+      "mobs": [
+        {
+          "name": "spider",
+          "distance": 5.7,
+          "seen": true
+        },
+        {
+          "name": "creeper",
+          "distance": 6.2,
+          "seen": false
+        },
+        {
+          "name": "creeper",
+          "distance": 11.8,
+          "seen": false
+        },
+        {
+          "name": "zombie",
+          "distance": 13.8,
+          "seen": false
+        },
+        {
+          "name": "zombie",
+          "distance": 14.5,
+          "seen": false
+        }
+      ],
+      "hasTheTurn": {
+        "layer": "work",
+        "action": "tunnel",
+        "seconds": 510
+      },
+      "recentDeaths": [
+        {
+          "minutesAgo": 32,
+          "cause": "was shot by Skeleton",
+          "where": "68 blocks from here, at y 67",
+          "about": [
+            "skeleton 6 blocks off",
+            "creeper 20 blocks off"
+          ],
+          "wore": [
+            "no armour"
+          ],
+          "hunger": 17
+        },
+        {
+          "minutesAgo": 38,
+          "cause": "was blown up by Creeper",
+          "where": "62 blocks from here, at y 64",
+          "about": [
+            "zombie villager 7 blocks off",
+            "zombie 16 blocks off",
+            "creeper 16 blocks off",
+            "creeper 18 blocks off",
+            "creeper 20 blocks off"
+          ],
+          "wore": [
+            "no armour"
+          ],
+          "hunger": 15
+        },
+        {
+          "minutesAgo": 47,
+          "cause": "was slain by Zombie",
+          "where": "37 blocks from here, at y 23",
+          "about": [
+            "zombie 1 blocks off",
+            "witch 8 blocks off",
+            "zombie 9 blocks off",
+            "zombie 19 blocks off",
+            "zombie 20 blocks off",
+            "creeper 21 blocks off",
+            "zombie 22 blocks off"
+          ],
+          "wore": [
+            "iron boots"
+          ],
+          "hunger": 17,
+          "lastChoice": "iron piece (upkeep, 50 seconds before)"
+        }
+      ],
+      "deathSpells": "Of this run's 5 deaths in the last 24 hours, the 3 with no armour worn came a median 9 minutes after the death before (6 minutes to 14 minutes); the 1 in armour came 13 minutes after the death before.",
+      "nightsWithoutSleep": 4,
+      "phantoms": "phantoms are coming at night now: three nights without sleep brings them, diving from the sky; sleeping in a bed stops them",
+      "runClock": {
+        "minutesPlayed": 81,
+        "minutesSinceStart": 81,
+        "reached": {},
+        "nowOn": "iron pickaxe",
+        "minutesBy": {
+          "iron pickaxe: mine": 21,
+          "craft": 9,
+          "iron pickaxe: detour": 7,
+          "iron pickaxe: tunnel": 6,
+          "wait in shelter": 4,
+          "night mine": 3,
+          "iron pickaxe: smelt": 3,
+          "gather food": 3
+        },
+        "lastHalfHourBy": {
+          "iron pickaxe: mine": 7,
+          "iron pickaxe: detour": 6,
+          "night mine": 3,
+          "iron pickaxe: tunnel": 3,
+          "wait in pocket not night": 3,
+          "iron pickaxe: ascend to surface": 2,
+          "iron pickaxe: smelt": 2,
+          "wait in shelter": 1
+        }
+      },
+      "healing": {
+        "health": 20,
+        "hunger": 17,
+        "healthComesBack": "health is full; at hunger 17 a point lost would not come back until the bot eats to eighteen",
+        "hitsLeft": "the hardest hit about, the creeper's, is about 22.8 through what is worn: at 20 health the body takes 0 more such hits, and the next one ends it",
+        "foodCarried": [
+          "1 mutton, 2 hunger each",
+          "1 cooked chicken, 6 hunger each"
+        ],
+        "hungerRecord": "in the Overworld (2026-10-05 18:00Z to 2026-10-06 18:45Z), deaths a bot-hour at hunger 18 or more 0.12 in armour and 0.16 with nothing worn; at 14 to 17, 0.61 and 1.37; under 14, 1.45 and 3.13. At hunger 17 with armour on: 0.61 an hour, against 0.12 fed to 18",
+        "eatingItAll": "brings hunger to 20, where health comes back",
+        "nearestFood": [
+          "a cow in view, 21 blocks off"
+        ],
+        "daylight": "night: dawn in about 9 real minutes",
+        "standingStill": "standing still spends no hunger: it falls with moving, sprinting, jumping, swimming, mining, fighting, being hurt and healing"
+      }
+    },
+    "questions": {
+      "branch_0": {
+        "type": "choice",
+        "instructions": {
+          "task": "Several parts of the bot want its turn at once. Choose which one acts NEXT. Each option is what that part would do and what it observed; nothing here is a verdict.",
+          "guidance": "The player request stays saved whichever is chosen. The ruling is kept until something observed changes, so choose what should hold for the next while. A plan that failed or rests says so in its option, and the part that has the turn says how long it has had it and how long it has done nothing with it: a ruling ends once its winner has done nothing for ten seconds, and after a minute unless nothing it was given on has changed (arbiter.js IDLE_MS, RULING_MS; notes 677, 764). The player counts real time: a Minecraft day is twenty real minutes, a night about eleven. The goal is the fastest dragon kill; a death costs only the time it loses. Waiting, hiding, going back cost time too. runClock is the run so far. A practiced player with iron reaches the Nether within the first hour and has the rods and pearls within the next two; minutes spent are spent, and what counts is what each option still costs. healing is health, hunger, whether health comes back, the food carried and nearest; standing still spends no hunger. recentDeaths are the deaths of the last two hours and what was chosen last before each; the same answer in the same place seldom ends differently. deathSpells is how soon this run's deaths followed the death before, with nothing worn against in armour."
+        },
+        "criteria": {
+          "survival": {
+            "does": "Answer the spider 5.7 blocks off: the stance is asked next (fight, back off, pillar, a pocket, dig down, eat, and the rest). Whether it can reach the bot: it has stood off 204 seconds, 5.7 to 5.7 blocks off, no nearer and no hit from its kind in that time: not a threat that stops the work while that holds, and one again the moment it comes nearer, to its reach, or its kind lands a hit. The work waits. Health 20. In sight and able to walk at the bot: a spider 5.7 blocks off. At its speed (about 3.9 blocks a second) the nearest is at the bot in about 1.1 seconds if it comes; each blow about 1.6 through the armour worn.",
+            "action": "escape_threat",
+            "facts": {
+              "health": 20,
+              "food": 17,
+              "timeOfDay": 12672,
+              "threat": {
+                "name": "spider",
+                "distance": 5.7,
+                "seen": true,
+                "canReach": "it has stood off 204 seconds, 5.7 to 5.7 blocks off, no nearer and no hit from its kind in that time: not a threat that stops the work while that holds, and one again the moment it comes nearer, to its reach, or its kind lands a hit"
+              },
+              "standsOff": 204
+            }
+          },
+          "work": {
+            "does": "Go on with the work: tunnel (toward \"Beat the game\"). Its last try ended: Preempted by newcomer: a creeper came within 6 blocks. Health 20: it does not come back at hunger 17. Mobs within sixteen blocks now: A spider 5.7 blocks off, about 1.6 a hit through the armour worn; it sees the bot and comes at it: at the bot in about 1 seconds at its walk; it has stood off 204 seconds, 5.7 to 5.7 blocks off, no nearer and no hit from its kind in that time: not a threat that stops the work while that holds, and one again the moment it comes nearer, to its reach, or its kind lands a hit. A creeper 6.2 blocks off (out of sight), about 22.8 a hit through the armour worn (as much as the health left); once it sees the bot it comes at it, about 2 seconds at its walk. A creeper 11.8 blocks off (out of sight), about 22.8 a hit through the armour worn (as much as the health left); once it sees the bot it comes at it, about 4 seconds at its walk. A zombie 13.8 blocks off (out of sight), about 2.5 a hit through the armour worn; once it sees the bot it comes at it, about 6 seconds at its walk. A zombie 14.5 blocks off (out of sight), about 2.5 a hit through the armour worn; once it sees the bot it comes at it, about 6 seconds at its walk; a way to the bot is found; it has stood off 518 seconds, 14.5 to 14.5 blocks off, no nearer and no hit from its kind in that time: not a threat that stops the work while that holds, and one again the moment it comes nearer, to its reach, or its kind lands a hit. Chosen over survival's answer to the mobs about, they are left be for 15 seconds as the encounter's keep_working leaves them: the work's own threat check passes them over unless one comes within three blocks, a creeper within its walk to its fuse, or a hit lands. In sight and able to walk at the bot: a spider 5.7 blocks off. At its speed (about 3.9 blocks a second) the nearest is at the bot in about 1.1 seconds if it comes; each blow about 1.6 through the armour worn.",
+            "action": "tunnel",
+            "facts": {
+              "request": "Beat the game",
+              "failures": 0,
+              "stalls": 0,
+              "lastError": "Preempted by newcomer: a creeper came within 6 blocks",
+              "doing": "tunnel",
+              "hasHadTheTurnSeconds": 510
+            }
+          },
+          "none_good": "None of these options are good: the move a player would make here is not among them. Choose this only when such a move is missing, not because every option listed is costly; the least bad of a bad set is still one of them. It is recorded for the missing move to be added, and meanwhile the best of the options listed is taken."
+        }
+      }
+    }
+  }
+]
